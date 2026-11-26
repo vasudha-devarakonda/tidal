@@ -1,0 +1,6 @@
+model,batch_size,epochs,iters_per_epoch,total_iters,total_training_time_s,time_per_iter_s,peak_mem_torch_gb,peak_mem_nvsmi_gb,shards_needed,gpu,status
+resnet152,32,2,500,1000,306.3,0.3063,2.25,2.62,3,0,ok
+inceptionv4,32,2,500,1000,587.55,0.5875,3.22,3.74,4,0,ok
+googlenet,32,2,500,1000,72.37,0.0724,0.6,0.94,1,0,ok
+patchdropout,32,2,500,1000,309.81,0.3098,1.31,1.61,2,0,ok
+stochasticdepth101,32,2,500,1000,166.45,0.1664,1.48,1.96,2,0,ok
