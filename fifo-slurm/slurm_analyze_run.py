@@ -138,6 +138,40 @@ def plot_gpu_mem(r, out):
     save(fig, out, "gpu_mem")
 
 
+def plot_gpu_jobs(r, out):
+    js = [j for j in r.jobs if j["_st"] and j["gpu"] not in ("", None)]
+    if not js:
+        return
+    gpus = list(range(max(r.n_gpu, max(int(j["gpu"]) for j in js) + 1)))
+    end = max(j["_en"] or j["_st"] for j in js)
+    events = sorted({r.t0, end} | {j["_st"] for j in js} | {j["_en"] for j in js if j["_en"]})
+    counts = {g: [] for g in gpus}
+    for t in events:
+        for g in gpus:
+            counts[g].append(sum(1 for j in js if int(j["gpu"]) == g and j["_st"] <= t < (j["_en"] or end + 1)))
+    mins = [(t - r.t0) / 60 for t in events]
+    total = [sum(counts[g][i] for g in gpus) for i in range(len(events))]
+    with open(os.path.join(out, "gpu_jobs.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["time", "minutes_since_start"] + [f"gpu{g}_running_jobs" for g in gpus] + ["total_running_jobs"])
+        for i, t in enumerate(events):
+            w.writerow([datetime.fromtimestamp(t).strftime("%Y-%m-%d %H:%M:%S"), round(mins[i], 2)]
+                       + [counts[g][i] for g in gpus] + [total[i]])
+    top = max(max(c) for c in counts.values())
+    fig, axes = plt.subplots(len(gpus) + 1, 1, figsize=(10, 2 * (len(gpus) + 1)), sharex=True)
+    for g, ax in zip(gpus, axes):
+        ax.step(mins, counts[g], where="post", color=BLUE, lw=2)
+        ax.set_ylabel(f"GPU {g} jobs", color=TEXT2)
+        ax.set_ylim(0, top + 1)
+        style(ax)
+    axes[-1].step(mins, total, where="post", color=ORANGE, lw=2)
+    axes[-1].set_ylabel("total jobs", color=TEXT2)
+    axes[-1].set_ylim(0, max(total) + 2)
+    style(axes[-1])
+    axes[-1].set_xlabel("minutes since start", color=TEXT2)
+    save(fig, out, "gpu_jobs")
+
+
 def write_tables(r, out):
     keys = ["slurm_id", "name", "job_type", "model", "batch_size", "shards", "window_index", "gpu", "state",
             "submit", "start", "end", "wait_s", "run_s", "expected_runtime_s", "slowdown"]
@@ -252,6 +286,7 @@ def analyze(run_dir):
     plot_submitted(r, out)
     plot_queue(r, out)
     plot_gpu_mem(r, out)
+    plot_gpu_jobs(r, out)
 
     mk = s["makespan_min"]
     print(f"\nmakespan: {mk} min ({round(mk * 60) if mk else None} s)")
