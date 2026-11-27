@@ -1,6 +1,7 @@
 import argparse
 import glob
 import json
+import math
 import os
 import tarfile
 
@@ -51,7 +52,7 @@ def load_profiles():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("-window", type=float, default=300)   # 5-min windows
-    ap.add_argument("-divide", type=float, default=4)
+    ap.add_argument("-divide", type=float, default=10)
     ap.add_argument("-day", type=int, default=1, choices=range(1, 8), help="1 = Sun ... 7 = Sat")
     ap.add_argument("-days", type=int, default=1)
     ap.add_argument("-seed", type=int, default=0)
@@ -95,8 +96,8 @@ def main():
                 "name": f"{m}_{b}_j{job_id}",
                 "model": m,
                 "batch_size": b,
-                "shards": int(r.shards_needed),
-                "peak_mem_gb": float(r.peak_mem_nvsmi_gb),
+                "shards": math.ceil(float(r.peak_mem_torch_gb) + 1),       # torch peak + 1 GB CUDA overhead
+                "peak_mem_gb": float(r.peak_mem_torch_gb),
                 "epochs": a.epochs,
                 "iters_per_epoch": a.iters,
                 "expected_runtime_s": round(exp_rt, 1),

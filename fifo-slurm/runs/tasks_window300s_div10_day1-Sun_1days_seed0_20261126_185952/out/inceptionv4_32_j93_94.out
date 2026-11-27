@@ -1,0 +1,50 @@
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: 94
+CUDA_VISIBLE_DEVICES: 2
+Training GPU: NVIDIA A16
+============================================================
+Model: inceptionv4
+Parameters: 41.3M
+Model parameters use 161.62 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-26 21:30:03
+/home/vasudha.devarakonda/miniconda3/envs/rockamte/lib/python3.11/site-packages/torch/nn/modules/conv.py:456: UserWarning: Plan failed with a cudnnException: CUDNN_BACKEND_EXECUTION_PLAN_DESCRIPTOR: cudnnFinalize Descriptor Failed cudnn_status: CUDNN_STATUS_NOT_SUPPORTED (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:919.)
+  return F.conv2d(input, weight, bias, self.stride,
+/home/vasudha.devarakonda/miniconda3/envs/rockamte/lib/python3.11/site-packages/torch/autograd/graph.py:744: UserWarning: Plan failed with a cudnnException: CUDNN_BACKEND_EXECUTION_PLAN_DESCRIPTOR: cudnnFinalize Descriptor Failed cudnn_status: CUDNN_STATUS_NOT_SUPPORTED (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:919.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Epoch [1/2], Iteration [50/500], Loss: 4.9995, LR: 0.0100
+Epoch [1/2], Iteration [100/500], Loss: 4.6556, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 4.4120, LR: 0.0300
+Epoch [1/2], Iteration [200/500], Loss: 4.6817, LR: 0.0400
+Epoch [1/2], Iteration [250/500], Loss: 4.3347, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 4.5315, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 4.5357, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 4.6214, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 4.5136, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.4126, LR: 0.1000
+Epoch 1 completed | Average loss: 4.5410 | Train acc: 2.21% | Time: 932.93s
+Epoch 1 memory | avg after fwd: 3.02 GB | avg after bwd: 0.51 GB | avg peak: 3.22 GB
+Epoch [2/2], Iteration [50/500], Loss: 4.3624, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 4.0412, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 4.2091, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 4.1691, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.3986, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 4.2124, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 4.5252, LR: 0.1000
+Epoch [2/2], Iteration [400/500], Loss: 4.0916, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 4.4101, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 4.0615, LR: 0.1000
+Epoch 2 completed | Average loss: 4.2604 | Train acc: 4.06% | Time: 937.04s
+Epoch 2 memory | avg after fwd: 3.02 GB | avg after bwd: 0.51 GB | avg peak: 3.22 GB
+============================================================
+TRAINING COMPLETED
+Model: inceptionv4
+Training started:  2026-11-26 21:30:03
+Training finished: 2026-11-26 22:01:13
+Total training time: 1869.97 seconds
+Peak GPU memory: 3.22 GB
+============================================================

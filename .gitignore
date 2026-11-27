@@ -16,7 +16,7 @@ cluster-trace-gpu-v2020/jobs_per_second.*
 # ---- fifo-slurm ----
 # Slurm job output and replay results
 fifo-slurm/*.out
-fifo-slurm/runs/
+
 
 # CIFAR-100 (symlink to ~/rockmate/examples/data)
 fifo-slurm/workloads/data

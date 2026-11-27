@@ -1,0 +1,46 @@
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: 61
+CUDA_VISIBLE_DEVICES: 0
+Training GPU: NVIDIA A16
+============================================================
+Model: stochasticdepth101
+Parameters: 42.7M
+Model parameters use 163.59 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-26 17:31:04
+Epoch [1/2], Iteration [50/500], Loss: 4.8770, LR: 0.0100
+Epoch [1/2], Iteration [100/500], Loss: 4.4186, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 4.1850, LR: 0.0300
+Epoch [1/2], Iteration [200/500], Loss: 4.2392, LR: 0.0400
+Epoch [1/2], Iteration [250/500], Loss: 4.1036, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 4.1264, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 3.9788, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 4.0943, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 4.0051, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.1578, LR: 0.1000
+Epoch 1 completed | Average loss: 4.2807 | Train acc: 5.44% | Time: 341.51s
+Epoch 1 memory | avg after fwd: 1.31 GB | avg after bwd: 0.45 GB | avg peak: 1.45 GB
+Epoch [2/2], Iteration [50/500], Loss: 4.1469, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 3.8245, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 4.1074, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 4.2502, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.3340, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 3.7063, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 3.7915, LR: 0.1000
+Epoch [2/2], Iteration [400/500], Loss: 3.6909, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 4.0755, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 3.7282, LR: 0.1000
+Epoch 2 completed | Average loss: 3.9829 | Train acc: 8.20% | Time: 340.26s
+Epoch 2 memory | avg after fwd: 1.31 GB | avg after bwd: 0.45 GB | avg peak: 1.44 GB
+============================================================
+TRAINING COMPLETED
+Model: stochasticdepth101
+Training started:  2026-11-26 17:31:04
+Training finished: 2026-11-26 17:42:26
+Total training time: 681.78 seconds
+Peak GPU memory: 1.48 GB
+============================================================

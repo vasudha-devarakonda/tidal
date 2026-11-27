@@ -1,0 +1,48 @@
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: 241
+CUDA_VISIBLE_DEVICES: 0
+Training GPU: NVIDIA A16
+============================================================
+/home/vasudha.devarakonda/miniconda3/envs/rockamte/lib/python3.11/site-packages/torch/nn/modules/transformer.py:306: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+Model: patchdropout
+Parameters: 85.2M
+Model parameters use 325.09 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-27 01:28:58
+Epoch [1/2], Iteration [50/500], Loss: 4.4661, LR: 0.0100
+Epoch [1/2], Iteration [100/500], Loss: 5.4304, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 5.6738, LR: 0.0300
+Epoch [1/2], Iteration [200/500], Loss: 4.5565, LR: 0.0400
+Epoch [1/2], Iteration [250/500], Loss: 4.4766, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 4.7477, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 4.5196, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 4.0980, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 3.9269, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.1641, LR: 0.1000
+Epoch 1 completed | Average loss: 4.7568 | Train acc: 3.77% | Time: 537.09s
+Epoch 1 memory | avg after fwd: 1.28 GB | avg after bwd: 0.98 GB | avg peak: 1.31 GB
+Epoch [2/2], Iteration [50/500], Loss: 4.5008, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 4.3255, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 4.0478, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 4.0022, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.5055, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 4.1846, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 3.7387, LR: 0.1000
+Epoch [2/2], Iteration [400/500], Loss: 4.0772, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 4.1471, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 3.8069, LR: 0.1000
+Epoch 2 completed | Average loss: 4.1732 | Train acc: 6.05% | Time: 564.52s
+Epoch 2 memory | avg after fwd: 1.28 GB | avg after bwd: 0.98 GB | avg peak: 1.31 GB
+============================================================
+TRAINING COMPLETED
+Model: patchdropout
+Training started:  2026-11-27 01:28:58
+Training finished: 2026-11-27 01:47:20
+Total training time: 1101.61 seconds
+Peak GPU memory: 1.31 GB
+============================================================

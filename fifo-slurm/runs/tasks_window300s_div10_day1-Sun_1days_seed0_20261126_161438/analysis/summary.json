@@ -1,0 +1,125 @@
+{
+  "run": "tasks_window300s_div10_day1-Sun_1days_seed0_20261126_161438",
+  "settings": {
+    "schedule": "/home/vasudha.devarakonda/tidal/fifo-slurm/workloads/schedules/tasks_window300s_div10_day1-Sun_1days_seed0",
+    "max_windows": 10,
+    "speedup": 1.0,
+    "poll": 60,
+    "mem": "8G",
+    "time": "24:00:00",
+    "python": "/home/vasudha.devarakonda/miniconda3/envs/rockamte/bin/python",
+    "windows": 10,
+    "jobs": 86
+  },
+  "jobs": 86,
+  "states": {
+    "COMPLETED": 86
+  },
+  "makespan_min": 151.3,
+  "wait_s": {
+    "n": 86,
+    "mean": 1507.52,
+    "median": 1078.0,
+    "p95": 4290.0,
+    "max": 4707.0
+  },
+  "run_s": {
+    "n": 86,
+    "mean": 1146.49,
+    "median": 958.5,
+    "p95": 2639.0,
+    "max": 3478.0
+  },
+  "slowdown": {
+    "n": 86,
+    "mean": 3.2,
+    "median": 3.12,
+    "p95": 4.12,
+    "max": 4.3
+  },
+  "slowdown_by_type": {
+    "googlenet_32": {
+      "n": 6,
+      "mean": 3.96,
+      "median": 3.95,
+      "p95": 4.12,
+      "max": 4.12
+    },
+    "googlenet_64": {
+      "n": 12,
+      "mean": 2.9,
+      "median": 3.01,
+      "p95": 3.98,
+      "max": 3.98
+    },
+    "inceptionv4_32": {
+      "n": 5,
+      "mean": 3.07,
+      "median": 3.28,
+      "p95": 4.3,
+      "max": 4.3
+    },
+    "inceptionv4_64": {
+      "n": 9,
+      "mean": 2.36,
+      "median": 2.38,
+      "p95": 3.14,
+      "max": 3.14
+    },
+    "patchdropout_32": {
+      "n": 12,
+      "mean": 3.29,
+      "median": 3.24,
+      "p95": 4.17,
+      "max": 4.17
+    },
+    "patchdropout_64": {
+      "n": 8,
+      "mean": 3.19,
+      "median": 3.11,
+      "p95": 3.88,
+      "max": 3.88
+    },
+    "resnet152_32": {
+      "n": 12,
+      "mean": 3.53,
+      "median": 3.46,
+      "p95": 4.04,
+      "max": 4.04
+    },
+    "resnet152_64": {
+      "n": 4,
+      "mean": 2.94,
+      "median": 2.99,
+      "p95": 3.1,
+      "max": 3.1
+    },
+    "stochasticdepth101_32": {
+      "n": 11,
+      "mean": 3.41,
+      "median": 3.49,
+      "p95": 4.15,
+      "max": 4.15
+    },
+    "stochasticdepth101_64": {
+      "n": 7,
+      "mean": 3.35,
+      "median": 3.1,
+      "p95": 4.12,
+      "max": 4.12
+    }
+  },
+  "jobs_per_gpu": {
+    "gpu0": 19,
+    "gpu1": 24,
+    "gpu2": 19,
+    "gpu3": 24
+  },
+  "max_pending": 45,
+  "peak_gpu_used_mb": {
+    "gpu0": 13613.0,
+    "gpu1": 13814.0,
+    "gpu2": 13814.0,
+    "gpu3": 13814.0
+  }
+}

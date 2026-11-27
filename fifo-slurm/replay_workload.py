@@ -1,3 +1,5 @@
+# python replay_workload.py -max-windows 50
+#tasks_window300s_div10_day1-Sun_1days_seed0 - this is normalizing the trace by dividing teh numenr of jobs by 10 and randmly allocate all the workloads we have 5 + 5 to the numebr of jobs, we shoudl use the same schudle for all teh baselines 
 #!/usr/bin/env python3
 import argparse
 import csv
@@ -13,11 +15,22 @@ from datetime import datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORKLOADS = os.path.join(HERE, "workloads")
 DEFAULT_PY = os.path.expanduser("~/miniconda3/envs/rockamte/bin/python")
-DEFAULT_SCHEDULE = os.path.join(WORKLOADS, "schedules", "tasks_window300s_div5_day1-Sun_1days_seed0")
+DEFAULT_SCHEDULE = os.path.join(WORKLOADS, "schedules", "tasks_window300s_div10_day1-Sun_1days_seed0")
 
 
 def sh(cmd):
     return subprocess.run(cmd, capture_output=True, text=True)
+
+
+def gpu_memory():
+    out = sh(["nvidia-smi", "--query-gpu=index,memory.total,memory.used,memory.free,utilization.gpu",
+              "--format=csv,noheader,nounits"]).stdout
+    gpus = {}
+    for line in out.splitlines():
+        parts = [x.strip() for x in line.split(",")]
+        if len(parts) == 5 and parts[0].isdigit():
+            gpus[int(parts[0])] = (int(parts[1]), int(parts[2]), int(parts[3]), parts[4])
+    return gpus
 
 
 def ts(s):
@@ -87,7 +100,7 @@ class Tracker:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("schedule", nargs="?", default=DEFAULT_SCHEDULE,
-                    help="schedule folder with window_*.json (default: the div 5, 5-min Sunday workload)")
+                    help="schedule folder with window_*.json (default: the div 10, 5-min Sunday workload)")
     ap.add_argument("-max-windows", type=int, default=10)
     ap.add_argument("-speedup", type=float, default=1.0)
     ap.add_argument("-poll", type=float, default=60)
@@ -121,12 +134,24 @@ def main():
     qf = open(queue_csv, "w", newline="")
     qw = csv.writer(qf)
     qw.writerow(["time", "elapsed_s", "pending", "running", "shards_in_use"])
+    gpu_csv = os.path.join(run_dir, "gpu_mem_log.csv")
+    gf = open(gpu_csv, "w", newline="")
+    gw = csv.writer(gf)
+    n_gpu = len(gpu_memory()) or 4
+    gw.writerow(["time", "elapsed_s"]
+                + [f"gpu{i}_{c}" for i in range(n_gpu)
+                   for c in ("total_mb", "used_mb", "free_mb", "util_pct")])
 
     def poll_and_log():
         p, r, s = tracker.poll()
         now = time.time()
-        qw.writerow([datetime.now().strftime("%Y-%m-%d %H:%M:%S"), round(now - t0, 1), p, r, s])
+        stamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        qw.writerow([stamp, round(now - t0, 1), p, r, s])
         qf.flush()
+        g = gpu_memory()
+        gw.writerow([stamp, round(now - t0, 1)]
+                    + [g[i][k] if i in g else "" for i in range(n_gpu) for k in range(4)])
+        gf.flush()
         return p, r, s
 
     t0 = time.time()
@@ -177,13 +202,14 @@ def main():
     finally:
         tracker.save(jobs_csv)
         qf.close()
+        gf.close()
 
     done = [j for j in tracker.jobs.values() if j.get("wait_s") != ""]
     if done:
         waits = sorted(j["wait_s"] for j in done)
         print(f"\njobs with a start time: {len(done)} | queue wait: median {waits[len(waits) // 2]}s, "
               f"max {waits[-1]}s")
-    print(f"saved {jobs_csv}\n      {queue_csv}")
+    print(f"saved {jobs_csv}\n      {queue_csv}\n      {gpu_csv}")
 
 
 if __name__ == "__main__":

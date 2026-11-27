@@ -1,0 +1,46 @@
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: 37
+CUDA_VISIBLE_DEVICES: 2
+Training GPU: NVIDIA A16
+============================================================
+Model: resnet152
+Parameters: 58.3M
+Model parameters use 223.21 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-26 16:53:19
+Epoch [1/2], Iteration [50/500], Loss: 5.5216, LR: 0.0100
+Epoch [1/2], Iteration [100/500], Loss: 4.9729, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 4.5668, LR: 0.0300
+Epoch [1/2], Iteration [200/500], Loss: 4.7460, LR: 0.0400
+Epoch [1/2], Iteration [250/500], Loss: 4.4594, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 4.3050, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 4.3856, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 4.5473, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 4.3849, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.3705, LR: 0.1000
+Epoch 1 completed | Average loss: 4.6470 | Train acc: 2.31% | Time: 473.17s
+Epoch 1 memory | avg after fwd: 2.11 GB | avg after bwd: 0.67 GB | avg peak: 2.25 GB
+Epoch [2/2], Iteration [50/500], Loss: 4.3804, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 4.2528, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 4.4036, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 4.1257, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.3055, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 4.3065, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 4.4882, LR: 0.1000
+Epoch [2/2], Iteration [400/500], Loss: 4.2288, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 4.3455, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 4.2773, LR: 0.1000
+Epoch 2 completed | Average loss: 4.2625 | Train acc: 4.32% | Time: 467.53s
+Epoch 2 memory | avg after fwd: 2.11 GB | avg after bwd: 0.67 GB | avg peak: 2.25 GB
+============================================================
+TRAINING COMPLETED
+Model: resnet152
+Training started:  2026-11-26 16:53:19
+Training finished: 2026-11-26 17:09:00
+Total training time: 940.71 seconds
+Peak GPU memory: 2.25 GB
+============================================================

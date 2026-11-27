@@ -1,0 +1,50 @@
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: 163
+CUDA_VISIBLE_DEVICES: 3
+Training GPU: NVIDIA A16
+============================================================
+Model: googlenet
+Parameters: 6.4M
+Model parameters use 24.58 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-26 23:25:43
+/home/vasudha.devarakonda/miniconda3/envs/rockamte/lib/python3.11/site-packages/torch/nn/modules/conv.py:456: UserWarning: Plan failed with a cudnnException: CUDNN_BACKEND_EXECUTION_PLAN_DESCRIPTOR: cudnnFinalize Descriptor Failed cudnn_status: CUDNN_STATUS_NOT_SUPPORTED (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:919.)
+  return F.conv2d(input, weight, bias, self.stride,
+/home/vasudha.devarakonda/miniconda3/envs/rockamte/lib/python3.11/site-packages/torch/autograd/graph.py:744: UserWarning: Plan failed with a cudnnException: CUDNN_BACKEND_EXECUTION_PLAN_DESCRIPTOR: cudnnFinalize Descriptor Failed cudnn_status: CUDNN_STATUS_NOT_SUPPORTED (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:919.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Epoch [1/2], Iteration [50/500], Loss: 4.6537, LR: 0.0100
+Epoch [1/2], Iteration [100/500], Loss: 4.4942, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 4.4348, LR: 0.0300
+Epoch [1/2], Iteration [200/500], Loss: 4.2918, LR: 0.0400
+Epoch [1/2], Iteration [250/500], Loss: 4.4309, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 4.4355, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 4.2119, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 4.3065, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 4.2778, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.2209, LR: 0.1000
+Epoch 1 completed | Average loss: 4.4569 | Train acc: 3.63% | Time: 136.59s
+Epoch 1 memory | avg after fwd: 0.48 GB | avg after bwd: 0.09 GB | avg peak: 0.60 GB
+Epoch [2/2], Iteration [50/500], Loss: 4.2219, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 3.8335, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 4.0321, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 3.9492, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.3493, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 4.0920, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 3.9935, LR: 0.1000
+Epoch [2/2], Iteration [400/500], Loss: 3.9990, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 3.9215, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 4.1392, LR: 0.1000
+Epoch 2 completed | Average loss: 4.1361 | Train acc: 5.63% | Time: 131.08s
+Epoch 2 memory | avg after fwd: 0.48 GB | avg after bwd: 0.09 GB | avg peak: 0.60 GB
+============================================================
+TRAINING COMPLETED
+Model: googlenet
+Training started:  2026-11-26 23:25:43
+Training finished: 2026-11-26 23:30:10
+Total training time: 267.66 seconds
+Peak GPU memory: 0.60 GB
+============================================================

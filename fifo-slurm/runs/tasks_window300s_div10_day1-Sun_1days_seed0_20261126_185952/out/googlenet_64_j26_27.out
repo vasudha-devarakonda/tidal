@@ -1,0 +1,46 @@
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: 27
+CUDA_VISIBLE_DEVICES: 3
+Training GPU: NVIDIA A16
+============================================================
+Model: googlenet
+Parameters: 6.4M
+Model parameters use 24.58 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 64
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-26 19:25:31
+Epoch [1/2], Iteration [50/500], Loss: 4.5960, LR: 0.0100
+Epoch [1/2], Iteration [100/500], Loss: 4.3391, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 4.6408, LR: 0.0300
+Epoch [1/2], Iteration [200/500], Loss: 4.1340, LR: 0.0400
+Epoch [1/2], Iteration [250/500], Loss: 3.9909, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 3.9773, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 4.1379, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 3.9511, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 3.9600, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 3.6167, LR: 0.1000
+Epoch 1 completed | Average loss: 4.2019 | Train acc: 5.98% | Time: 254.86s
+Epoch 1 memory | avg after fwd: 0.88 GB | avg after bwd: 0.09 GB | avg peak: 1.02 GB
+Epoch [2/2], Iteration [50/500], Loss: 3.8007, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 3.8836, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 3.8749, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 3.6902, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 3.6396, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 3.6934, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 3.6898, LR: 0.1000
+Epoch [2/2], Iteration [400/500], Loss: 3.6850, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 3.5369, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 3.4807, LR: 0.1000
+Epoch 2 completed | Average loss: 3.7283 | Train acc: 11.28% | Time: 252.85s
+Epoch 2 memory | avg after fwd: 0.88 GB | avg after bwd: 0.09 GB | avg peak: 1.02 GB
+============================================================
+TRAINING COMPLETED
+Model: googlenet
+Training started:  2026-11-26 19:25:31
+Training finished: 2026-11-26 19:33:59
+Total training time: 507.71 seconds
+Peak GPU memory: 1.02 GB
+============================================================

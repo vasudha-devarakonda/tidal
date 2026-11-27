@@ -80,11 +80,11 @@ def profile(net, args, stamp):
         "total_training_time_s": tt,
         "time_per_iter_s": round(tt / total, 4) if tt and total else None,
         "peak_mem_torch_gb": pt, "peak_mem_nvsmi_gb": nv,
-        "shards_needed": math.ceil(nv) if nv else None,
+        "shards_needed": math.ceil(pt) if pt else None,
         "gpu": args.gpu, "status": status,
     }
     print(f"    {status} | time {tt}s | peak torch {pt} GB | "
-          f"peak nvidia-smi {nv} GB -> {row['shards_needed']} shards", flush=True)
+          f"peak nvidia-smi {nv} GB | shards (torch peak) {row['shards_needed']}", flush=True)
     return row
 
 

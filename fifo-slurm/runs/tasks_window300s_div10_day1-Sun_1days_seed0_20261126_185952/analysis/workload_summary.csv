@@ -1,0 +1,12 @@
+job_type,model,batch_size,jobs,completed,shards,runtime_alone_s,first_submit_min,last_end_min
+googlenet_32,googlenet,32,24,24,2,72.4,25.0,397.9
+googlenet_64,googlenet,64,24,24,3,135.8,0.0,440.4
+inceptionv4_32,inceptionv4,32,24,24,5,587.5,0.0,453.6
+inceptionv4_64,inceptionv4,64,23,23,7,1109.4,0.0,442.8
+patchdropout_32,patchdropout,32,26,26,3,309.8,0.0,407.5
+patchdropout_64,patchdropout,64,28,28,3,588.6,10.0,448.4
+resnet152_32,resnet152,32,30,30,4,306.3,5.0,409.0
+resnet152_64,resnet152,64,21,21,5,532.7,5.0,451.9
+stochasticdepth101_32,stochasticdepth101,32,32,32,3,166.4,0.0,442.1
+stochasticdepth101_64,stochasticdepth101,64,30,30,4,292.8,10.0,413.1
+ALL,,,262,262,2/3/4/5/7,,0.0,453.6
