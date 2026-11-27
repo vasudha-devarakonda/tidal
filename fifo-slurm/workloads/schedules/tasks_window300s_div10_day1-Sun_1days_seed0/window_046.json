@@ -1,0 +1,76 @@
+{
+  "window_index": 46,
+  "window_size_s": 300,
+  "window_start_s": 13800,
+  "trace_window_start_s": 2058600.0,
+  "day": 1,
+  "trace_tasks": 48,
+  "num_jobs": 5,
+  "jobs": [
+    {
+      "job_id": 238,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j238",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.31,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 309.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 239,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j239",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 4,
+      "peak_mem_gb": 2.25,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 306.3,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 240,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j240",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.31,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 309.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 241,
+      "job_type": "inceptionv4_64",
+      "name": "inceptionv4_64_j241",
+      "model": "inceptionv4",
+      "batch_size": 64,
+      "shards": 7,
+      "peak_mem_gb": 5.75,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 1109.4,
+      "command": "python train.py -net inceptionv4 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 242,
+      "job_type": "inceptionv4_32",
+      "name": "inceptionv4_32_j242",
+      "model": "inceptionv4",
+      "batch_size": 32,
+      "shards": 5,
+      "peak_mem_gb": 3.22,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 587.5,
+      "command": "python train.py -net inceptionv4 -b 32 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

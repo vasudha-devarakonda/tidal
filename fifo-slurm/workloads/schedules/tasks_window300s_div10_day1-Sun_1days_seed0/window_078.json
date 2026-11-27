@@ -1,0 +1,89 @@
+{
+  "window_index": 78,
+  "window_size_s": 300,
+  "window_start_s": 23400,
+  "trace_window_start_s": 2068200.0,
+  "day": 1,
+  "trace_tasks": 64,
+  "num_jobs": 6,
+  "jobs": [
+    {
+      "job_id": 396,
+      "job_type": "patchdropout_64",
+      "name": "patchdropout_64_j396",
+      "model": "patchdropout",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.95,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 588.6,
+      "command": "python train.py -net patchdropout -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 397,
+      "job_type": "stochasticdepth101_64",
+      "name": "stochasticdepth101_64_j397",
+      "model": "stochasticdepth101",
+      "batch_size": 64,
+      "shards": 4,
+      "peak_mem_gb": 2.47,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 292.8,
+      "command": "python train.py -net stochasticdepth101 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 398,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j398",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.02,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 135.8,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 399,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j399",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.02,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 135.8,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 400,
+      "job_type": "stochasticdepth101_64",
+      "name": "stochasticdepth101_64_j400",
+      "model": "stochasticdepth101",
+      "batch_size": 64,
+      "shards": 4,
+      "peak_mem_gb": 2.47,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 292.8,
+      "command": "python train.py -net stochasticdepth101 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 401,
+      "job_type": "inceptionv4_64",
+      "name": "inceptionv4_64_j401",
+      "model": "inceptionv4",
+      "batch_size": 64,
+      "shards": 7,
+      "peak_mem_gb": 5.75,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 1109.4,
+      "command": "python train.py -net inceptionv4 -b 64 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

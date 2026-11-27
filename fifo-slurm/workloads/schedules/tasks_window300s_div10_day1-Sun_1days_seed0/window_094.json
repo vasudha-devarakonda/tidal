@@ -1,0 +1,89 @@
+{
+  "window_index": 94,
+  "window_size_s": 300,
+  "window_start_s": 28200,
+  "trace_window_start_s": 2073000.0,
+  "day": 1,
+  "trace_tasks": 55,
+  "num_jobs": 6,
+  "jobs": [
+    {
+      "job_id": 485,
+      "job_type": "stochasticdepth101_32",
+      "name": "stochasticdepth101_32_j485",
+      "model": "stochasticdepth101",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.48,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 166.4,
+      "command": "python train.py -net stochasticdepth101 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 486,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j486",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.31,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 309.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 487,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j487",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.6,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 72.4,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 488,
+      "job_type": "stochasticdepth101_32",
+      "name": "stochasticdepth101_32_j488",
+      "model": "stochasticdepth101",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.48,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 166.4,
+      "command": "python train.py -net stochasticdepth101 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 489,
+      "job_type": "stochasticdepth101_32",
+      "name": "stochasticdepth101_32_j489",
+      "model": "stochasticdepth101",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.48,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 166.4,
+      "command": "python train.py -net stochasticdepth101 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 490,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j490",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.6,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 72.4,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

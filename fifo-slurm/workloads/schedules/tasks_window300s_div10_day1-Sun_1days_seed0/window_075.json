@@ -1,0 +1,50 @@
+{
+  "window_index": 75,
+  "window_size_s": 300,
+  "window_start_s": 22500,
+  "trace_window_start_s": 2067300.0,
+  "day": 1,
+  "trace_tasks": 27,
+  "num_jobs": 3,
+  "jobs": [
+    {
+      "job_id": 388,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j388",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.02,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 135.8,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 389,
+      "job_type": "stochasticdepth101_64",
+      "name": "stochasticdepth101_64_j389",
+      "model": "stochasticdepth101",
+      "batch_size": 64,
+      "shards": 4,
+      "peak_mem_gb": 2.47,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 292.8,
+      "command": "python train.py -net stochasticdepth101 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 390,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j390",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 4,
+      "peak_mem_gb": 2.25,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 306.3,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "window_index": 37,
+  "window_size_s": 300,
+  "window_start_s": 11100,
+  "trace_window_start_s": 2055900.0,
+  "day": 1,
+  "trace_tasks": 25,
+  "num_jobs": 2,
+  "jobs": [
+    {
+      "job_id": 200,
+      "job_type": "inceptionv4_32",
+      "name": "inceptionv4_32_j200",
+      "model": "inceptionv4",
+      "batch_size": 32,
+      "shards": 5,
+      "peak_mem_gb": 3.22,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 587.5,
+      "command": "python train.py -net inceptionv4 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 201,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j201",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.6,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 72.4,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

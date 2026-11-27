@@ -1,0 +1,50 @@
+{
+  "window_index": 196,
+  "window_size_s": 300,
+  "window_start_s": 58800,
+  "trace_window_start_s": 2103600.0,
+  "day": 1,
+  "trace_tasks": 27,
+  "num_jobs": 3,
+  "jobs": [
+    {
+      "job_id": 922,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j922",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 4,
+      "peak_mem_gb": 2.25,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 306.3,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 923,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j923",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 4,
+      "peak_mem_gb": 2.25,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 306.3,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 924,
+      "job_type": "patchdropout_64",
+      "name": "patchdropout_64_j924",
+      "model": "patchdropout",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.95,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 588.6,
+      "command": "python train.py -net patchdropout -b 64 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

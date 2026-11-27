@@ -1,0 +1,37 @@
+{
+  "window_index": 105,
+  "window_size_s": 300,
+  "window_start_s": 31500,
+  "trace_window_start_s": 2076300.0,
+  "day": 1,
+  "trace_tasks": 22,
+  "num_jobs": 2,
+  "jobs": [
+    {
+      "job_id": 557,
+      "job_type": "stochasticdepth101_64",
+      "name": "stochasticdepth101_64_j557",
+      "model": "stochasticdepth101",
+      "batch_size": 64,
+      "shards": 4,
+      "peak_mem_gb": 2.47,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 292.8,
+      "command": "python train.py -net stochasticdepth101 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 558,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j558",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.31,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 309.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

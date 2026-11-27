@@ -1,0 +1,89 @@
+{
+  "window_index": 277,
+  "window_size_s": 300,
+  "window_start_s": 83100,
+  "trace_window_start_s": 2127900.0,
+  "day": 1,
+  "trace_tasks": 63,
+  "num_jobs": 6,
+  "jobs": [
+    {
+      "job_id": 1326,
+      "job_type": "inceptionv4_64",
+      "name": "inceptionv4_64_j1326",
+      "model": "inceptionv4",
+      "batch_size": 64,
+      "shards": 7,
+      "peak_mem_gb": 5.75,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 1109.4,
+      "command": "python train.py -net inceptionv4 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 1327,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j1327",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.6,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 72.4,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 1328,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j1328",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.02,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 135.8,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 1329,
+      "job_type": "resnet152_64",
+      "name": "resnet152_64_j1329",
+      "model": "resnet152",
+      "batch_size": 64,
+      "shards": 5,
+      "peak_mem_gb": 3.89,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 532.7,
+      "command": "python train.py -net resnet152 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 1330,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j1330",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.6,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 72.4,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 1331,
+      "job_type": "inceptionv4_64",
+      "name": "inceptionv4_64_j1331",
+      "model": "inceptionv4",
+      "batch_size": 64,
+      "shards": 7,
+      "peak_mem_gb": 5.75,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 1109.4,
+      "command": "python train.py -net inceptionv4 -b 64 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

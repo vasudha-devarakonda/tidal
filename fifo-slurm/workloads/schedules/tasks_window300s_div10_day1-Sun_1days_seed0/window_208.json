@@ -1,0 +1,102 @@
+{
+  "window_index": 208,
+  "window_size_s": 300,
+  "window_start_s": 62400,
+  "trace_window_start_s": 2107200.0,
+  "day": 1,
+  "trace_tasks": 73,
+  "num_jobs": 7,
+  "jobs": [
+    {
+      "job_id": 961,
+      "job_type": "inceptionv4_64",
+      "name": "inceptionv4_64_j961",
+      "model": "inceptionv4",
+      "batch_size": 64,
+      "shards": 7,
+      "peak_mem_gb": 5.75,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 1109.4,
+      "command": "python train.py -net inceptionv4 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 962,
+      "job_type": "stochasticdepth101_64",
+      "name": "stochasticdepth101_64_j962",
+      "model": "stochasticdepth101",
+      "batch_size": 64,
+      "shards": 4,
+      "peak_mem_gb": 2.47,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 292.8,
+      "command": "python train.py -net stochasticdepth101 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 963,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j963",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.02,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 135.8,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 964,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j964",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.31,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 309.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 965,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j965",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.02,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 135.8,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 966,
+      "job_type": "patchdropout_64",
+      "name": "patchdropout_64_j966",
+      "model": "patchdropout",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.95,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 588.6,
+      "command": "python train.py -net patchdropout -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 967,
+      "job_type": "inceptionv4_64",
+      "name": "inceptionv4_64_j967",
+      "model": "inceptionv4",
+      "batch_size": 64,
+      "shards": 7,
+      "peak_mem_gb": 5.75,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 1109.4,
+      "command": "python train.py -net inceptionv4 -b 64 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

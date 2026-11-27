@@ -1,0 +1,50 @@
+{
+  "window_index": 113,
+  "window_size_s": 300,
+  "window_start_s": 33900,
+  "trace_window_start_s": 2078700.0,
+  "day": 1,
+  "trace_tasks": 34,
+  "num_jobs": 3,
+  "jobs": [
+    {
+      "job_id": 594,
+      "job_type": "inceptionv4_32",
+      "name": "inceptionv4_32_j594",
+      "model": "inceptionv4",
+      "batch_size": 32,
+      "shards": 5,
+      "peak_mem_gb": 3.22,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 587.5,
+      "command": "python train.py -net inceptionv4 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 595,
+      "job_type": "stochasticdepth101_64",
+      "name": "stochasticdepth101_64_j595",
+      "model": "stochasticdepth101",
+      "batch_size": 64,
+      "shards": 4,
+      "peak_mem_gb": 2.47,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 292.8,
+      "command": "python train.py -net stochasticdepth101 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 596,
+      "job_type": "inceptionv4_32",
+      "name": "inceptionv4_32_j596",
+      "model": "inceptionv4",
+      "batch_size": 32,
+      "shards": 5,
+      "peak_mem_gb": 3.22,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 587.5,
+      "command": "python train.py -net inceptionv4 -b 32 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

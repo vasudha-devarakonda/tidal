@@ -1,0 +1,24 @@
+{
+  "window_index": 194,
+  "window_size_s": 300,
+  "window_start_s": 58200,
+  "trace_window_start_s": 2103000.0,
+  "day": 1,
+  "trace_tasks": 9,
+  "num_jobs": 1,
+  "jobs": [
+    {
+      "job_id": 919,
+      "job_type": "stochasticdepth101_32",
+      "name": "stochasticdepth101_32_j919",
+      "model": "stochasticdepth101",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.48,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 166.4,
+      "command": "python train.py -net stochasticdepth101 -b 32 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

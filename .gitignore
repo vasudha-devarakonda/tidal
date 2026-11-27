@@ -18,17 +18,9 @@ cluster-trace-gpu-v2020/jobs_per_second.*
 fifo-slurm/*.out
 
 
-# CIFAR-100 (symlink to ~/rockmate/examples/data)
 fifo-slurm/workloads/data
 
-# training output
 fifo-slurm/workloads/logs/
 fifo-slurm/workloads/results.csv
 fifo-slurm/workloads/profiles/train_rows.csv
 
-# generated workloads (re-create with generate_workload.py)
-fifo-slurm/workloads/schedules/
-
-# ---- trace/ generated outputs ----
-trace/job_workloads/
-trace/window_histograms/

@@ -1,0 +1,76 @@
+{
+  "window_index": 50,
+  "window_size_s": 300,
+  "window_start_s": 15000,
+  "trace_window_start_s": 2059800.0,
+  "day": 1,
+  "trace_tasks": 47,
+  "num_jobs": 5,
+  "jobs": [
+    {
+      "job_id": 262,
+      "job_type": "stochasticdepth101_32",
+      "name": "stochasticdepth101_32_j262",
+      "model": "stochasticdepth101",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.48,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 166.4,
+      "command": "python train.py -net stochasticdepth101 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 263,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j263",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.02,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 135.8,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 264,
+      "job_type": "patchdropout_64",
+      "name": "patchdropout_64_j264",
+      "model": "patchdropout",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.95,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 588.6,
+      "command": "python train.py -net patchdropout -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 265,
+      "job_type": "stochasticdepth101_32",
+      "name": "stochasticdepth101_32_j265",
+      "model": "stochasticdepth101",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.48,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 166.4,
+      "command": "python train.py -net stochasticdepth101 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 266,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j266",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 4,
+      "peak_mem_gb": 2.25,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 306.3,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

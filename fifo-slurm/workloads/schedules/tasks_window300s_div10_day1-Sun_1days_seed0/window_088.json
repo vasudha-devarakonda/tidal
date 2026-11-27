@@ -1,0 +1,50 @@
+{
+  "window_index": 88,
+  "window_size_s": 300,
+  "window_start_s": 26400,
+  "trace_window_start_s": 2071200.0,
+  "day": 1,
+  "trace_tasks": 28,
+  "num_jobs": 3,
+  "jobs": [
+    {
+      "job_id": 450,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j450",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.31,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 309.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 451,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j451",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.31,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 309.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 452,
+      "job_type": "stochasticdepth101_64",
+      "name": "stochasticdepth101_64_j452",
+      "model": "stochasticdepth101",
+      "batch_size": 64,
+      "shards": 4,
+      "peak_mem_gb": 2.47,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 292.8,
+      "command": "python train.py -net stochasticdepth101 -b 64 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}
