@@ -1,0 +1,36 @@
+# Slurm settings on csce-nguyen-s6.engr.tamu.edu - saved 2026-11-27 06:46:58
+
+## scontrol show config (running slurmctld)
+ClusterName             = single-node
+GresTypes               = gpu,shard
+PreemptMode             = OFF
+PreemptType             = (null)
+PriorityType            = priority/basic
+SchedulerParameters     = (null)
+SchedulerType           = sched/builtin
+SelectType              = select/cons_tres
+SelectTypeParameters    = CR_CPU_MEMORY
+SLURM_VERSION           = 23.11.4
+
+## /etc/slurm/slurm.conf
+SchedulerType=sched/builtin
+SelectType=select/cons_tres
+SelectTypeParameters=CR_CPU_Memory,LL_SHARED_GRES
+PriorityType=priority/basic
+GresTypes=gpu,shard
+NodeName=csce-nguyen-s6 CPUs=48 Boards=1 SocketsPerBoard=2 CoresPerSocket=12 ThreadsPerCore=2 RealMemory=191888 Gres=gpu:a16:4,shard:60 State=UNKNOWN
+PartitionName=gpu Nodes=csce-nguyen-s6 Default=YES MaxTime=INFINITE State=UP
+
+## /etc/slurm/gres.conf
+Name=gpu Type=a16 File=/dev/nvidia0
+Name=gpu Type=a16 File=/dev/nvidia1
+Name=gpu Type=a16 File=/dev/nvidia2
+Name=gpu Type=a16 File=/dev/nvidia3
+Name=shard Count=15 File=/dev/nvidia0
+Name=shard Count=15 File=/dev/nvidia1
+Name=shard Count=15 File=/dev/nvidia2
+Name=shard Count=15 File=/dev/nvidia3
+
+## node
+   Gres=gpu:a16:4,shard:a16:60
+   CfgTRES=cpu=48,mem=191888M,billing=48
