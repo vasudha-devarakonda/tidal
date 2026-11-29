@@ -1,0 +1,76 @@
+{
+  "window_index": 43,
+  "window_size_s": 300,
+  "window_start_s": 12900,
+  "trace_window_start_s": 2057700.0,
+  "day": 1,
+  "trace_tasks": 46,
+  "num_jobs": 5,
+  "jobs": [
+    {
+      "job_id": 217,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j217",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 4,
+      "peak_mem_gb": 2.25,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 306.3,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 218,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j218",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.31,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 309.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 219,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j219",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.31,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 309.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 220,
+      "job_type": "resnet152_64",
+      "name": "resnet152_64_j220",
+      "model": "resnet152",
+      "batch_size": 64,
+      "shards": 5,
+      "peak_mem_gb": 3.89,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 532.7,
+      "command": "python train.py -net resnet152 -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 221,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j221",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.02,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 135.8,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

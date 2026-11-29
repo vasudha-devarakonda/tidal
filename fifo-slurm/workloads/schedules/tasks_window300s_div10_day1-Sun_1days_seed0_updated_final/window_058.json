@@ -1,0 +1,63 @@
+{
+  "window_index": 58,
+  "window_size_s": 300,
+  "window_start_s": 17400,
+  "trace_window_start_s": 2062200.0,
+  "day": 1,
+  "trace_tasks": 44,
+  "num_jobs": 4,
+  "jobs": [
+    {
+      "job_id": 310,
+      "job_type": "patchdropout_64",
+      "name": "patchdropout_64_j310",
+      "model": "patchdropout",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.95,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 588.6,
+      "command": "python train.py -net patchdropout -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 311,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j311",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.31,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 309.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 312,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j312",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.02,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 135.8,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 313,
+      "job_type": "patchdropout_64",
+      "name": "patchdropout_64_j313",
+      "model": "patchdropout",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.95,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 588.6,
+      "command": "python train.py -net patchdropout -b 64 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

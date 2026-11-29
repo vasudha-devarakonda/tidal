@@ -1,0 +1,89 @@
+{
+  "window_index": 60,
+  "window_size_s": 300,
+  "window_start_s": 18000,
+  "trace_window_start_s": 2062800.0,
+  "day": 1,
+  "trace_tasks": 55,
+  "num_jobs": 6,
+  "jobs": [
+    {
+      "job_id": 318,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j318",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.6,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 72.4,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 319,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j319",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 4,
+      "peak_mem_gb": 2.25,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 306.3,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 320,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j320",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.6,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 72.4,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 321,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j321",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.6,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 72.4,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 322,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j322",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.6,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 72.4,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval"
+    },
+    {
+      "job_id": 323,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j323",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.6,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 72.4,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval"
+    }
+  ]
+}

@@ -12,7 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TIDAL = os.path.dirname(HERE)
 PROFILES = os.path.join(TIDAL, "fifo-slurm", "workloads", "profiles")
 DEFAULT_OUT = os.path.join(TIDAL, "fifo-slurm", "workloads", "schedules")
-MODELS = ["resnet152", "inceptionv4", "googlenet", "patchdropout", "stochasticdepth101"]
+MODELS = ["resnet152", "googlenet", "patchdropout"]
 BATCHES = [32, 64]
 DAY_NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
 WEEK0 = pd.Timestamp("1970-01-25 00:00", tz="Asia/Shanghai").timestamp()   # same Sunday as Figure 3
@@ -75,7 +75,7 @@ def main():
     n_jobs = np.rint(counts / a.divide).astype(int)
 
     tag = (f"tasks_window{W:g}s_div{a.divide:g}_day{a.day}-{DAY_NAMES[a.day - 1]}"
-           f"_{a.days}days_seed{a.seed}")
+           f"_{a.days}days_seed{a.seed}_updated")
     out = os.path.join(a.out_dir, tag)
     os.makedirs(out, exist_ok=True)
 

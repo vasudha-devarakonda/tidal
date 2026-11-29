@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "window": 300,
+    "divide": 10,
+    "day": 1,
+    "days": 1,
+    "seed": 0,
+    "epochs": 2,
+    "iters": 500,
+    "out_dir": "/home/vasudha.devarakonda/tidal/fifo-slurm/workloads/schedules"
+  },
+  "job_types": [
+    "resnet152_32",
+    "resnet152_64",
+    "googlenet_32",
+    "googlenet_64",
+    "patchdropout_32",
+    "patchdropout_64"
+  ],
+  "num_windows": 288,
+  "total_trace_tasks": 13562,
+  "total_jobs": 1361,
+  "jobs_per_window": {
+    "min": 1,
+    "mean": 4.73,
+    "max": 29
+  },
+  "job_type_counts": {
+    "googlenet_32": 218,
+    "googlenet_64": 241,
+    "patchdropout_32": 232,
+    "patchdropout_64": 236,
+    "resnet152_32": 203,
+    "resnet152_64": 231
+  },
+  "total_expected_gpu_seconds": 444526.8
+}
