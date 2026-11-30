@@ -1,0 +1,58 @@
+{
+  "measured_from": [
+    "/home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_20261127_122656"
+  ],
+  "written": "2026-11-27T13:36:32",
+  "types": {
+    "googlenet_32": {
+      "floor_mib": 130,
+      "saved_activations_mib": 418,
+      "jobs_measured": 6
+    },
+    "googlenet_64": {
+      "floor_mib": 170,
+      "saved_activations_mib": 835,
+      "jobs_measured": 13
+    },
+    "inceptionv4_32": {
+      "floor_mib": 559,
+      "saved_activations_mib": 2718,
+      "jobs_measured": 5
+    },
+    "inceptionv4_64": {
+      "floor_mib": 963,
+      "saved_activations_mib": 5436,
+      "jobs_measured": 11
+    },
+    "patchdropout_32": {
+      "floor_mib": 1642,
+      "saved_activations_mib": 966,
+      "jobs_measured": 10
+    },
+    "patchdropout_64": {
+      "floor_mib": 1642,
+      "saved_activations_mib": 1608,
+      "jobs_measured": 6
+    },
+    "resnet152_32": {
+      "floor_mib": 748,
+      "saved_activations_mib": 1693,
+      "jobs_measured": 11
+    },
+    "resnet152_64": {
+      "floor_mib": 1010,
+      "saved_activations_mib": 3383,
+      "jobs_measured": 4
+    },
+    "stochasticdepth101_32": {
+      "floor_mib": 547,
+      "saved_activations_mib": 1136,
+      "jobs_measured": 10
+    },
+    "stochasticdepth101_64": {
+      "floor_mib": 621,
+      "saved_activations_mib": 2223,
+      "jobs_measured": 5
+    }
+  }
+}

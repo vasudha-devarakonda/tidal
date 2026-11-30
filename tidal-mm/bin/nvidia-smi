@@ -1,0 +1,18 @@
+#!/bin/bash
+# nvidia-smi shim for the per-GPU orchestrators (replay_mm.py puts this folder
+# first on each orchestrator's PATH, with MM_GPU_INDEX set).
+#
+# mm/orchestrator2.cpp reads GPU capacity and used memory with
+# `nvidia-smi --query-gpu=... ` and takes the FIRST line, i.e. always GPU 0;
+# this driver's nvidia-smi ignores CUDA_VISIBLE_DEVICES. Adding `-i N` to
+# --query-gpu calls makes the orchestrator for GPU N see GPU N. Every other call
+# (e.g. --query-compute-apps, which is keyed by pid) passes through unchanged.
+REAL="${MM_REAL_NVIDIA_SMI:-/usr/bin/nvidia-smi}"
+if [[ -n "${MM_GPU_INDEX:-}" ]]; then
+  for a in "$@"; do
+    if [[ "$a" == --query-gpu=* ]]; then
+      exec "$REAL" -i "$MM_GPU_INDEX" "$@"
+    fi
+  done
+fi
+exec "$REAL" "$@"
