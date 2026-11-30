@@ -1,0 +1,16 @@
+[2026-11-30 01:14:52] session /home/tiendat.ng.cs/tidal/mother_runs/20261130_011452 | SCHEDULE=/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/schedules/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final WINDOWS=10 MM_MODES='0 1' PY=/home/tiendat.ng.cs/anaconda3/envs/pytorch_mm/bin/python | pid 1592973
+[2026-11-30 01:14:53] step 1: FIFO (Slurm), 10 windows
+[2026-11-30 05:11:18] step 1 exited 0 | run /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_20261130_011453
+[2026-11-30 05:11:18] step 2: mm -mode 0 (memory-aware admission), 10 windows
+[2026-11-30 09:44:20] step 2 (-mode 0) exited 0 | run /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm0_memory_20261130_051118
+[2026-11-30 09:44:20] step 2: mm -mode 1 (memory-aware admission), 10 windows
+[2026-11-30 14:23:53] step 2 (-mode 1) exited 0 | run /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm1_memory_20261130_094420
+[2026-11-30 14:23:53] step 3: analysis
+[2026-11-30 14:23:53] analysis of /home/tiendat.ng.cs/tidal/mother_runs/20261130_011452
+[2026-11-30 14:23:55]   analyzed fifo: /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_20261130_011453/analysis/
+[2026-11-30 14:23:56]   analyzed mm0: /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm0_memory_20261130_051118/analysis/
+[2026-11-30 14:23:58]   analyzed mm1: /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm1_memory_20261130_094420/analysis/
+[2026-11-30 14:23:58]   nbconvert not available: open analysis/compare_fifo_mm.ipynb with COMPARE_RUNS=/home/tiendat.ng.cs/tidal/mother_runs/20261130_011452/runs.txt
+[2026-11-30 14:23:58] analysis done: 3 run(s) analyzed, 0 failure(s)
+[2026-11-30 14:23:58] step 3 exited 0
+[2026-11-30 14:23:58] done

@@ -1,0 +1,3 @@
+fifo /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_20261130_011453
+mm0 /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm0_memory_20261130_051118
+mm1 /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm1_memory_20261130_094420

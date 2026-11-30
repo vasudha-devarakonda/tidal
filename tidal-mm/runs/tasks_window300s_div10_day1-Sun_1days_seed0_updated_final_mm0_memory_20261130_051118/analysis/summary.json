@@ -1,0 +1,112 @@
+{
+  "run": "tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm0_memory_20261130_051118",
+  "settings": {
+    "schedule": "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/schedules/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final",
+    "max_windows": 10,
+    "speedup": 1.0,
+    "poll": 60,
+    "gpus": "0,1,2,3",
+    "placement": "shards",
+    "admission": "memory",
+    "floors": "/home/tiendat.ng.cs/tidal/tidal-mm/floors.json",
+    "admit_frac": 0.9,
+    "ctx_mib": 150,
+    "mode": 0,
+    "config": null,
+    "min_gb": null,
+    "orch_args": "",
+    "base_port": 12400,
+    "iter_limit": 0,
+    "python": "/home/tiendat.ng.cs/anaconda3/envs/pytorch_mm/bin/python",
+    "orchestrator": "/home/tiendat.ng.cs/pytorch-2.3.0/mm/orchestrator",
+    "data_dir": "/home/tiendat.ng.cs/pytorch-2.3.0/experiments/work/data",
+    "out_root": "/home/tiendat.ng.cs/tidal/tidal-mm/runs",
+    "dry_run": false,
+    "windows": 10,
+    "jobs": 86,
+    "system": "mm"
+  },
+  "jobs": 86,
+  "states": {
+    "COMPLETED": 86
+  },
+  "makespan_min": 272.9,
+  "wait_s": {
+    "n": 86,
+    "mean": 2185.49,
+    "median": 1284.0,
+    "p95": 6762.0,
+    "max": 7041.0
+  },
+  "run_s": {
+    "n": 86,
+    "mean": 4306.87,
+    "median": 3289.5,
+    "p95": 12215.0,
+    "max": 13421.0
+  },
+  "slowdown": {
+    "n": 86,
+    "mean": 16.52,
+    "median": 18.7,
+    "p95": 29.36,
+    "max": 30.78
+  },
+  "slowdown_by_type": {
+    "googlenet_32": {
+      "n": 12,
+      "mean": 25.06,
+      "median": 26.61,
+      "p95": 29.09,
+      "max": 29.09
+    },
+    "googlenet_64": {
+      "n": 19,
+      "mean": 20.16,
+      "median": 20.02,
+      "p95": 29.59,
+      "max": 29.59
+    },
+    "patchdropout_32": {
+      "n": 16,
+      "mean": 6.64,
+      "median": 6.9,
+      "p95": 7.12,
+      "max": 7.12
+    },
+    "patchdropout_64": {
+      "n": 15,
+      "mean": 6.49,
+      "median": 6.9,
+      "p95": 7.12,
+      "max": 7.12
+    },
+    "resnet152_32": {
+      "n": 14,
+      "mean": 24.6,
+      "median": 23.31,
+      "p95": 30.78,
+      "max": 30.78
+    },
+    "resnet152_64": {
+      "n": 10,
+      "mean": 18.94,
+      "median": 22.5,
+      "p95": 25.19,
+      "max": 25.19
+    }
+  },
+  "jobs_per_gpu": {
+    "gpu0": 20,
+    "gpu1": 17,
+    "gpu2": 24,
+    "gpu3": 25
+  },
+  "max_pending": 51,
+  "peak_gpu_used_mb": {
+    "gpu0": 13999.0,
+    "gpu1": 13833.0,
+    "gpu2": 13545.0,
+    "gpu3": 13507.0
+  }
+}

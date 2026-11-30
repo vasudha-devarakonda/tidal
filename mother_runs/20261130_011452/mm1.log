@@ -1,0 +1,465 @@
+schedule: tasks_window300s_div10_day1-Sun_1days_seed0_updated_final
+windows: 10 | jobs: 86 | speedup 1x | last window launched after 45.0 min
+GPUs [0, 1, 2, 3] | placement shards | orchestrator -m 1 | admission memory (fill 0.9 of budget, 150 MiB/job outside limits)
+run dir: /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm1_memory_20261130_094420
+
+orchestrators listening on ports [12400, 12401, 12402, 12403], budgets GiB [14.25, 14.25, 14.25, 14.25]
+09:44:23  launch patchdropout_64_j0_1         gpu 0  window 0  waited      0s
+09:44:23  launch googlenet_64_j1_2            gpu 1  window 0  waited      0s
+09:44:23  launch googlenet_64_j2_3            gpu 2  window 0  waited      0s
+09:44:23  launch resnet152_64_j3_4            gpu 3  window 0  waited      0s
+09:44:23  launch resnet152_64_j4_5            gpu 0  window 0  waited      0s
+09:44:23  queued   0  starting   5  training   0  done   0/86  jobs/GPU [2, 1, 1, 1]  GB used  0.0  0.0  0.0  0.0
+09:45:23  queued   0  starting   0  training   5  done   0/86  jobs/GPU [2, 1, 1, 1]  GB used  6.1  1.0  1.0  4.0
+09:46:23  queued   0  starting   0  training   5  done   0/86  jobs/GPU [2, 1, 1, 1]  GB used  6.1  1.0  1.0  4.0
+09:47:23  queued   0  starting   0  training   5  done   0/86  jobs/GPU [2, 1, 1, 1]  GB used  6.1  1.0  1.0  4.0
+09:48:23  queued   0  starting   0  training   5  done   0/86  jobs/GPU [2, 1, 1, 1]  GB used  6.1  1.0  1.0  4.0
+09:49:23  launch resnet152_32_j5_6            gpu 1  window 1  waited      0s
+09:49:23  launch resnet152_32_j6_7            gpu 2  window 1  waited      0s
+09:49:23  launch resnet152_32_j7_8            gpu 3  window 1  waited      0s
+09:49:23  launch resnet152_64_j8_9            gpu 1  window 1  waited      0s
+09:49:23  launch patchdropout_32_j9_10        gpu 2  window 1  waited      0s
+09:49:23  launch googlenet_64_j10_11          gpu 0  window 1  waited      0s
+09:49:23  queued   0  starting   6  training   5  done   0/86  jobs/GPU [3, 3, 3, 2]  GB used  6.1  1.0  1.0  4.0
+09:50:23  queued   0  starting   0  training  11  done   0/86  jobs/GPU [3, 3, 3, 2]  GB used  7.1  7.5  4.8  6.5
+09:51:24  queued   0  starting   0  training  11  done   0/86  jobs/GPU [3, 3, 3, 2]  GB used  7.1  7.5  4.8  6.5
+09:52:24  queued   0  starting   0  training  11  done   0/86  jobs/GPU [3, 3, 3, 2]  GB used  7.1  7.5  4.8  6.5
+09:52:54  done   googlenet_64_j2_3            gpu 2  COMPLETED      511s (alone 136s)
+09:52:57  done   googlenet_64_j1_2            gpu 1  COMPLETED      514s (alone 136s)
+09:53:24  queued   0  starting   0  training   9  done   2/86  jobs/GPU [3, 2, 2, 2]  GB used  7.1  6.5  3.8  6.5
+09:54:23  launch patchdropout_64_j11_12       gpu 2  window 2  waited      0s
+09:54:23  launch googlenet_64_j12_13          gpu 1  window 2  waited      0s
+09:54:23  launch googlenet_64_j13_14          gpu 3  window 2  waited      0s
+09:54:23  launch patchdropout_64_j14_15       gpu 2  window 2  waited      0s
+09:54:23  launch patchdropout_32_j15_16       gpu 0  window 2  waited      0s
+09:54:23  queued   0  starting   5  training   9  done   2/86  jobs/GPU [4, 3, 4, 3]  GB used  7.1  6.5  3.8  6.5
+09:55:23  queued   0  starting   0  training  14  done   2/86  jobs/GPU [4, 3, 4, 3]  GB used  8.5  7.5  8.0  7.4
+09:56:23  queued   0  starting   0  training  14  done   2/86  jobs/GPU [4, 3, 4, 3]  GB used  8.5  7.5  8.0  7.4
+09:57:23  queued   0  starting   0  training  14  done   2/86  jobs/GPU [4, 3, 4, 3]  GB used  8.5  7.5  8.0  7.4
+09:58:23  queued   0  starting   0  training  14  done   2/86  jobs/GPU [4, 3, 4, 3]  GB used  8.5  7.5  8.0  7.4
+09:59:23  launch googlenet_64_j16_17          gpu 1  window 3  waited      1s
+09:59:23  launch googlenet_64_j17_18          gpu 3  window 3  waited      1s
+09:59:23  launch googlenet_64_j18_19          gpu 2  window 3  waited      1s
+09:59:23  launch patchdropout_64_j19_20       gpu 0  window 3  waited      1s
+09:59:23  launch resnet152_64_j20_21          gpu 1  window 3  waited      1s
+09:59:23  launch patchdropout_32_j21_22       gpu 3  window 3  waited      1s
+09:59:23  launch patchdropout_32_j22_23       gpu 2  window 3  waited      1s
+09:59:23  launch resnet152_32_j23_24          gpu 0  window 3  waited      1s
+09:59:23  launch googlenet_32_j24_25          gpu 3  window 3  waited      1s
+09:59:24  queued   0  starting   9  training  14  done   2/86  jobs/GPU [6, 5, 6, 6]  GB used  8.5  7.5  8.0  7.4
+10:00:24  queued   0  starting   0  training  23  done   2/86  jobs/GPU [6, 5, 6, 6]  GB used 12.1 11.1 10.3 10.4
+10:01:23  queued   0  starting   0  training  23  done   2/86  jobs/GPU [6, 5, 6, 6]  GB used 12.2 12.5 10.3 10.4
+10:02:23  queued   0  starting   0  training  23  done   2/86  jobs/GPU [6, 5, 6, 6]  GB used 12.4 12.5 10.3 10.4
+10:03:23  queued   0  starting   0  training  23  done   2/86  jobs/GPU [6, 5, 6, 6]  GB used 11.7 12.5 10.3 10.4
+10:04:23  launch patchdropout_64_j25_26       gpu 2  window 4  waited      1s
+10:04:23  launch googlenet_64_j26_27          gpu 1  window 4  waited      1s
+10:04:23  launch resnet152_32_j27_28          gpu 3  window 4  waited      1s
+10:04:23  launch patchdropout_32_j28_29       gpu 1  window 4  waited      1s
+10:04:23  queued   4  starting   4  training  23  done   2/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 12.5 10.3 10.4
+10:05:24  queued   4  starting   0  training  27  done   2/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 13.4 12.0 12.7
+10:06:24  queued   4  starting   0  training  27  done   2/86  jobs/GPU [6, 7, 7, 7]  GB used 12.1 13.4 11.8 12.6
+10:07:23  queued   4  starting   0  training  27  done   2/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 13.4 12.0 12.7
+10:08:23  queued   4  starting   0  training  27  done   2/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 13.4 12.0 12.5
+10:09:24  queued  10  starting   0  training  27  done   2/86  jobs/GPU [6, 7, 7, 7]  GB used 12.0 13.4 12.0 12.7
+10:10:24  queued  10  starting   0  training  27  done   2/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 12.5 12.1 12.8
+10:11:23  queued  10  starting   0  training  27  done   2/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 13.5 11.2 12.7
+10:12:23  queued  10  starting   0  training  27  done   2/86  jobs/GPU [6, 7, 7, 7]  GB used 11.9 12.5 12.0 12.8
+10:12:44  done   patchdropout_32_j9_10        gpu 2  COMPLETED     1401s (alone 310s)
+10:12:44  launch patchdropout_32_j29_30       gpu 2  window 4  waited    501s
+10:13:23  queued   9  starting   0  training  27  done   3/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 12.8 12.1 12.7
+10:14:24  queued  14  starting   0  training  27  done   3/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 13.2 12.0 12.7
+10:15:23  queued  14  starting   0  training  27  done   3/86  jobs/GPU [6, 7, 7, 7]  GB used 12.0 13.1 12.0 12.7
+10:16:23  queued  14  starting   0  training  27  done   3/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 13.4 11.9 12.7
+10:17:23  queued  14  starting   0  training  27  done   3/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 13.3 11.3 11.7
+10:18:24  queued  14  starting   0  training  27  done   3/86  jobs/GPU [6, 7, 7, 7]  GB used 12.5 13.4 12.1 12.7
+10:19:23  queued  22  starting   0  training  27  done   3/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 13.3 12.0 11.6
+10:20:23  queued  22  starting   0  training  27  done   3/86  jobs/GPU [6, 7, 7, 7]  GB used 12.4 13.4 12.0 12.7
+10:20:46  done   googlenet_32_j24_25          gpu 3  COMPLETED     1283s (alone 72s)
+10:20:46  launch patchdropout_64_j30_31       gpu 3  window 4  waited    984s
+10:21:24  queued  21  starting   0  training  27  done   4/86  jobs/GPU [6, 7, 7, 7]  GB used 12.5 13.4 11.9 12.3
+10:21:43  done   googlenet_64_j10_11          gpu 0  COMPLETED     1939s (alone 136s)
+10:22:24  queued  21  starting   0  training  26  done   5/86  jobs/GPU [5, 7, 7, 7]  GB used 11.0 13.4 11.2 12.9
+10:23:03  done   patchdropout_32_j15_16       gpu 0  COMPLETED     1720s (alone 310s)
+10:23:03  launch resnet152_64_j31_32          gpu 0  window 4  waited   1120s
+10:23:03  launch resnet152_32_j32_33          gpu 0  window 4  waited   1120s
+10:23:03  launch patchdropout_64_j33_34       gpu 0  window 5  waited    820s
+10:23:23  queued  18  starting   2  training  26  done   6/86  jobs/GPU [7, 7, 7, 7]  GB used 12.5 13.4 12.0 12.9
+10:24:24  queued  38  starting   0  training  28  done   6/86  jobs/GPU [7, 7, 7, 7]  GB used 12.5 13.4 12.0 13.0
+10:25:06  done   patchdropout_64_j0_1         gpu 0  COMPLETED     2443s (alone 589s)
+10:25:06  launch resnet152_32_j34_35          gpu 0  window 5  waited    943s
+10:25:24  queued  37  starting   1  training  27  done   7/86  jobs/GPU [7, 7, 7, 7]  GB used 13.0 13.4 12.1 13.0
+10:26:23  queued  37  starting   0  training  28  done   7/86  jobs/GPU [7, 7, 7, 7]  GB used 12.5 13.4 11.8 13.0
+10:27:23  queued  37  starting   0  training  28  done   7/86  jobs/GPU [7, 7, 7, 7]  GB used 13.7 13.4 12.0 13.0
+10:28:24  queued  37  starting   0  training  28  done   7/86  jobs/GPU [7, 7, 7, 7]  GB used 13.3 13.5 12.0 13.1
+10:29:23  queued  51  starting   0  training  28  done   7/86  jobs/GPU [7, 7, 7, 7]  GB used 13.0 13.4 11.5 13.1
+10:30:24  queued  51  starting   0  training  28  done   7/86  jobs/GPU [7, 7, 7, 7]  GB used 13.7 12.9 12.1 12.4
+10:31:02  done   googlenet_64_j13_14          gpu 3  COMPLETED     2199s (alone 136s)
+10:31:02  launch googlenet_64_j35_36          gpu 3  window 5  waited   1299s
+10:31:15  done   googlenet_64_j12_13          gpu 1  COMPLETED     2212s (alone 136s)
+10:31:15  launch resnet152_32_j36_37          gpu 1  window 5  waited   1312s
+10:31:24  queued  49  starting   1  training  27  done   9/86  jobs/GPU [7, 7, 7, 7]  GB used 13.4 11.7 12.0 12.4
+10:32:23  queued  49  starting   0  training  28  done   9/86  jobs/GPU [7, 7, 7, 7]  GB used 13.2 13.6 12.1 12.8
+10:33:22  done   patchdropout_32_j21_22       gpu 3  COMPLETED     2039s (alone 310s)
+10:33:22  launch resnet152_64_j37_38          gpu 3  window 5  waited   1439s
+10:33:22  launch googlenet_32_j38_39          gpu 3  window 5  waited   1439s
+10:33:22  launch googlenet_32_j39_40          gpu 3  window 6  waited   1139s
+10:33:22  launch googlenet_32_j40_41          gpu 3  window 6  waited   1139s
+10:33:23  queued  45  starting   4  training  27  done  10/86  jobs/GPU [7, 7, 7, 10]  GB used 13.6 13.5 11.4 11.0
+10:34:24  queued  45  starting   0  training  31  done  10/86  jobs/GPU [7, 7, 7, 10]  GB used 13.0 12.3 12.0 13.5
+10:35:23  queued  45  starting   0  training  31  done  10/86  jobs/GPU [7, 7, 7, 10]  GB used 13.7 13.5 12.0 12.9
+10:35:24  done   patchdropout_32_j22_23       gpu 2  COMPLETED     2161s (alone 310s)
+10:35:24  launch resnet152_32_j41_42          gpu 2  window 6  waited   1262s
+10:36:24  queued  44  starting   0  training  31  done  11/86  jobs/GPU [7, 7, 7, 10]  GB used 13.4 13.4 12.2 11.3
+10:37:24  queued  44  starting   0  training  31  done  11/86  jobs/GPU [7, 7, 7, 10]  GB used 13.4 13.5 12.6 13.4
+10:38:24  queued  44  starting   0  training  31  done  11/86  jobs/GPU [7, 7, 7, 10]  GB used 13.1 12.8 12.6 13.6
+10:39:24  queued  44  starting   0  training  31  done  11/86  jobs/GPU [7, 7, 7, 10]  GB used 13.0 13.6 11.8 14.0
+10:40:02  done   patchdropout_32_j28_29       gpu 1  COMPLETED     2139s (alone 310s)
+10:40:02  launch resnet152_32_j42_43          gpu 1  window 6  waited   1539s
+10:40:02  launch resnet152_32_j43_44          gpu 1  window 6  waited   1539s
+10:40:02  launch resnet152_32_j44_45          gpu 1  window 7  waited   1239s
+10:40:23  queued  41  starting   3  training  30  done  12/86  jobs/GPU [7, 9, 7, 10]  GB used 13.7 11.9 12.6 14.0
+10:41:24  queued  41  starting   0  training  33  done  12/86  jobs/GPU [7, 9, 7, 10]  GB used 12.8 13.2 12.1 13.6
+10:42:23  queued  41  starting   0  training  33  done  12/86  jobs/GPU [7, 9, 7, 10]  GB used 13.7 13.0 12.6 13.4
+10:43:24  queued  41  starting   0  training  33  done  12/86  jobs/GPU [7, 9, 7, 10]  GB used 12.9 13.2 12.5 13.9
+10:44:24  queued  41  starting   0  training  33  done  12/86  jobs/GPU [7, 9, 7, 10]  GB used 13.7 13.0 12.6 13.4
+10:44:37  done   googlenet_64_j16_17          gpu 1  COMPLETED     2713s (alone 136s)
+10:45:24  queued  41  starting   0  training  32  done  13/86  jobs/GPU [7, 8, 7, 10]  GB used 12.3 12.7 12.6 13.8
+10:46:13  done   googlenet_64_j18_19          gpu 2  COMPLETED     2810s (alone 136s)
+10:46:24  queued  41  starting   0  training  31  done  14/86  jobs/GPU [7, 8, 6, 10]  GB used 13.6 13.3 12.0 13.9
+10:47:20  done   googlenet_64_j17_18          gpu 3  COMPLETED     2876s (alone 136s)
+10:47:24  queued  41  starting   0  training  30  done  15/86  jobs/GPU [7, 8, 6, 9]  GB used 13.0 12.9 11.9 12.8
+10:48:23  queued  41  starting   0  training  30  done  15/86  jobs/GPU [7, 8, 6, 9]  GB used 13.6 13.1 11.9 12.3
+10:49:05  done   patchdropout_32_j29_30       gpu 2  COMPLETED     2181s (alone 310s)
+10:49:05  launch patchdropout_32_j45_46       gpu 2  window 7  waited   1783s
+10:49:05  launch googlenet_64_j46_47          gpu 3  window 7  waited   1783s
+10:49:05  launch googlenet_64_j47_48          gpu 1  window 7  waited   1783s
+10:49:05  launch resnet152_64_j48_49          gpu 1  window 7  waited   1783s
+10:49:05  launch googlenet_64_j49_50          gpu 3  window 7  waited   1783s
+10:49:24  queued  36  starting   4  training  30  done  16/86  jobs/GPU [7, 10, 6, 11]  GB used 13.6 12.1 11.6 12.8
+10:50:23  queued  36  starting   0  training  34  done  16/86  jobs/GPU [7, 10, 6, 11]  GB used 13.4 12.6 11.9 13.4
+10:51:24  queued  36  starting   0  training  34  done  16/86  jobs/GPU [7, 10, 6, 11]  GB used 13.0 13.1 10.7 13.8
+10:52:24  queued  36  starting   0  training  34  done  16/86  jobs/GPU [7, 10, 6, 11]  GB used 13.7 12.1 11.9 13.8
+10:53:23  queued  36  starting   0  training  34  done  16/86  jobs/GPU [7, 10, 6, 11]  GB used 13.3 13.2 11.3 14.1
+10:53:56  done   googlenet_64_j26_27          gpu 1  COMPLETED     2973s (alone 136s)
+10:54:24  queued  36  starting   0  training  33  done  17/86  jobs/GPU [7, 9, 6, 11]  GB used 13.4 13.2 11.3 13.6
+10:55:23  queued  36  starting   0  training  33  done  17/86  jobs/GPU [7, 9, 6, 11]  GB used 12.7 13.0 11.9 13.9
+10:56:24  queued  36  starting   0  training  33  done  17/86  jobs/GPU [7, 9, 6, 11]  GB used 13.2 12.9 11.9 13.6
+10:56:29  done   patchdropout_64_j11_12       gpu 2  COMPLETED     3726s (alone 589s)
+10:56:29  launch patchdropout_32_j50_51       gpu 2  window 7  waited   2226s
+10:56:29  launch googlenet_32_j51_52          gpu 1  window 7  waited   2226s
+10:56:29  launch googlenet_32_j52_53          gpu 1  window 8  waited   1926s
+10:56:32  done   patchdropout_64_j14_15       gpu 2  COMPLETED     3729s (alone 589s)
+10:56:32  launch patchdropout_64_j53_54       gpu 2  window 8  waited   1929s
+10:57:24  queued  32  starting   0  training  35  done  19/86  jobs/GPU [7, 11, 6, 11]  GB used 13.4 13.3 11.1 13.6
+10:58:24  queued  32  starting   0  training  35  done  19/86  jobs/GPU [7, 11, 6, 11]  GB used 13.4 13.2 11.6 13.8
+10:59:24  queued  32  starting   0  training  35  done  19/86  jobs/GPU [7, 11, 6, 11]  GB used 13.5 13.3 11.5 13.4
+11:00:24  queued  32  starting   0  training  35  done  19/86  jobs/GPU [7, 11, 6, 11]  GB used 13.1 13.1 10.8 14.0
+11:01:24  queued  32  starting   0  training  35  done  19/86  jobs/GPU [7, 11, 6, 11]  GB used 13.0 12.4 11.5 13.7
+11:02:24  queued  32  starting   0  training  35  done  19/86  jobs/GPU [7, 11, 6, 11]  GB used 13.3 12.6 11.5 13.4
+11:03:24  queued  32  starting   0  training  35  done  19/86  jobs/GPU [7, 11, 6, 11]  GB used 13.3 12.5 10.9 13.9
+11:03:26  done   patchdropout_64_j19_20       gpu 0  COMPLETED     3842s (alone 589s)
+11:04:24  queued  32  starting   0  training  34  done  20/86  jobs/GPU [6, 11, 6, 11]  GB used 13.2 13.7 11.5 13.7
+11:05:24  queued  32  starting   0  training  34  done  20/86  jobs/GPU [6, 11, 6, 11]  GB used 13.6 13.2 11.5 14.1
+11:06:24  queued  32  starting   0  training  34  done  20/86  jobs/GPU [6, 11, 6, 11]  GB used 11.7 13.6  9.5 14.0
+11:07:24  queued  32  starting   0  training  34  done  20/86  jobs/GPU [6, 11, 6, 11]  GB used 13.2 13.2 11.5 13.7
+11:08:24  queued  32  starting   0  training  34  done  20/86  jobs/GPU [6, 11, 6, 11]  GB used 13.6 13.3 11.4 13.6
+11:08:42  done   patchdropout_64_j25_26       gpu 2  COMPLETED     3859s (alone 589s)
+11:08:42  launch patchdropout_32_j54_55       gpu 2  window 8  waited   2659s
+11:08:42  launch patchdropout_64_j55_56       gpu 0  window 8  waited   2659s
+11:08:42  launch googlenet_32_j56_57          gpu 2  window 8  waited   2659s
+11:09:24  queued  29  starting   0  training  36  done  21/86  jobs/GPU [7, 11, 7, 11]  GB used 13.0 12.8 11.5 14.0
+11:10:02  done   googlenet_32_j40_41          gpu 3  COMPLETED     2200s (alone 72s)
+11:10:04  done   googlenet_32_j38_39          gpu 3  COMPLETED     2202s (alone 72s)
+11:10:07  done   googlenet_32_j39_40          gpu 3  COMPLETED     2205s (alone 72s)
+11:10:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 13.0 13.4 11.0 13.9
+11:11:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 13.4 13.5 10.3 13.7
+11:12:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 13.4 12.8 11.5 13.3
+11:13:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 13.3 12.1 10.7 13.8
+11:14:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 13.3 12.3 10.9 13.3
+11:15:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 12.7 12.7 11.4 13.3
+11:16:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 13.7 13.2 10.7 13.8
+11:17:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 12.9 13.3 11.4 13.1
+11:18:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 13.2 13.2 11.1 13.2
+11:19:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 13.7 13.7 10.5 13.9
+11:20:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 12.7 13.3 11.4 13.8
+11:21:24  queued  29  starting   0  training  33  done  24/86  jobs/GPU [7, 11, 7, 8]  GB used 13.6 13.5 11.4 13.5
+11:21:48  done   patchdropout_32_j45_46       gpu 2  COMPLETED     1963s (alone 310s)
+11:21:48  launch patchdropout_32_j57_58       gpu 2  window 8  waited   3446s
+11:22:24  queued  28  starting   0  training  33  done  25/86  jobs/GPU [7, 11, 7, 8]  GB used 13.4 13.2 11.5 13.4
+11:23:24  queued  28  starting   0  training  33  done  25/86  jobs/GPU [7, 11, 7, 8]  GB used 12.9 12.8 10.8 13.8
+11:24:24  queued  28  starting   0  training  33  done  25/86  jobs/GPU [7, 11, 7, 8]  GB used 13.2 12.4 11.0 13.5
+11:25:24  queued  28  starting   0  training  33  done  25/86  jobs/GPU [7, 11, 7, 8]  GB used 13.2 12.3 11.4 13.7
+11:26:24  queued  28  starting   0  training  33  done  25/86  jobs/GPU [7, 11, 7, 8]  GB used 12.9 12.9 11.4 13.8
+11:26:28  done   resnet152_32_j6_7            gpu 2  COMPLETED     5824s (alone 306s)
+11:26:28  launch patchdropout_64_j58_59       gpu 2  window 8  waited   3725s
+11:26:28  launch googlenet_64_j59_60          gpu 3  window 8  waited   3725s
+11:27:24  queued  26  starting   0  training  34  done  26/86  jobs/GPU [7, 11, 7, 9]  GB used 12.9 13.1 10.2 13.7
+11:28:24  queued  26  starting   0  training  34  done  26/86  jobs/GPU [7, 11, 7, 9]  GB used 13.1 13.1 11.1 13.9
+11:29:24  queued  26  starting   0  training  34  done  26/86  jobs/GPU [7, 11, 7, 9]  GB used 13.1 13.6 11.2 13.4
+11:30:24  queued  26  starting   0  training  34  done  26/86  jobs/GPU [7, 11, 7, 9]  GB used 12.8 12.6 10.9 13.1
+11:30:27  done   patchdropout_32_j50_51       gpu 2  COMPLETED     2038s (alone 310s)
+11:30:27  launch patchdropout_64_j60_61       gpu 2  window 8  waited   3964s
+11:30:34  done   patchdropout_64_j33_34       gpu 0  COMPLETED     4051s (alone 589s)
+11:31:24  queued  25  starting   0  training  33  done  28/86  jobs/GPU [6, 11, 7, 9]  GB used 12.8 13.5 11.1 14.0
+11:32:02  done   googlenet_64_j35_36          gpu 3  COMPLETED     3661s (alone 136s)
+11:32:24  queued  25  starting   0  training  32  done  29/86  jobs/GPU [6, 11, 7, 8]  GB used 13.6 13.2 11.7 13.0
+11:32:48  done   resnet152_32_j7_8            gpu 3  COMPLETED     6205s (alone 306s)
+11:32:49  done   googlenet_32_j56_57          gpu 2  COMPLETED     1447s (alone 72s)
+11:33:23  queued  25  starting   0  training  30  done  31/86  jobs/GPU [6, 11, 6, 7]  GB used 13.6 13.3 11.3 13.5
+11:34:24  queued  25  starting   0  training  30  done  31/86  jobs/GPU [6, 11, 6, 7]  GB used 13.0 13.2 10.4 13.5
+11:35:24  queued  25  starting   0  training  30  done  31/86  jobs/GPU [6, 11, 6, 7]  GB used 13.5 12.8 11.3 13.4
+11:36:24  queued  25  starting   0  training  30  done  31/86  jobs/GPU [6, 11, 6, 7]  GB used 13.6 12.9 11.3 13.5
+11:37:24  queued  25  starting   0  training  30  done  31/86  jobs/GPU [6, 11, 6, 7]  GB used 13.5 13.0 11.3 13.5
+11:38:09  done   googlenet_32_j51_52          gpu 1  COMPLETED     2500s (alone 72s)
+11:38:20  done   googlenet_32_j52_53          gpu 1  COMPLETED     2511s (alone 72s)
+11:38:24  queued  25  starting   0  training  28  done  33/86  jobs/GPU [6, 9, 6, 7]  GB used 13.6 13.0 11.3 13.5
+11:39:24  queued  25  starting   0  training  28  done  33/86  jobs/GPU [6, 9, 6, 7]  GB used 13.6 12.5 11.3 13.5
+11:40:24  queued  25  starting   0  training  28  done  33/86  jobs/GPU [6, 9, 6, 7]  GB used 13.7 12.4 11.3 13.5
+11:41:08  done   patchdropout_64_j30_31       gpu 3  COMPLETED     4821s (alone 589s)
+11:41:08  launch patchdropout_32_j61_62       gpu 3  window 8  waited   4605s
+11:41:24  queued  24  starting   0  training  28  done  34/86  jobs/GPU [6, 9, 6, 7]  GB used 13.1 13.1 11.3 12.0
+11:42:24  queued  24  starting   0  training  28  done  34/86  jobs/GPU [6, 9, 6, 7]  GB used 13.8 12.8 11.3 13.4
+11:42:59  done   resnet152_32_j5_6            gpu 1  COMPLETED     6816s (alone 306s)
+11:43:23  queued  24  starting   0  training  27  done  35/86  jobs/GPU [6, 8, 6, 7]  GB used 13.8 13.5 11.3 13.2
+11:43:31  done   patchdropout_32_j54_55       gpu 2  COMPLETED     2089s (alone 310s)
+11:43:31  launch patchdropout_32_j62_63       gpu 2  window 8  waited   4749s
+11:43:31  launch googlenet_32_j63_64          gpu 0  window 8  waited   4749s
+11:44:24  queued  22  starting   0  training  28  done  36/86  jobs/GPU [7, 8, 6, 7]  GB used 13.2 12.6 10.5 13.2
+11:45:23  queued  22  starting   0  training  28  done  36/86  jobs/GPU [7, 8, 6, 7]  GB used 13.2 13.2 10.9 13.2
+11:45:40  done   googlenet_64_j46_47          gpu 3  COMPLETED     3395s (alone 136s)
+11:45:40  launch patchdropout_64_j64_65       gpu 3  window 8  waited   4878s
+11:45:41  launch resnet152_32_j65_66          gpu 0  window 8  waited   4878s
+11:45:41  launch googlenet_64_j66_67          gpu 1  window 8  waited   4878s
+11:45:46  done   googlenet_64_j49_50          gpu 3  COMPLETED     3400s (alone 136s)
+11:46:24  queued  19  starting   0  training  29  done  38/86  jobs/GPU [8, 9, 6, 6]  GB used 13.7 13.4 10.5 13.2
+11:47:24  queued  19  starting   0  training  29  done  38/86  jobs/GPU [8, 9, 6, 6]  GB used 13.2 12.8 11.3 13.1
+11:48:24  queued  19  starting   0  training  29  done  38/86  jobs/GPU [8, 9, 6, 6]  GB used 13.8 13.3 11.3 13.1
+11:49:16  done   resnet152_32_j23_24          gpu 0  COMPLETED     6593s (alone 306s)
+11:49:24  queued  19  starting   0  training  28  done  39/86  jobs/GPU [7, 9, 6, 6]  GB used 13.6 13.0 11.3 12.3
+11:50:24  queued  19  starting   0  training  28  done  39/86  jobs/GPU [7, 9, 6, 6]  GB used 12.9 13.4 11.3 12.9
+11:51:24  queued  19  starting   0  training  28  done  39/86  jobs/GPU [7, 9, 6, 6]  GB used 13.2 13.3 11.3 13.0
+11:52:24  queued  19  starting   0  training  28  done  39/86  jobs/GPU [7, 9, 6, 6]  GB used 13.3 12.8 11.3 13.1
+11:53:23  queued  19  starting   0  training  28  done  39/86  jobs/GPU [7, 9, 6, 6]  GB used 13.7 13.7 11.3 12.4
+11:54:24  queued  19  starting   0  training  28  done  39/86  jobs/GPU [7, 9, 6, 6]  GB used 13.3 13.1 11.3 13.0
+11:55:16  done   patchdropout_32_j57_58       gpu 2  COMPLETED     2008s (alone 310s)
+11:55:16  launch patchdropout_32_j67_68       gpu 2  window 8  waited   5453s
+11:55:24  queued  18  starting   1  training  27  done  40/86  jobs/GPU [7, 9, 6, 6]  GB used 13.4 12.9  9.6 13.0
+11:56:24  queued  18  starting   0  training  28  done  40/86  jobs/GPU [7, 9, 6, 6]  GB used 13.4 13.5 11.3 12.4
+11:57:24  queued  18  starting   0  training  28  done  40/86  jobs/GPU [7, 9, 6, 6]  GB used 13.7 13.2 11.1 13.1
+11:58:24  queued  18  starting   0  training  28  done  40/86  jobs/GPU [7, 9, 6, 6]  GB used 13.1 12.7 10.9 13.0
+11:58:30  done   patchdropout_64_j53_54       gpu 2  COMPLETED     3718s (alone 589s)
+11:58:30  launch patchdropout_64_j68_69       gpu 2  window 8  waited   5647s
+11:58:30  launch googlenet_64_j69_70          gpu 0  window 8  waited   5647s
+11:58:30  launch googlenet_32_j70_71          gpu 1  window 8  waited   5647s
+11:58:30  launch resnet152_64_j71_72          gpu 1  window 8  waited   5647s
+11:58:30  launch googlenet_32_j72_73          gpu 1  window 9  waited   5347s
+11:58:30  launch googlenet_32_j73_74          gpu 1  window 9  waited   5347s
+11:59:24  done   googlenet_64_j47_48          gpu 1  COMPLETED     4218s (alone 136s)
+11:59:25  queued  12  starting   1  training  31  done  42/86  jobs/GPU [8, 12, 6, 6]  GB used 13.6 13.6 11.3 13.0
+12:00:24  queued  12  starting   0  training  32  done  42/86  jobs/GPU [8, 12, 6, 6]  GB used 13.8 13.5 10.5 13.0
+12:01:24  queued  12  starting   0  training  32  done  42/86  jobs/GPU [8, 12, 6, 6]  GB used 13.2 13.5 11.3 13.0
+12:02:24  queued  12  starting   0  training  32  done  42/86  jobs/GPU [8, 12, 6, 6]  GB used 13.8 13.8 11.3 13.1
+12:03:24  queued  12  starting   0  training  32  done  42/86  jobs/GPU [8, 12, 6, 6]  GB used 13.7 13.0 11.2 13.1
+12:04:24  queued  12  starting   0  training  32  done  42/86  jobs/GPU [8, 12, 6, 6]  GB used 12.7 13.8 11.3 12.9
+12:05:24  queued  12  starting   0  training  32  done  42/86  jobs/GPU [8, 12, 6, 6]  GB used 13.8 13.6 10.6 13.1
+12:06:24  queued  12  starting   0  training  32  done  42/86  jobs/GPU [8, 12, 6, 6]  GB used 13.2 13.4 11.3 13.0
+12:07:24  queued  12  starting   0  training  32  done  42/86  jobs/GPU [8, 12, 6, 6]  GB used 13.5 13.7 11.2 13.0
+12:07:46  done   resnet152_32_j27_28          gpu 3  COMPLETED     7402s (alone 306s)
+12:07:46  launch patchdropout_32_j74_75       gpu 3  window 9  waited   5903s
+12:08:24  queued  11  starting   0  training  32  done  43/86  jobs/GPU [8, 12, 6, 6]  GB used 13.7 13.4 11.3 12.8
+12:09:24  queued  11  starting   0  training  32  done  43/86  jobs/GPU [8, 12, 6, 6]  GB used 13.8 13.1 11.1 12.8
+12:10:02  done   googlenet_64_j59_60          gpu 3  COMPLETED     2615s (alone 136s)
+12:10:19  done   googlenet_32_j63_64          gpu 0  COMPLETED     1608s (alone 72s)
+12:10:24  queued  11  starting   0  training  30  done  45/86  jobs/GPU [7, 12, 6, 5]  GB used 12.7 13.7 10.2 12.3
+12:11:24  queued  11  starting   0  training  30  done  45/86  jobs/GPU [7, 12, 6, 5]  GB used 13.5 13.6 11.3 12.3
+12:12:01  done   patchdropout_32_j61_62       gpu 3  COMPLETED     1853s (alone 310s)
+12:12:01  launch patchdropout_64_j75_76       gpu 3  window 9  waited   6158s
+12:12:01  launch resnet152_32_j76_77          gpu 0  window 9  waited   6158s
+12:12:24  queued   9  starting   1  training  30  done  46/86  jobs/GPU [8, 12, 6, 5]  GB used 12.8 13.7 11.3 12.5
+12:13:24  queued   9  starting   0  training  31  done  46/86  jobs/GPU [8, 12, 6, 5]  GB used 13.5 13.2 11.3 12.7
+12:14:24  queued   9  starting   0  training  31  done  46/86  jobs/GPU [8, 12, 6, 5]  GB used 12.9 13.4 11.3 12.5
+12:15:23  queued   9  starting   0  training  31  done  46/86  jobs/GPU [8, 12, 6, 5]  GB used 13.5 13.5 11.2 12.5
+12:15:42  done   patchdropout_32_j62_63       gpu 2  COMPLETED     1931s (alone 310s)
+12:15:42  launch patchdropout_64_j77_78       gpu 2  window 9  waited   6380s
+12:15:42  launch googlenet_64_j78_79          gpu 1  window 9  waited   6380s
+12:15:42  launch googlenet_32_j79_80          gpu 1  window 9  waited   6380s
+12:16:16  done   patchdropout_64_j55_56       gpu 0  COMPLETED     4054s (alone 589s)
+12:16:24  queued   6  starting   0  training  32  done  48/86  jobs/GPU [7, 14, 6, 5]  GB used 12.4 14.1 11.9 12.5
+12:17:24  queued   6  starting   0  training  32  done  48/86  jobs/GPU [7, 14, 6, 5]  GB used 13.2 13.0 11.9 12.5
+12:18:24  queued   6  starting   0  training  32  done  48/86  jobs/GPU [7, 14, 6, 5]  GB used 13.6 14.0 11.9 12.5
+12:19:24  queued   6  starting   0  training  32  done  48/86  jobs/GPU [7, 14, 6, 5]  GB used 13.1 13.5 11.9 12.5
+12:19:29  done   resnet152_32_j32_33          gpu 0  COMPLETED     6986s (alone 306s)
+12:20:24  queued   6  starting   0  training  31  done  49/86  jobs/GPU [6, 14, 6, 5]  GB used 13.6 13.6 11.8 12.5
+12:21:16  done   resnet152_32_j41_42          gpu 2  COMPLETED     6352s (alone 306s)
+12:21:16  launch patchdropout_32_j80_81       gpu 2  window 9  waited   6714s
+12:21:16  launch googlenet_64_j81_82          gpu 0  window 9  waited   6714s
+12:21:16  launch resnet152_64_j82_83          gpu 0  window 9  waited   6714s
+12:21:16  launch resnet152_64_j83_84          gpu 0  window 9  waited   6714s
+12:21:22  done   resnet152_32_j34_35          gpu 0  COMPLETED     6977s (alone 306s)
+12:21:25  queued   2  starting   4  training  29  done  51/86  jobs/GPU [8, 14, 6, 5]  GB used  6.3 13.4  9.8 12.5
+12:22:24  queued   2  starting   0  training  33  done  51/86  jobs/GPU [8, 14, 6, 5]  GB used 13.4 13.4 11.2 12.5
+12:23:25  queued   2  starting   0  training  33  done  51/86  jobs/GPU [8, 14, 6, 5]  GB used 13.1 13.9 11.2 12.5
+12:24:25  queued   2  starting   0  training  33  done  51/86  jobs/GPU [8, 14, 6, 5]  GB used 13.2 14.1 11.2 12.5
+12:25:24  queued   2  starting   0  training  33  done  51/86  jobs/GPU [8, 14, 6, 5]  GB used 12.9 13.2 11.2 12.5
+12:26:24  queued   2  starting   0  training  33  done  51/86  jobs/GPU [8, 14, 6, 5]  GB used 12.9 13.9 11.2 12.5
+12:27:01  done   resnet152_64_j3_4            gpu 3  COMPLETED     9759s (alone 533s)
+12:27:01  launch patchdropout_32_j84_85       gpu 3  window 9  waited   7059s
+12:27:01  launch googlenet_64_j85_86          gpu 3  window 9  waited   7059s
+12:27:16  done   patchdropout_64_j58_59       gpu 2  COMPLETED     3649s (alone 589s)
+12:27:24  queued   0  starting   0  training  33  done  53/86  jobs/GPU [8, 14, 5, 6]  GB used 13.1 13.9  9.1  9.6
+12:27:25  done   patchdropout_32_j67_68       gpu 2  COMPLETED     1929s (alone 310s)
+12:28:24  queued   0  starting   0  training  32  done  54/86  jobs/GPU [8, 14, 4, 6]  GB used 13.4 13.0  7.7 10.6
+12:29:24  queued   0  starting   0  training  32  done  54/86  jobs/GPU [8, 14, 4, 6]  GB used 12.9 13.7  7.7 11.9
+12:29:43  done   patchdropout_64_j60_61       gpu 2  COMPLETED     3556s (alone 589s)
+12:30:25  queued   0  starting   0  training  31  done  55/86  jobs/GPU [8, 14, 3, 6]  GB used 13.7 13.9  5.6 11.9
+12:31:24  queued   0  starting   0  training  31  done  55/86  jobs/GPU [8, 14, 3, 6]  GB used 13.2 13.2  5.6 11.9
+12:32:24  queued   0  starting   0  training  31  done  55/86  jobs/GPU [8, 14, 3, 6]  GB used 13.1 13.7  5.6 11.9
+12:33:24  queued   0  starting   0  training  31  done  55/86  jobs/GPU [8, 14, 3, 6]  GB used 12.2 14.1  5.6 11.9
+12:34:24  queued   0  starting   0  training  31  done  55/86  jobs/GPU [8, 14, 3, 6]  GB used 13.2 13.5  5.6 11.9
+12:35:24  queued   0  starting   0  training  31  done  55/86  jobs/GPU [8, 14, 3, 6]  GB used 13.0 13.8  5.6 11.9
+12:35:55  done   patchdropout_32_j74_75       gpu 3  COMPLETED     1690s (alone 310s)
+12:36:24  queued   0  starting   0  training  30  done  56/86  jobs/GPU [8, 14, 3, 5]  GB used 13.1 14.0  5.6 10.6
+12:37:24  queued   0  starting   0  training  30  done  56/86  jobs/GPU [8, 14, 3, 5]  GB used 13.4 13.7  5.6 10.6
+12:38:24  queued   0  starting   0  training  30  done  56/86  jobs/GPU [8, 14, 3, 5]  GB used 13.3 13.7  5.6 10.6
+12:39:24  queued   0  starting   0  training  30  done  56/86  jobs/GPU [8, 14, 3, 5]  GB used 13.5 13.7  5.6 10.6
+12:39:32  done   patchdropout_64_j64_65       gpu 3  COMPLETED     3231s (alone 589s)
+12:40:25  queued   0  starting   0  training  29  done  57/86  jobs/GPU [8, 14, 3, 4]  GB used 13.2 13.6  5.6  8.5
+12:41:20  done   patchdropout_32_j80_81       gpu 2  COMPLETED     1203s (alone 310s)
+12:41:24  queued   0  starting   0  training  28  done  58/86  jobs/GPU [8, 14, 2, 4]  GB used 13.8 13.5  4.2  8.5
+12:42:24  queued   0  starting   0  training  28  done  58/86  jobs/GPU [8, 14, 2, 4]  GB used 13.2 13.8  4.2  8.5
+12:43:02  done   patchdropout_64_j68_69       gpu 2  COMPLETED     2672s (alone 589s)
+12:43:24  queued   0  starting   0  training  27  done  59/86  jobs/GPU [8, 14, 1, 4]  GB used 13.7 13.3  2.1  8.5
+12:44:23  queued   0  starting   0  training  27  done  59/86  jobs/GPU [8, 14, 1, 4]  GB used 13.3 13.8  2.1  8.5
+12:45:24  queued   0  starting   0  training  27  done  59/86  jobs/GPU [8, 14, 1, 4]  GB used 13.4 13.9  2.1  8.5
+12:45:57  done   patchdropout_64_j77_78       gpu 2  COMPLETED     1815s (alone 589s)
+12:46:24  queued   0  starting   0  training  26  done  60/86  jobs/GPU [8, 14, 0, 4]  GB used 13.5 13.6  0.0  8.5
+12:47:24  queued   0  starting   0  training  26  done  60/86  jobs/GPU [8, 14, 0, 4]  GB used 13.0 13.7  0.0  8.5
+12:48:24  queued   0  starting   0  training  26  done  60/86  jobs/GPU [8, 14, 0, 4]  GB used 13.2 13.6  0.0  8.5
+12:49:06  done   googlenet_32_j70_71          gpu 1  COMPLETED     3037s (alone 72s)
+12:49:06  done   googlenet_32_j72_73          gpu 1  COMPLETED     3037s (alone 72s)
+12:49:13  done   googlenet_32_j73_74          gpu 1  COMPLETED     3044s (alone 72s)
+12:49:24  queued   0  starting   0  training  23  done  63/86  jobs/GPU [8, 11, 0, 4]  GB used 12.9 12.9  0.0  8.5
+12:50:24  queued   0  starting   0  training  23  done  63/86  jobs/GPU [8, 11, 0, 4]  GB used 13.0 13.0  0.0  8.5
+12:51:24  queued   0  starting   0  training  23  done  63/86  jobs/GPU [8, 11, 0, 4]  GB used 13.3 13.1  0.0  8.5
+12:51:38  done   googlenet_64_j69_70          gpu 0  COMPLETED     3188s (alone 136s)
+12:51:38  done   patchdropout_32_j84_85       gpu 3  COMPLETED     1477s (alone 310s)
+12:52:24  queued   0  starting   0  training  21  done  65/86  jobs/GPU [7, 11, 0, 3]  GB used 12.5 13.3  0.0  7.1
+12:53:24  queued   0  starting   0  training  21  done  65/86  jobs/GPU [7, 11, 0, 3]  GB used 12.1 12.8  0.0  7.1
+12:54:24  queued   0  starting   0  training  21  done  65/86  jobs/GPU [7, 11, 0, 3]  GB used 13.1 13.3  0.0  7.1
+12:55:24  queued   0  starting   0  training  21  done  65/86  jobs/GPU [7, 11, 0, 3]  GB used 13.4 13.2  0.0  7.1
+12:55:47  done   resnet152_64_j4_5            gpu 0  COMPLETED    11484s (alone 533s)
+12:55:53  done   googlenet_64_j85_86          gpu 3  COMPLETED     1731s (alone 136s)
+12:56:04  done   patchdropout_64_j75_76       gpu 3  COMPLETED     2643s (alone 589s)
+12:56:24  queued   0  starting   0  training  18  done  68/86  jobs/GPU [6, 11, 0, 1]  GB used 11.7 12.8  0.0  4.1
+12:57:24  queued   0  starting   0  training  18  done  68/86  jobs/GPU [6, 11, 0, 1]  GB used 13.7 13.3  0.0  4.1
+12:58:24  queued   0  starting   0  training  18  done  68/86  jobs/GPU [6, 11, 0, 1]  GB used 13.2 13.3  0.0  4.1
+12:59:24  queued   0  starting   0  training  18  done  68/86  jobs/GPU [6, 11, 0, 1]  GB used 13.7 14.0  0.0  4.1
+13:00:23  queued   0  starting   0  training  18  done  68/86  jobs/GPU [6, 11, 0, 1]  GB used 13.2 13.4  0.0  4.1
+13:01:24  queued   0  starting   0  training  18  done  68/86  jobs/GPU [6, 11, 0, 1]  GB used 13.7 13.9  0.0  4.1
+13:02:23  queued   0  starting   0  training  18  done  68/86  jobs/GPU [6, 11, 0, 1]  GB used 13.5 13.8  0.0  4.1
+13:03:24  queued   0  starting   0  training  18  done  68/86  jobs/GPU [6, 11, 0, 1]  GB used 13.2 13.5  0.0  4.1
+13:03:56  done   resnet152_64_j37_38          gpu 3  COMPLETED     9034s (alone 533s)
+13:04:24  queued   0  starting   0  training  17  done  69/86  jobs/GPU [6, 11, 0, 0]  GB used 13.6 13.6  0.0  0.0
+13:05:02  done   googlenet_32_j79_80          gpu 1  COMPLETED     2959s (alone 72s)
+13:05:24  queued   0  starting   0  training  16  done  70/86  jobs/GPU [6, 10, 0, 0]  GB used 13.2 13.6  0.0  0.0
+13:06:24  queued   0  starting   0  training  16  done  70/86  jobs/GPU [6, 10, 0, 0]  GB used 13.7 13.0  0.0  0.0
+13:07:09  done   googlenet_64_j66_67          gpu 1  COMPLETED     4888s (alone 136s)
+13:07:24  queued   0  starting   0  training  15  done  71/86  jobs/GPU [6, 9, 0, 0]  GB used 13.1 12.7  0.0  0.0
+13:08:24  queued   0  starting   0  training  15  done  71/86  jobs/GPU [6, 9, 0, 0]  GB used 13.7 13.3  0.0  0.0
+13:09:23  queued   0  starting   0  training  15  done  71/86  jobs/GPU [6, 9, 0, 0]  GB used 13.5 12.5  0.0  0.0
+13:10:14  done   googlenet_64_j81_82          gpu 0  COMPLETED     2938s (alone 136s)
+13:10:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.7 12.7  0.0  0.0
+13:11:23  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 12.8 13.1  0.0  0.0
+13:12:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.2 13.1  0.0  0.0
+13:13:23  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.5 13.1  0.0  0.0
+13:14:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.5 12.4  0.0  0.0
+13:15:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.2 13.0  0.0  0.0
+13:16:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 12.9 12.6  0.0  0.0
+13:17:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.2 12.1  0.0  0.0
+13:18:23  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.5 13.4  0.0  0.0
+13:19:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.5 12.5  0.0  0.0
+13:20:23  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 12.9 13.6  0.0  0.0
+13:21:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.0 12.7  0.0  0.0
+13:22:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.5 13.6  0.0  0.0
+13:23:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.5 12.8  0.0  0.0
+13:24:24  queued   0  starting   0  training  14  done  72/86  jobs/GPU [5, 9, 0, 0]  GB used 13.1 12.5  0.0  0.0
+13:24:27  done   resnet152_32_j36_37          gpu 1  COMPLETED    10392s (alone 306s)
+13:25:24  queued   0  starting   0  training  13  done  73/86  jobs/GPU [5, 8, 0, 0]  GB used 12.9 13.5  0.0  0.0
+13:26:24  queued   0  starting   0  training  13  done  73/86  jobs/GPU [5, 8, 0, 0]  GB used 13.6 12.4  0.0  0.0
+13:27:24  queued   0  starting   0  training  13  done  73/86  jobs/GPU [5, 8, 0, 0]  GB used 13.5 12.7  0.0  0.0
+13:28:24  queued   0  starting   0  training  13  done  73/86  jobs/GPU [5, 8, 0, 0]  GB used 13.4 12.6  0.0  0.0
+13:29:23  queued   0  starting   0  training  13  done  73/86  jobs/GPU [5, 8, 0, 0]  GB used 13.5 12.8  0.0  0.0
+13:30:24  queued   0  starting   0  training  13  done  73/86  jobs/GPU [5, 8, 0, 0]  GB used 13.3 12.8  0.0  0.0
+13:31:24  queued   0  starting   0  training  13  done  73/86  jobs/GPU [5, 8, 0, 0]  GB used 13.6 13.4  0.0  0.0
+13:31:52  done   googlenet_64_j78_79          gpu 1  COMPLETED     4569s (alone 136s)
+13:32:24  queued   0  starting   0  training  12  done  74/86  jobs/GPU [5, 7, 0, 0]  GB used 13.5 12.2  0.0  0.0
+13:33:00  done   resnet152_32_j65_66          gpu 0  COMPLETED     6440s (alone 306s)
+13:33:24  queued   0  starting   0  training  11  done  75/86  jobs/GPU [4, 7, 0, 0]  GB used 12.8 13.2  0.0  0.0
+13:34:24  queued   0  starting   0  training  11  done  75/86  jobs/GPU [4, 7, 0, 0]  GB used 13.5 12.8  0.0  0.0
+13:35:09  done   resnet152_32_j42_43          gpu 1  COMPLETED    10507s (alone 306s)
+13:35:24  queued   0  starting   0  training  10  done  76/86  jobs/GPU [4, 6, 0, 0]  GB used 13.5 13.1  0.0  0.0
+13:35:25  done   resnet152_32_j43_44          gpu 1  COMPLETED    10523s (alone 306s)
+13:35:32  done   resnet152_32_j44_45          gpu 1  COMPLETED    10530s (alone 306s)
+13:36:24  queued   0  starting   0  training   8  done  78/86  jobs/GPU [4, 4, 0, 0]  GB used 12.7 13.6  0.0  0.0
+13:37:24  queued   0  starting   0  training   8  done  78/86  jobs/GPU [4, 4, 0, 0]  GB used 13.4 13.3  0.0  0.0
+13:38:23  queued   0  starting   0  training   8  done  78/86  jobs/GPU [4, 4, 0, 0]  GB used 13.4 13.3  0.0  0.0
+13:39:24  queued   0  starting   0  training   8  done  78/86  jobs/GPU [4, 4, 0, 0]  GB used 13.4 13.3  0.0  0.0
+13:40:23  queued   0  starting   0  training   8  done  78/86  jobs/GPU [4, 4, 0, 0]  GB used 12.7 13.3  0.0  0.0
+13:41:24  queued   0  starting   0  training   8  done  78/86  jobs/GPU [4, 4, 0, 0]  GB used 13.4 13.3  0.0  0.0
+13:42:24  queued   0  starting   0  training   8  done  78/86  jobs/GPU [4, 4, 0, 0]  GB used 13.4 13.3  0.0  0.0
+13:43:24  queued   0  starting   0  training   8  done  78/86  jobs/GPU [4, 4, 0, 0]  GB used 12.7 13.3  0.0  0.0
+13:43:35  done   resnet152_64_j31_32          gpu 0  COMPLETED    12032s (alone 533s)
+13:44:24  queued   0  starting   0  training   7  done  79/86  jobs/GPU [3, 4, 0, 0]  GB used 10.6 13.3  0.0  0.0
+13:45:23  done   resnet152_32_j76_77          gpu 0  COMPLETED     5602s (alone 306s)
+13:45:24  queued   0  starting   0  training   6  done  80/86  jobs/GPU [2, 4, 0, 0]  GB used  8.2 13.3  0.0  0.0
+13:46:24  queued   0  starting   0  training   6  done  80/86  jobs/GPU [2, 4, 0, 0]  GB used  8.2 13.3  0.0  0.0
+13:47:23  queued   0  starting   0  training   6  done  80/86  jobs/GPU [2, 4, 0, 0]  GB used  8.2 13.3  0.0  0.0
+13:48:24  queued   0  starting   0  training   6  done  80/86  jobs/GPU [2, 4, 0, 0]  GB used  8.2 13.3  0.0  0.0
+13:49:23  queued   0  starting   0  training   6  done  80/86  jobs/GPU [2, 4, 0, 0]  GB used  8.2 13.3  0.0  0.0
+13:50:24  queued   0  starting   0  training   6  done  80/86  jobs/GPU [2, 4, 0, 0]  GB used  8.2 13.3  0.0  0.0
+13:51:23  queued   0  starting   0  training   6  done  80/86  jobs/GPU [2, 4, 0, 0]  GB used  8.2 13.3  0.0  0.0
+13:52:20  done   resnet152_64_j8_9            gpu 1  COMPLETED    14577s (alone 533s)
+13:52:24  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 11.8  0.0  0.0
+13:53:24  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 12.2  0.0  0.0
+13:54:24  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 12.2  0.0  0.0
+13:55:24  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 12.2  0.0  0.0
+13:56:24  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 12.2  0.0  0.0
+13:57:24  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 12.2  0.0  0.0
+13:58:24  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 12.2  0.0  0.0
+13:59:24  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 12.2  0.0  0.0
+14:00:23  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 12.2  0.0  0.0
+14:01:24  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 12.2  0.0  0.0
+14:02:24  queued   0  starting   0  training   5  done  81/86  jobs/GPU [2, 3, 0, 0]  GB used  8.2 12.2  0.0  0.0
+14:03:17  done   resnet152_64_j20_21          gpu 1  COMPLETED    14633s (alone 533s)
+14:03:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:04:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:05:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:06:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:07:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:08:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:09:23  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:10:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:11:23  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:12:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:13:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:14:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:15:24  queued   0  starting   0  training   4  done  82/86  jobs/GPU [2, 2, 0, 0]  GB used  8.2  8.1  0.0  0.0
+14:16:16  done   resnet152_64_j82_83          gpu 0  COMPLETED     6899s (alone 533s)
+14:16:16  done   resnet152_64_j83_84          gpu 0  COMPLETED     6899s (alone 533s)
+14:16:24  queued   0  starting   0  training   2  done  84/86  jobs/GPU [0, 2, 0, 0]  GB used  0.0  8.1  0.0  0.0
+14:17:24  queued   0  starting   0  training   2  done  84/86  jobs/GPU [0, 2, 0, 0]  GB used  0.0  8.1  0.0  0.0
+14:17:43  done   resnet152_64_j48_49          gpu 1  COMPLETED    12517s (alone 533s)
+14:18:23  queued   0  starting   0  training   1  done  85/86  jobs/GPU [0, 1, 0, 0]  GB used  0.0  4.1  0.0  0.0
+14:19:24  queued   0  starting   0  training   1  done  85/86  jobs/GPU [0, 1, 0, 0]  GB used  0.0  4.1  0.0  0.0
+14:20:23  queued   0  starting   0  training   1  done  85/86  jobs/GPU [0, 1, 0, 0]  GB used  0.0  4.1  0.0  0.0
+14:21:24  queued   0  starting   0  training   1  done  85/86  jobs/GPU [0, 1, 0, 0]  GB used  0.0  4.1  0.0  0.0
+14:22:23  queued   0  starting   0  training   1  done  85/86  jobs/GPU [0, 1, 0, 0]  GB used  0.0  4.1  0.0  0.0
+14:23:24  queued   0  starting   0  training   1  done  85/86  jobs/GPU [0, 1, 0, 0]  GB used  0.0  4.1  0.0  0.0
+14:23:51  done   resnet152_64_j71_72          gpu 1  COMPLETED     8721s (alone 533s)
+14:23:53  queued   0  starting   0  training   0  done  86/86  jobs/GPU [0, 0, 0, 0]  GB used  0.0  0.0  0.0  0.0
+
+completed 86/86
+queue wait: median 1539s, max 7059s
+slowdown (run / alone): median 18.32x, max 42.04x | makespan 279.5 min
+saved /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm1_memory_20261130_094420
+analyze: python /home/tiendat.ng.cs/tidal/fifo-slurm/slurm_analyze_run.py /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm1_memory_20261130_094420
