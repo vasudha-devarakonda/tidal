@@ -7,11 +7,9 @@
 #   ./mother_script.sh stop       stop it: the current replay, its Slurm jobs / mm jobs and orchestrators
 #   ./mother_script.sh --dry-run  print the steps without running anything
 #
-# Steps, one after the other, on the same schedule
-# (fifo-slurm/workloads/schedules/tasks_window300s_div10_day1-Sun_1days_seed0):
-#   1. FIFO:  fifo-slurm/replay_workload.py -max-windows $WINDOWS -python <pytorch_mm python>
-#             (currently commented out in main(): only the mm runs are rerun)
-#   2. mm:    tidal-mm/replay_mm.py -max-windows $WINDOWS -mode M   for each M in $MM_MODES
+# Steps, one after the other, on the same schedule ($SCHEDULE):
+#   1. FIFO:  fifo-slurm/replay_workload.py <schedule> -max-windows $WINDOWS -python <pytorch_mm python>
+#   2. mm:    tidal-mm/replay_mm.py <schedule> -max-windows $WINDOWS -mode M   for each M in $MM_MODES
 #             (memory-aware admission, the default)
 #   3. final_analysis.sh <session>: slurm_analyze_run.py on every run folder, and
 #      analysis/compare_fifo_mm.ipynb executed into the session folder (if nbconvert is
@@ -19,6 +17,11 @@
 # Before each step it waits until the Slurm queue, the GPUs and the mm ports are free.
 #
 # Settings (environment variables):
+#   SCHEDULE=tasks_window300s_div10_day1-Sun_1days_seed0
+#                     the workload: a folder in fifo-slurm/workloads/schedules/, or a path to any
+#                     folder in the same format (window_NNN.json files, as generate_workload.py
+#                     writes them). With mm, tidal-mm/floors.json must have a floor for each of
+#                     its job types (tidal-mm/measure_floors.py).
 #   WINDOWS=10        windows per replay (window_000 .. window_<WINDOWS-1>)
 #   MM_MODES="0 1"    orchestrator modes to run, in order (0 equal shares, 1 proportional)
 #   PY=~/anaconda3/envs/pytorch_mm/bin/python
@@ -33,7 +36,11 @@ TIDAL="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
 SELF="$TIDAL/mother_script.sh"
 PY="${PY:-$HOME/anaconda3/envs/pytorch_mm/bin/python}"
 WINDOWS="${WINDOWS:-10}"
-MM_MODES="${MM_MODES:-0 1}"
+MM_MODES="${MM_MODES-0 1}"   # MM_MODES="" runs no mm (FIFO only)
+SCHEDULE="${SCHEDULE:-tasks_window300s_div10_day1-Sun_1days_seed0}"
+# A bare name is a folder in fifo-slurm/workloads/schedules/; anything else is a path.
+[[ "$SCHEDULE" == */* ]] || SCHEDULE="$TIDAL/fifo-slurm/workloads/schedules/$SCHEDULE"
+SCHEDULE="$(readlink -f "$SCHEDULE" 2>/dev/null || echo "$SCHEDULE")"
 SESSIONS="$TIDAL/mother_runs"
 PIDFILE="$SESSIONS/mother.pid"
 
@@ -59,30 +66,56 @@ wait_idle() {
   done
 }
 
+# check_schedule: the schedule exists, has window_*.json files, has at least $WINDOWS
+# windows, and (for mm) has a floor in tidal-mm/floors.json for every job type in them.
+# Runs before the session starts, so a bad SCHEDULE fails here, not hours later.
+check_schedule() {
+  SCHEDULE="$SCHEDULE" WINDOWS="$WINDOWS" MM_MODES="$MM_MODES" FLOORS="$TIDAL/tidal-mm/floors.json" \
+  "$PY" - <<'PYEOF' 2>&1 | grep -v "is set to\|^Pytorch"
+import glob, json, os, sys
+sched, n = os.environ["SCHEDULE"], int(os.environ["WINDOWS"])
+files = sorted(glob.glob(os.path.join(sched, "window_*.json")))
+if not files:
+    sys.exit(f"SCHEDULE: no window_*.json in {sched}")
+if len(files) < n:
+    print(f"WARNING: {sched} has {len(files)} windows, fewer than WINDOWS={n}")
+jobs = [j for f in files[:n] for j in json.load(open(f))["jobs"]]
+types = sorted({j["job_type"] for j in jobs})
+if os.environ["MM_MODES"].strip():
+    floors = json.load(open(os.environ["FLOORS"]))["types"]
+    missing = [t for t in types if t not in floors]
+    if missing:
+        sys.exit(f"SCHEDULE: tidal-mm/floors.json has no floor for {missing}; "
+                 f"measure them (tidal-mm/measure_floors.py) or run mm with -admission none")
+print(f"schedule ok: {os.path.basename(sched)} | {min(n, len(files))} windows, {len(jobs)} jobs, "
+      f"types {', '.join(types)}")
+PYEOF
+  return "${PIPESTATUS[0]}"
+}
+
 # run_dir_of LOG: the run folder a replay printed ("run dir: ...").
 run_dir_of() { grep -m1 -oP '^run dir: \K\S+' "$1" 2>/dev/null; }
 
 main() {
   local session="$1"
   cd "$TIDAL" || exit 1
-  log "session $session | WINDOWS=$WINDOWS MM_MODES='$MM_MODES' PY=$PY | pid $$"
+  log "session $session | SCHEDULE=$SCHEDULE WINDOWS=$WINDOWS MM_MODES='$MM_MODES' PY=$PY | pid $$"
   : > "$session/runs.txt"
 
-  # ---- 1. FIFO ---- (disabled: only the two mm runs are rerun; uncomment to run FIFO again)
-  # wait_idle
-  # log "step 1: FIFO (Slurm), $WINDOWS windows"
-  # ( cd fifo-slurm && env -u USE_MM -u USE_MAESTRO -u PYTORCH_CUDA_ALLOC_CONF \
-  #     "$PY" -u replay_workload.py -max-windows "$WINDOWS" -python "$PY" ) > "$session/fifo.log" 2>&1
-  # log "step 1 exited $? | run $(run_dir_of "$session/fifo.log")"
-  # echo "fifo $(run_dir_of "$session/fifo.log")" >> "$session/runs.txt"
-  log "step 1: FIFO skipped (commented out)"
+  # ---- 1. FIFO ----
+  wait_idle
+  log "step 1: FIFO (Slurm), $WINDOWS windows"
+  ( cd fifo-slurm && env -u USE_MM -u USE_MAESTRO -u PYTORCH_CUDA_ALLOC_CONF \
+      "$PY" -u replay_workload.py "$SCHEDULE" -max-windows "$WINDOWS" -python "$PY" ) > "$session/fifo.log" 2>&1
+  log "step 1 exited $? | run $(run_dir_of "$session/fifo.log")"
+  echo "fifo $(run_dir_of "$session/fifo.log")" >> "$session/runs.txt"
 
   # ---- 2. mm, one run per mode ----
   local m
   for m in $MM_MODES; do
     wait_idle
     log "step 2: mm -mode $m (memory-aware admission), $WINDOWS windows"
-    ( cd tidal-mm && "$PY" -u replay_mm.py -max-windows "$WINDOWS" -mode "$m" -admission memory ) \
+    ( cd tidal-mm && "$PY" -u replay_mm.py "$SCHEDULE" -max-windows "$WINDOWS" -mode "$m" -admission memory ) \
       > "$session/mm$m.log" 2>&1
     log "step 2 (-mode $m) exited $? | run $(run_dir_of "$session/mm$m.log")"
     echo "mm$m $(run_dir_of "$session/mm$m.log")" >> "$session/runs.txt"
@@ -125,9 +158,11 @@ case "${1:-start}" in
   status)    status ;;
   stop)      stop ;;
   --dry-run)
-    echo "1. FIFO:  skipped (commented out in main())"
+    check_schedule || exit 1
+    echo "schedule: $SCHEDULE"
+    echo "1. FIFO:  (cd fifo-slurm && $PY -u replay_workload.py $SCHEDULE -max-windows $WINDOWS -python $PY)"
     for m in $MM_MODES; do
-      echo "2. mm:    (cd tidal-mm && $PY -u replay_mm.py -max-windows $WINDOWS -mode $m -admission memory)"
+      echo "2. mm:    (cd tidal-mm && $PY -u replay_mm.py $SCHEDULE -max-windows $WINDOWS -mode $m -admission memory)"
     done
     echo "3. analysis:  $TIDAL/final_analysis.sh <session>"
     echo "logs:     $SESSIONS/<start time>/" ;;
@@ -136,6 +171,7 @@ case "${1:-start}" in
     for f in "$PY" "$TIDAL/fifo-slurm/workloads/data/cifar-100-python" "$HOME/pytorch-2.3.0/mm/orchestrator"; do
       [[ -e "$f" ]] || { echo "missing: $f"; exit 1; }
     done
+    check_schedule || exit 1
     session="$SESSIONS/$(date +%Y%m%d_%H%M%S)"
     mkdir -p "$session"
     # setsid: own session and process group, no controlling terminal; nohup: ignore SIGHUP.

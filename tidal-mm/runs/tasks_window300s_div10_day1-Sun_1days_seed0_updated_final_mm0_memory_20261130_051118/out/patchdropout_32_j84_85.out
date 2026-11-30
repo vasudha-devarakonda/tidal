@@ -1,0 +1,70 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+This should be called once
+Torch set rank to 0
+Connecting to orchestrator at 127.0.0.1:12400 (pid 3420948, model 'patchdropout_32', 0 bytes)
+mm: connected to orchestrator at 127.0.0.1:12400 (pid 3420948)
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: Not set
+CUDA_VISIBLE_DEVICES: 0
+Training GPU: NVIDIA A16
+============================================================
+/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/transformer.py:306: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+Model: patchdropout
+Parameters: 85.2M
+Model parameters use 325.09 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-30 07:50:33
+Emptying cache ...
+reporting floor 1028 MiB (non-offloadable 992 MiB + headroom 36 MiB) + saved activations 966 MiB to the orchestrator
+offload_boundary is adjusted to 0 (non-offloadable memory stable at 992 MiB, headroom 36 MiB)
+Epoch [1/2], Iteration [50/500], Loss: 4.4661, LR: 0.0100
+memory limit changed to 2421999097: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+memory limit changed to 2075999226: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 0 (non-offloadable memory stable at 992 MiB, headroom 36 MiB)
+Epoch [1/2], Iteration [100/500], Loss: 5.4304, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 5.6739, LR: 0.0300
+Epoch [1/2], Iteration [200/500], Loss: 4.5272, LR: 0.0400
+Epoch [1/2], Iteration [250/500], Loss: 4.4593, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 4.7510, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 4.5471, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 4.1928, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 4.0744, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.2282, LR: 0.1000
+Epoch 1 completed | Average loss: 4.7646 | Train acc: 3.56% | Time: 1072.80s
+Epoch 1 memory | avg after fwd: 1.28 GB | avg after bwd: 0.97 GB | avg peak: 1.31 GB
+memory limit changed to 2421999097: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 0 (non-offloadable memory stable at 992 MiB, headroom 36 MiB)
+Epoch [2/2], Iteration [50/500], Loss: 4.3169, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 4.6191, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 4.0502, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 4.2540, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.3962, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 4.1541, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 3.9624, LR: 0.1000
+memory limit changed to 2906398917: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 0 (non-offloadable memory stable at 992 MiB, headroom 36 MiB)
+Epoch [2/2], Iteration [400/500], Loss: 4.2007, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 4.0872, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 3.9704, LR: 0.1000
+Epoch 2 completed | Average loss: 4.1732 | Train acc: 5.92% | Time: 884.76s
+Epoch 2 memory | avg after fwd: 1.28 GB | avg after bwd: 0.97 GB | avg peak: 1.31 GB
+============================================================
+TRAINING COMPLETED
+Model: patchdropout
+Training started:  2026-11-30 07:50:33
+Training finished: 2026-11-30 08:23:11
+Total training time: 1957.56 seconds
+Peak GPU memory: 1.31 GB
+============================================================

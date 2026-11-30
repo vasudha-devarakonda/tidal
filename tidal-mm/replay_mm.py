@@ -224,12 +224,31 @@ def orchestrator_budget(log_path):
     return None
 
 
+def remaining_work(j):
+    """Expected solo seconds this job still has to train: its profiled solo runtime
+    (expected_runtime_s) times the fraction of its iterations not done yet, from its
+    runtime iteration log (one line per iteration). A job that has not started training
+    counts in full. Solo seconds, not wall time: the jobs on a GPU share it, so the
+    sum over a GPU's jobs is the work that GPU still has to get through."""
+    total = j.iters * j.job["epochs"]
+    done = 0
+    if j.iter_log and os.path.exists(j.iter_log):
+        with open(j.iter_log) as f:
+            done = max(0, sum(1 for _ in f) - 1)   # minus the header
+    return j.expected * max(0.0, 1.0 - done / total) if total else j.expected
+
+
 def pick_gpu(placement, gpus, active, rr):
     load = {g: [j for j in active if j.gpu == g] for g in gpus}
     if placement == "round-robin":
         return gpus[rr % len(gpus)]
     if placement == "jobs":
         return min(gpus, key=lambda g: (len(load[g]), g))
+    if placement == "work":
+        # least remaining work: the GPU whose running jobs still have the fewest expected
+        # solo seconds to train (remaining_work), then fewest jobs, then lowest index.
+        # Spreads long jobs out, so the GPUs drain at similar times.
+        return min(gpus, key=lambda g: (sum(remaining_work(j) for j in load[g]), len(load[g]), g))
     # "shards": least memory asked for, like Slurm's LL_SHARED_GRES in the FIFO run
     return min(gpus, key=lambda g: (sum(j.job["shards"] for j in load[g]), len(load[g]), g))
 
@@ -243,9 +262,11 @@ def main():
     ap.add_argument("-speedup", type=float, default=1.0, help="divide the arrival times by this")
     ap.add_argument("-poll", type=float, default=60, help="seconds between queue/GPU log lines (FIFO: 60)")
     ap.add_argument("-gpus", default="0,1,2,3", help="GPUs to use (nvidia-smi indices)")
-    ap.add_argument("-placement", choices=["shards", "jobs", "round-robin"], default="shards",
-                    help="GPU for a new job: least shards of running jobs (default, as Slurm's "
-                         "LL_SHARED_GRES), fewest running jobs, or round-robin")
+    ap.add_argument("-placement", choices=["shards", "jobs", "work", "round-robin"], default="shards",
+                    help="GPU for a new job, among those admission allows: least shards of running "
+                         "jobs (default, as Slurm's LL_SHARED_GRES), fewest running jobs, least "
+                         "remaining work (expected solo seconds left, from the iteration logs), "
+                         "or round-robin")
     ap.add_argument("-admission", choices=["memory", "none"], default="memory",
                     help="memory (default): arriving jobs wait in a FIFO queue; the head starts on a GPU "
                          "only if every job there would still get at least its floor (see fits()). "

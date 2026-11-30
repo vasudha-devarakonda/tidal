@@ -19,9 +19,9 @@ def code(s):
 md("""
 # FIFO (Slurm shards) vs mm (USE_MM + orchestrator) on 4× A16
 
-Both systems replay the same jobs from
-`fifo-slurm/workloads/schedules/tasks_window300s_div10_day1-Sun_1days_seed0`: windows `window_000` up to
-`window_<N-1>`, where N is the runs' `-max-windows` (N = 10 is 86 jobs; N = 50 is 262).
+Both systems replay the same jobs from one schedule in `fifo-slurm/workloads/schedules/` (any folder in the
+`generate_workload.py` format; the notebook reads which one from the runs): windows `window_000` up to
+`window_<N-1>`, where N is the runs' `-max-windows`.
 Window *k*'s jobs arrive at *k* × 300 s.
 
 - **FIFO**: `fifo-slurm/replay_workload.py -max-windows N`. Each job asks Slurm for `shard:N` (~N GB) and waits in a
@@ -60,7 +60,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 TIDAL = os.path.expanduser("~/tidal")
-SCHEDULE = "tasks_window300s_div10_day1-Sun_1days_seed0"
+DEFAULT_SCHEDULE = "tasks_window300s_div10_day1-Sun_1days_seed0"   # used only when no run says otherwise
 
 def latest(pattern):
     runs = sorted(glob.glob(pattern))
@@ -85,17 +85,44 @@ if RUNS_TXT and os.path.exists(RUNS_TXT):
         if len(parts) == 2:
             picked[parts[0]] = parts[1]
     print("runs from", RUNS_TXT)
-ORIGINAL_FIFO = {f"{TIDAL}/fifo-slurm/runs/{SCHEDULE}_20261126_161438",   # 10 windows, stock PyTorch
-                 f"{TIDAL}/fifo-slurm/runs/{SCHEDULE}_20261126_185952"}   # 50 windows, stock PyTorch
-FIFO_RUN = picked.get("fifo") or latest(f"{TIDAL}/fifo-slurm/runs/{SCHEDULE}_2026112[7-9]_*")
-MM0_RUN  = picked.get("mm0") or latest(f"{TIDAL}/tidal-mm/runs/{SCHEDULE}_mm0_memory_*")
-MM1_RUN  = picked.get("mm1") or latest(f"{TIDAL}/tidal-mm/runs/{SCHEDULE}_mm1_memory_*")
-W = windows(FIFO_RUN) if FIFO_RUN else None
-# Reference: the original FIFO run (stock PyTorch, other user's env) with the same number of windows.
-FIFO_ORIG = next((d for d in sorted(ORIGINAL_FIFO) if windows(d) == W), None)
-MM_NOADMIT = f"{TIDAL}/tidal-mm/runs/{SCHEDULE}_mm1_20261127_122656"        # first attempt: 50 windows, no admission
-if windows(MM_NOADMIT) != W:
+def settings(d):
+    try:
+        return json.load(open(os.path.join(d, "replay_settings.json")))
+    except (OSError, ValueError, TypeError):
+        return {}
+
+def schedule_of(d):
+    return os.path.basename(os.path.normpath(settings(d).get("schedule", ""))) or None
+
+def newest(dirs):
+    dirs = [d for d in dirs if os.path.exists(os.path.join(d, "replay_settings.json"))]
+    return max(dirs, key=lambda d: os.path.getmtime(os.path.join(d, "replay_settings.json"))) if dirs else None
+
+# The original FIFO runs (stock PyTorch, other user's env): a reference only, never the baseline.
+ORIGINAL_FIFO = {f"{TIDAL}/fifo-slurm/runs/{DEFAULT_SCHEDULE}_20261126_161438",   # 10 windows
+                 f"{TIDAL}/fifo-slurm/runs/{DEFAULT_SCHEDULE}_20261126_185952"}   # 50 windows
+# The workload and window count come from the runs themselves (replay_settings.json), so
+# any schedule in the generate_workload.py format works: from the session's runs, or else
+# from the newest mm run. Runs a session does not list are filled in only with runs of the
+# same schedule and window count.
+anchor = (picked.get("fifo") or picked.get("mm0") or picked.get("mm1")
+          or newest(glob.glob(f"{TIDAL}/tidal-mm/runs/*_mm[01]_memory_*")))
+SCHEDULE = schedule_of(anchor) if anchor else DEFAULT_SCHEDULE
+W = windows(anchor) if anchor else None
+def same_workload(pattern):
+    return [d for d in glob.glob(pattern) if schedule_of(d) == SCHEDULE and windows(d) == W]
+MM0_RUN = picked.get("mm0") or newest(same_workload(f"{TIDAL}/tidal-mm/runs/*_mm0_memory_*"))
+MM1_RUN = picked.get("mm1") or newest(same_workload(f"{TIDAL}/tidal-mm/runs/*_mm1_memory_*"))
+# FIFO baseline: the session's own FIFO run, else the newest FIFO run of the same schedule
+# and window count (not an original stock-PyTorch run).
+FIFO_RUN = picked.get("fifo") or newest(
+    [d for d in same_workload(f"{TIDAL}/fifo-slurm/runs/*") if d not in ORIGINAL_FIFO])
+# Reference: the original FIFO run with the same schedule and number of windows, if any.
+FIFO_ORIG = next((d for d in sorted(ORIGINAL_FIFO) if schedule_of(d) == SCHEDULE and windows(d) == W), None)
+MM_NOADMIT = f"{TIDAL}/tidal-mm/runs/{DEFAULT_SCHEDULE}_mm1_20261127_122656"   # first attempt: no admission
+if not (schedule_of(MM_NOADMIT) == SCHEDULE and windows(MM_NOADMIT) == W):
     MM_NOADMIT = None
+print(f"schedule {SCHEDULE}, {W} windows")
 
 RUNS = {"FIFO": FIFO_RUN, "mm -m 0": MM0_RUN, "mm -m 1": MM1_RUN,
         "FIFO (orig, stock torch)": FIFO_ORIG, "mm no admission (failed)": MM_NOADMIT}
@@ -109,6 +136,10 @@ for k, v in RUNS.items():
     print(f"{k:26s} {windows(v)} windows  {v}")
 if len({windows(v) for k, v in RUNS.items() if k in MAIN}) > 1:
     print("WARNING: the compared runs replay different numbers of windows")
+if len({schedule_of(v) for k, v in RUNS.items() if k in MAIN}) > 1:
+    print("WARNING: the compared runs replay different schedules")
+if "FIFO" not in RUNS:
+    print(f"WARNING: no FIFO run of {SCHEDULE} with {W} windows; mother_script.sh runs one as its first step")
 """)
 
 code("""

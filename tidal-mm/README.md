@@ -60,7 +60,7 @@ How the columns compare with FIFO:
 | `-max-windows` | 50 | Windows replayed: `window_000` up to `window_(N-1)` |
 | `-speedup` | 1 | Divides the arrival times |
 | `-gpus` | `0,1,2,3` | GPUs to use |
-| `-placement` | `shards` | Also `jobs` (fewest jobs) or `round-robin` |
+| `-placement` | `shards` | Also `jobs` (fewest jobs), `work` (least remaining work: the running jobs' profiled solo runtime × the fraction of iterations left, from `iter/`; ties to fewer jobs), or `round-robin` |
 | `-mode` | 1 | Orchestrator `-m`: 0 equal shares, 1 proportional, 2 percentages from `-config` |
 | `-min-gb` | – | Orchestrator `-M`. With `-mode 2`, jobs that would get less than this are queued |
 | `-iter-limit` | – | Smoke tests only; `expected_runtime_s` is scaled to match |
