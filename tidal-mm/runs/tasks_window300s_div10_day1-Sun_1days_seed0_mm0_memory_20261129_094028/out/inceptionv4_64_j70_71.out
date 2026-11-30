@@ -1,0 +1,127 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+This should be called once
+Torch set rank to 0
+Connecting to orchestrator at 127.0.0.1:12403 (pid 743411, model 'inceptionv4_64', 0 bytes)
+mm: connected to orchestrator at 127.0.0.1:12403 (pid 743411)
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: Not set
+CUDA_VISIBLE_DEVICES: 3
+Training GPU: NVIDIA A16
+============================================================
+Model: inceptionv4
+Parameters: 41.3M
+Model parameters use 157.91 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 64
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-29 12:16:23
+Emptying cache ...
+reporting floor 961 MiB (non-offloadable 490 MiB + headroom 471 MiB) + saved activations 3214 MiB to the orchestrator
+offload_boundary is adjusted to 205 (non-offloadable memory stable at 490 MiB, headroom 471 MiB)
+Current memory usage: 956301312 GPU mem limit: 1251559342 
+Current memory usage: 956301312 marginal GPU mem limit: 1024003098 
+offload_boundary is decremented to 205
+offload_boundary is adjusted to 203 (reactive offload)
+memory limit changed to 1376715276: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+memory limit changed to 1251559342: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 205 (non-offloadable memory stable at 490 MiB, headroom 471 MiB)
+Current memory usage: 956301312 GPU mem limit: 1251559342 
+Current memory usage: 956301312 marginal GPU mem limit: 1024003098 
+offload_boundary is decremented to 205
+offload_boundary is adjusted to 203 (reactive offload)
+Epoch [1/2], Iteration [50/500], Loss: 4.9047, LR: 0.0100
+memory limit changed to 1376715276: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 199 (non-offloadable memory stable at 490 MiB, headroom 471 MiB)
+Current memory usage: 935329792 GPU mem limit: 1376715276 
+Current memory usage: 935329792 marginal GPU mem limit: 1126403407 
+offload_boundary is decremented to 199
+offload_boundary is adjusted to 201 (reactive offload)
+memory limit changed to 1251559342: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+memory limit changed to 1376715276: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+Epoch [1/2], Iteration [100/500], Loss: 4.5987, LR: 0.0200
+reporting floor 1045 MiB (non-offloadable 490 MiB + headroom 555 MiB) + saved activations 3437 MiB to the orchestrator
+offload_boundary is adjusted to 205 (non-offloadable memory stable at 490 MiB, headroom 555 MiB)
+Current memory usage: 1396703232 GPU mem limit: 1376715276 
+Current memory usage: 1396703232 marginal GPU mem limit: 1126403407 
+memory limit changed to 1529683640: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+reporting floor 1045 MiB (non-offloadable 490 MiB + headroom 555 MiB) + saved activations 3700 MiB to the orchestrator
+offload_boundary is adjusted to 192 (non-offloadable memory stable at 490 MiB, headroom 555 MiB)
+Current memory usage: 979369984 GPU mem limit: 1529683640 
+Current memory usage: 979369984 marginal GPU mem limit: 1251559341 
+offload_boundary is decremented to 192
+offload_boundary is adjusted to 192 (reactive offload)
+memory limit changed to 1720894095: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 186 (non-offloadable memory stable at 490 MiB, headroom 555 MiB)
+Current memory usage: 1761607680 GPU mem limit: 1720894095 
+Current memory usage: 1761607680 marginal GPU mem limit: 1408004259 
+Epoch [1/2], Iteration [150/500], Loss: 4.4649, LR: 0.0300
+memory limit changed to 1966736109: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 176 (non-offloadable memory stable at 490 MiB, headroom 555 MiB)
+memory limit changed to 2294525460: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+reporting floor 1045 MiB (non-offloadable 490 MiB + headroom 555 MiB) + saved activations 3941 MiB to the orchestrator
+offload_boundary is adjusted to 160 (non-offloadable memory stable at 490 MiB, headroom 555 MiB)
+Current memory usage: 2327838720 GPU mem limit: 2294525460 
+Current memory usage: 2327838720 marginal GPU mem limit: 1877339012 
+Epoch [1/2], Iteration [200/500], Loss: 4.3822, LR: 0.0400
+memory limit changed to 2753430553: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 137 (non-offloadable memory stable at 490 MiB, headroom 555 MiB)
+Current memory usage: 2768240640 GPU mem limit: 2753430553 
+Current memory usage: 2768240640 marginal GPU mem limit: 2252806816 
+memory limit changed to 3441788191: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+reporting floor 1045 MiB (non-offloadable 490 MiB + headroom 555 MiB) + saved activations 4491 MiB to the orchestrator
+offload_boundary is adjusted to 102 (non-offloadable memory stable at 490 MiB, headroom 555 MiB)
+Current memory usage: 3439329280 GPU mem limit: 3441788191 
+Current memory usage: 3439329280 marginal GPU mem limit: 2816008519 
+Epoch [1/2], Iteration [250/500], Loss: 4.2707, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 4.3543, LR: 0.0600
+memory limit changed to 4589050921: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 69 (non-offloadable memory stable at 490 MiB, headroom 555 MiB)
+Current memory usage: 4508876800 GPU mem limit: 4589050921 
+Current memory usage: 4508876800 marginal GPU mem limit: 3754678026 
+Epoch [1/2], Iteration [350/500], Loss: 4.2252, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 4.2416, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 4.1721, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.0213, LR: 0.1000
+Epoch 1 completed | Average loss: 4.3774 | Train acc: 3.50% | Time: 10782.24s
+Epoch 1 memory | avg after fwd: 2.15 GB | avg after bwd: 0.48 GB | avg peak: 2.32 GB
+memory limit changed to 6883576381: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+reporting floor 1045 MiB (non-offloadable 490 MiB + headroom 555 MiB) + saved activations 5436 MiB to the orchestrator
+offload_boundary is adjusted to 0 (non-offloadable memory stable at 490 MiB, headroom 555 MiB)
+Epoch [2/2], Iteration [50/500], Loss: 4.1499, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 3.9722, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 4.1403, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 4.0317, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.0715, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 4.0612, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 4.0928, LR: 0.1000
+Epoch [2/2], Iteration [400/500], Loss: 3.9664, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 3.8875, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 3.9664, LR: 0.1000
+Epoch 2 completed | Average loss: 4.0265 | Train acc: 6.88% | Time: 3473.42s
+Epoch 2 memory | avg after fwd: 5.53 GB | avg after bwd: 0.48 GB | avg peak: 5.55 GB
+============================================================
+TRAINING COMPLETED
+Model: inceptionv4
+Training started:  2026-11-29 12:16:23
+Training finished: 2026-11-29 16:13:59
+Total training time: 14255.66 seconds
+Peak GPU memory: 5.65 GB
+============================================================

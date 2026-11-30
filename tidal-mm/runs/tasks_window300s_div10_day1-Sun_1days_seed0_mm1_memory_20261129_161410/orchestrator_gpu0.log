@@ -1,0 +1,3091 @@
+Mode set to 1
+Port set to 12400
+GPU memory 16101933056 bytes; 5% kept as overhead
+Jobs without a budget are sent 90% of their share (headroom 10%); cuts are sent first, and other limits once cut jobs shrink (up to 30 s)
+Max GPU bytes: 15296836403
+Server listening on port 12400
+Connection established with 127.0.0.1:49810
+Expected a Register message from 127.0.0.1:49810, closing connection
+Connection established with 127.0.0.1:49824
+Registered client pid 2464505, model 'stochasticdepth101_32', model size 0 bytes
+Adding client 2464505
+Client added. Total clients: 1
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 0 of 1 reported, provisional weight 1
+Client 2464505 weight 1 (provisional): share 15296836403
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 13767152763
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 0 of 1 reported, provisional weight 1
+Client 2464505 weight 1 (provisional): share 15296836403
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 13767152763
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 13767152763 to client 2464505
+Start training ...
+Connection established with 127.0.0.1:49836
+Registered client pid 2464509, model 'inceptionv4_64', model size 0 bytes
+Adding client 2464509
+Client added. Total clients: 2
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 0 of 2 reported, provisional weight 1
+Client 2464505 weight 1 (provisional): share 7648418202
+Client 2464509 weight 1 (provisional): share 7648418202
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 6883576381
+Adjusting max GPU bytes of client 2464509 to 6883576381
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 0 of 2 reported, provisional weight 1
+Client 2464505 weight 1 (provisional): share 7648418202
+Client 2464509 weight 1 (provisional): share 7648418202
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 6883576381
+Adjusting max GPU bytes of client 2464509 to 6883576381
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 6883576381 to client 2464505
+Cut 1 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2464505 not found in GPU compute processes
+PID 2464509 not found in GPU compute processes
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 6883576381 to client 2464509
+PID 2464509 not found in GPU compute processes
+GPU memory usage decreased below threshold: 16098787328 bytes
+Start training ...
+PID 2464505 not found in GPU compute processes
+PID 2464509 not found in GPU compute processes
+PID 2464505 not found in GPU compute processes
+PID 2464509 not found in GPU compute processes
+PID 2464505 not found in GPU compute processes
+PID 2464509 not found in GPU compute processes
+PID 2464505 not found in GPU compute processes
+PID 2464509 not found in GPU compute processes
+PID 2464505 not found in GPU compute processes
+PID 2464505 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 1610626704 from client 2464505
+Recv TOTAL_LAYER_SIZE 9582637584 from client 2464509
+Recv ACTIVATION_MEMORY 1647137028 (floor + saved activations) from client 2464505
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 1 of 2 reported, provisional weight 1647137028
+Client 2464505 weight 1647137028: share 7648418202
+Client 2464509 weight 1647137028 (provisional): share 7648418202
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 6883576381
+Adjusting max GPU bytes of client 2464509 to 6883576381
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 6883576381 to client 2464505
+Sending max GPU bytes 6883576381 to client 2464509
+Recv ACTIVATION_MEMORY 6357510660 (floor + saved activations) from client 2464509
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 2 of 2 reported, provisional weight 4002323844
+Client 2464505 weight 1647137028: share 3147669533
+Client 2464509 weight 6357510660: share 12149166870
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 2832902580
+Adjusting max GPU bytes of client 2464509 to 10934250183
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2832902580 to client 2464505
+Cut 1 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 10934250183 to client 2464509
+Recv ACTIVATION_MEMORY 1748238596 (floor + saved activations) from client 2464505
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 2 of 2 reported, provisional weight 4052874628
+Client 2464505 weight 1748238596: share 3299203929
+Client 2464509 weight 6357510660: share 11997632474
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 2969283536
+Adjusting max GPU bytes of client 2464509 to 10797869226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 10797869226 to client 2464509
+Cut 1 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 2969283536 to client 2464505
+Connection established with 127.0.0.1:52604
+Registered client pid 2497073, model 'patchdropout_32', model size 0 bytes
+Adding client 2497073
+Client added. Total clients: 3
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 2 of 3 reported, provisional weight 4052874628
+Client 2464505 weight 1748238596: share 2199469286
+Client 2464509 weight 6357510660: share 7998421649
+Client 2497073 weight 4052874628 (provisional): share 5098945468
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1979522358
+Adjusting max GPU bytes of client 2464509 to 7198579484
+Adjusting max GPU bytes of client 2497073 to 4589050921
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 2 of 3 reported, provisional weight 4052874628
+Client 2464505 weight 1748238596: share 2199469286
+Client 2464509 weight 6357510660: share 7998421649
+Client 2497073 weight 4052874628 (provisional): share 5098945468
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1979522358
+Adjusting max GPU bytes of client 2464509 to 7198579484
+Adjusting max GPU bytes of client 2497073 to 4589050921
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1979522358 to client 2464505
+Sending max GPU bytes 7198579484 to client 2464509
+Cut 2 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 4589050921 to client 2497073
+PID 2497073 not found in GPU compute processes
+PID 2497073 not found in GPU compute processes
+GPU memory usage decreased below threshold: 8527020032 bytes
+Start training ...
+PID 2497073 not found in GPU compute processes
+PID 2497073 not found in GPU compute processes
+PID 2497073 not found in GPU compute processes
+PID 2497073 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 4140729168 from client 2497073
+Recv ACTIVATION_MEMORY 2091191812 (floor + saved activations) from client 2497073
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 3 of 3 reported, provisional weight 3398980356
+Client 2464505 weight 1748238596: share 2622602172
+Client 2464509 weight 6357510660: share 9537154314
+Client 2497073 weight 2091191812: share 3137079917
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 2360341955
+Adjusting max GPU bytes of client 2464509 to 8583438883
+Adjusting max GPU bytes of client 2497073 to 2823371925
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2823371925 to client 2497073
+Cut 1 client(s); waiting for them to shrink before sending 2 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 2360341955 to client 2464505
+Sending max GPU bytes 8583438883 to client 2464509
+Connection established with 127.0.0.1:44356
+Registered client pid 2527427, model 'googlenet_64', model size 0 bytes
+Adding client 2527427
+Client added. Total clients: 4
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 3 of 4 reported, provisional weight 3398980356
+Client 2464505 weight 1748238596: share 1966951629
+Client 2464509 weight 6357510660: share 7152865736
+Client 2497073 weight 2091191812: share 2352809937
+Client 2527427 weight 3398980356 (provisional): share 3824209101
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1770256466
+Adjusting max GPU bytes of client 2464509 to 6437579162
+Adjusting max GPU bytes of client 2497073 to 2117528944
+Adjusting max GPU bytes of client 2527427 to 3441788191
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 3 of 4 reported, provisional weight 3398980356
+Client 2464505 weight 1748238596: share 1966951629
+Client 2464509 weight 6357510660: share 7152865736
+Client 2497073 weight 2091191812: share 2352809937
+Client 2527427 weight 3398980356 (provisional): share 3824209101
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1770256466
+Adjusting max GPU bytes of client 2464509 to 6437579162
+Adjusting max GPU bytes of client 2497073 to 2117528944
+Adjusting max GPU bytes of client 2527427 to 3441788191
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1770256466 to client 2464505
+Sending max GPU bytes 6437579162 to client 2464509
+Sending max GPU bytes 2117528944 to client 2497073
+Cut 3 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2527427 not found in GPU compute processes
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 3441788191 to client 2527427
+Connection established with 127.0.0.1:44372
+Registered client pid 2527431, model 'stochasticdepth101_32', model size 0 bytes
+Adding client 2527431
+PID 2527427 not found in GPU compute processes
+GPU memory usage decreased below threshold: 6472859648 bytes
+Start training ...
+Client added. Total clients: 5
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 3 of 5 reported, provisional weight 3398980356
+Client 2464505 weight 1748238596: share 1573561303
+Client 2464509 weight 6357510660: share 5722292588
+Client 2497073 weight 2091191812: share 1882247950
+Client 2527427 weight 3398980356 (provisional): share 3059367281
+Client 2527431 weight 3398980356 (provisional): share 3059367281
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1416205173
+Adjusting max GPU bytes of client 2464509 to 5150063330
+Adjusting max GPU bytes of client 2497073 to 1694023155
+Adjusting max GPU bytes of client 2527427 to 2753430553
+Adjusting max GPU bytes of client 2527431 to 2753430553
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 3 of 5 reported, provisional weight 3398980356
+Client 2464505 weight 1748238596: share 1573561303
+Client 2464509 weight 6357510660: share 5722292588
+Client 2497073 weight 2091191812: share 1882247950
+Client 2527427 weight 3398980356 (provisional): share 3059367281
+Client 2527431 weight 3398980356 (provisional): share 3059367281
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1416205173
+Adjusting max GPU bytes of client 2464509 to 5150063330
+Adjusting max GPU bytes of client 2497073 to 1694023155
+Adjusting max GPU bytes of client 2527427 to 2753430553
+Adjusting max GPU bytes of client 2527431 to 2753430553
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1416205173 to client 2464505
+Sending max GPU bytes 5150063330 to client 2464509
+Sending max GPU bytes 1694023155 to client 2497073
+Sending max GPU bytes 2753430553 to client 2527427
+Cut 4 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2527431 not found in GPU compute processes
+PID 2527427 not found in GPU compute processes
+Connection established with 127.0.0.1:44384
+Registered client pid 2527433, model 'resnet152_32', model size 0 bytes
+Adding client 2527433
+PID 2527431 not found in GPU compute processes
+PID 2527427 not found in GPU compute processes
+Cut clients within their new limits after 0.9 s
+Sending max GPU bytes 2753430553 to client 2527431
+PID 2527431 not found in GPU compute processes
+GPU memory usage decreased below threshold: 9549381632 bytes
+Start training ...
+Client added. Total clients: 6
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 3 of 6 reported, provisional weight 3398980356
+Client 2464505 weight 1748238596: share 1311301086
+Client 2464509 weight 6357510660: share 4768577157
+Client 2497073 weight 2091191812: share 1568539958
+Client 2527427 weight 3398980356 (provisional): share 2549472734
+Client 2527431 weight 3398980356 (provisional): share 2549472734
+Client 2527433 weight 3398980356 (provisional): share 2549472734
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1180170978
+Adjusting max GPU bytes of client 2464509 to 4291719441
+Adjusting max GPU bytes of client 2497073 to 1411685962
+Adjusting max GPU bytes of client 2527427 to 2294525460
+Adjusting max GPU bytes of client 2527431 to 2294525460
+Adjusting max GPU bytes of client 2527433 to 2294525460
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 3 of 6 reported, provisional weight 3398980356
+Client 2464505 weight 1748238596: share 1311301086
+Client 2464509 weight 6357510660: share 4768577157
+Client 2497073 weight 2091191812: share 1568539958
+Client 2527427 weight 3398980356 (provisional): share 2549472734
+Client 2527431 weight 3398980356 (provisional): share 2549472734
+Client 2527433 weight 3398980356 (provisional): share 2549472734
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1180170978
+Adjusting max GPU bytes of client 2464509 to 4291719441
+Adjusting max GPU bytes of client 2497073 to 1411685962
+Adjusting max GPU bytes of client 2527427 to 2294525460
+Adjusting max GPU bytes of client 2527431 to 2294525460
+Adjusting max GPU bytes of client 2527433 to 2294525460
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1180170978 to client 2464505
+Sending max GPU bytes 4291719441 to client 2464509
+Sending max GPU bytes 1411685962 to client 2497073
+Sending max GPU bytes 2294525460 to client 2527427
+Sending max GPU bytes 2294525460 to client 2527431
+Cut 5 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2527433 not found in GPU compute processes
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 2294525460 to client 2527433
+PID 2527433 not found in GPU compute processes
+GPU memory usage decreased below threshold: 9421455360 bytes
+Start training ...
+PID 2527431 not found in GPU compute processes
+PID 2527427 not found in GPU compute processes
+PID 2527433 not found in GPU compute processes
+PID 2527431 not found in GPU compute processes
+PID 2527427 not found in GPU compute processes
+PID 2527433 not found in GPU compute processes
+PID 2527431 not found in GPU compute processes
+PID 2527433 not found in GPU compute processes
+PID 2527431 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 1700419472 from client 2527427
+Recv ACTIVATION_MEMORY 986597380 (floor + saved activations) from client 2527427
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 4 of 6 reported, provisional weight 2795884612
+Client 2464505 weight 1748238596: share 1594159721
+Client 2464509 weight 6357510660: share 5797199217
+Client 2497073 weight 2091191812: share 1906887174
+Client 2527427 weight 986597380: share 899644824
+Client 2527431 weight 2795884612 (provisional): share 2549472734
+Client 2527433 weight 2795884612 (provisional): share 2549472734
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1434743749
+Adjusting max GPU bytes of client 2464509 to 5217479295
+Adjusting max GPU bytes of client 2497073 to 1716198456
+Adjusting max GPU bytes of client 2527427 to 809680342
+Adjusting max GPU bytes of client 2527431 to 2294525460
+Adjusting max GPU bytes of client 2527433 to 2294525460
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 809680342 to client 2527427
+Cut 1 client(s); waiting for them to shrink before sending 5 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 1434743749 to client 2464505
+Sending max GPU bytes 5217479295 to client 2464509
+Sending max GPU bytes 1716198456 to client 2497073
+Sending max GPU bytes 2294525460 to client 2527431
+Sending max GPU bytes 2294525460 to client 2527433
+Recv TOTAL_LAYER_SIZE 1610626704 from client 2527431
+Recv TOTAL_LAYER_SIZE 5989711504 from client 2527433
+Recv ACTIVATION_MEMORY 2477976836 (floor + saved activations) from client 2527433
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 6 reported, provisional weight 2732303057
+Client 2464505 weight 1748238596: share 1631256321
+Client 2464509 weight 6357510660: share 5932101874
+Client 2497073 weight 2091191812: share 1951261041
+Client 2527427 weight 986597380: share 920579843
+Client 2527431 weight 2732303057 (provisional): share 2549472734
+Client 2527433 weight 2477976836: share 2312164591
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1468130689
+Adjusting max GPU bytes of client 2464509 to 5338891686
+Adjusting max GPU bytes of client 2497073 to 1756134937
+Adjusting max GPU bytes of client 2527427 to 828521859
+Adjusting max GPU bytes of client 2527431 to 2294525460
+Adjusting max GPU bytes of client 2527433 to 2080948131
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2080948131 to client 2527433
+Cut 1 client(s); waiting for them to shrink before sending 5 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 1468130689 to client 2464505
+Sending max GPU bytes 5338891686 to client 2464509
+Sending max GPU bytes 1756134937 to client 2497073
+Sending max GPU bytes 828521859 to client 2527427
+Sending max GPU bytes 2294525460 to client 2527431
+Recv ACTIVATION_MEMORY 1647137028 (floor + saved activations) from client 2527431
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 6 reported, provisional weight 2551442052
+Client 2464505 weight 1748238596: share 1746889227
+Client 2464509 weight 6357510660: share 6352603646
+Client 2497073 weight 2091191812: share 2089577736
+Client 2527427 weight 986597380: share 985835880
+Client 2527431 weight 1647137028: share 1645865693
+Client 2527433 weight 2477976836: share 2476064222
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1572200304
+Adjusting max GPU bytes of client 2464509 to 5717343282
+Adjusting max GPU bytes of client 2497073 to 1880619962
+Adjusting max GPU bytes of client 2527427 to 887252292
+Adjusting max GPU bytes of client 2527431 to 1481279124
+Adjusting max GPU bytes of client 2527433 to 2228457799
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1481279124 to client 2527431
+Cut 1 client(s); waiting for them to shrink before sending 5 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 1572200304 to client 2464505
+Sending max GPU bytes 5717343282 to client 2464509
+Sending max GPU bytes 1880619962 to client 2497073
+Sending max GPU bytes 887252292 to client 2527427
+Sending max GPU bytes 2228457799 to client 2527433
+Connection established with 127.0.0.1:48096
+Registered client pid 2576043, model 'resnet152_32', model size 0 bytes
+Adding client 2576043
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 7 reported, provisional weight 2551442052
+Client 2464505 weight 1748238596: share 1497333623
+Client 2464509 weight 6357510660: share 5445088840
+Client 2497073 weight 2091191812: share 1791066631
+Client 2527427 weight 986597380: share 845002183
+Client 2527431 weight 1647137028: share 1410742023
+Client 2527433 weight 2477976836: share 2122340761
+Client 2576043 weight 2551442052 (provisional): share 2185262343
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1347600260
+Adjusting max GPU bytes of client 2464509 to 4900579956
+Adjusting max GPU bytes of client 2497073 to 1611959968
+Adjusting max GPU bytes of client 2527427 to 760501964
+Adjusting max GPU bytes of client 2527431 to 1269667821
+Adjusting max GPU bytes of client 2527433 to 1910106685
+Adjusting max GPU bytes of client 2576043 to 1966736109
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 7 reported, provisional weight 2551442052
+Client 2464505 weight 1748238596: share 1497333623
+Client 2464509 weight 6357510660: share 5445088840
+Client 2497073 weight 2091191812: share 1791066631
+Client 2527427 weight 986597380: share 845002183
+Client 2527431 weight 1647137028: share 1410742023
+Client 2527433 weight 2477976836: share 2122340761
+Client 2576043 weight 2551442052 (provisional): share 2185262343
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1347600260
+Adjusting max GPU bytes of client 2464509 to 4900579956
+Adjusting max GPU bytes of client 2497073 to 1611959968
+Adjusting max GPU bytes of client 2527427 to 760501964
+Adjusting max GPU bytes of client 2527431 to 1269667821
+Adjusting max GPU bytes of client 2527433 to 1910106685
+Adjusting max GPU bytes of client 2576043 to 1966736109
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1347600260 to client 2464505
+Sending max GPU bytes 4900579956 to client 2464509
+Sending max GPU bytes 1611959968 to client 2497073
+Sending max GPU bytes 760501964 to client 2527427
+Sending max GPU bytes 1269667821 to client 2527431
+Sending max GPU bytes 1910106685 to client 2527433
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2576043 not found in GPU compute processes
+Cut clients within their new limits after 0.9 s
+Sending max GPU bytes 1966736109 to client 2576043
+PID 2576043 not found in GPU compute processes
+PID 2576043 not found in GPU compute processes
+GPU memory usage decreased below threshold: 6931087360 bytes
+Start training ...
+PID 2576043 not found in GPU compute processes
+PID 2576043 not found in GPU compute processes
+PID 2576043 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 5989711504 from client 2576043
+Recv ACTIVATION_MEMORY 2393044228 (floor + saved activations) from client 2576043
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 7 of 7 reported, provisional weight 2528813791
+Client 2464505 weight 1748238596: share 1510732021
+Client 2464509 weight 6357510660: share 5493812431
+Client 2497073 weight 2091191812: share 1807093403
+Client 2527427 weight 986597380: share 852563407
+Client 2527431 weight 1647137028: share 1423365585
+Client 2527433 weight 2477976836: share 2141331831
+Client 2576043 weight 2393044228: share 2067937724
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464505 to 1359658819
+Adjusting max GPU bytes of client 2464509 to 4944431188
+Adjusting max GPU bytes of client 2497073 to 1626384063
+Adjusting max GPU bytes of client 2527427 to 767307067
+Adjusting max GPU bytes of client 2527431 to 1281029026
+Adjusting max GPU bytes of client 2527433 to 1927198648
+Adjusting max GPU bytes of client 2576043 to 1861143952
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1861143952 to client 2576043
+Cut 1 client(s); waiting for them to shrink before sending 6 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 1359658819 to client 2464505
+Sending max GPU bytes 4944431188 to client 2464509
+Sending max GPU bytes 1626384063 to client 2497073
+Sending max GPU bytes 767307067 to client 2527427
+Sending max GPU bytes 1281029026 to client 2527431
+Sending max GPU bytes 1927198648 to client 2527433
+Client 2464505 (127.0.0.1:49824) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 6 reported, provisional weight 2658909657
+Client 2464509 weight 6357510660: share 6095844602
+Client 2497073 weight 2091191812: share 2005121344
+Client 2527427 weight 986597380: share 945990441
+Client 2527431 weight 1647137028: share 1579343221
+Client 2527433 weight 2477976836: share 2375986849
+Client 2576043 weight 2393044228: share 2294549946
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 5486260142
+Adjusting max GPU bytes of client 2497073 to 1804609210
+Adjusting max GPU bytes of client 2527427 to 851391397
+Adjusting max GPU bytes of client 2527431 to 1421408899
+Adjusting max GPU bytes of client 2527433 to 2138388164
+Adjusting max GPU bytes of client 2576043 to 2065094951
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 5486260142 to client 2464509
+Sending max GPU bytes 1804609210 to client 2497073
+Sending max GPU bytes 851391397 to client 2527427
+Sending max GPU bytes 1421408899 to client 2527431
+Sending max GPU bytes 2138388164 to client 2527433
+Sending max GPU bytes 2065094951 to client 2576043
+Client 2464505 removed.
+Client 2497073 (127.0.0.1:52604) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 5 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 7015433088
+Client 2527427 weight 986597380: share 1088697806
+Client 2527431 weight 1647137028: share 1817595003
+Client 2527433 weight 2477976836: share 2734416286
+Client 2576043 weight 2393044228: share 2640694221
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 6313889779
+Adjusting max GPU bytes of client 2527427 to 979828025
+Adjusting max GPU bytes of client 2527431 to 1635835503
+Adjusting max GPU bytes of client 2527433 to 2460974657
+Adjusting max GPU bytes of client 2576043 to 2376624799
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 6313889779 to client 2464509
+Sending max GPU bytes 979828025 to client 2527427
+Sending max GPU bytes 1635835503 to client 2527431
+Sending max GPU bytes 2460974657 to client 2527433
+Sending max GPU bytes 2376624799 to client 2576043
+Client 2497073 removed.
+Connection established with 127.0.0.1:57704
+Registered client pid 2761701, model 'resnet152_32', model size 0 bytes
+Adding client 2761701
+Client added. Total clients: 6
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 6 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 5846194240
+Client 2527427 weight 986597380: share 907248171
+Client 2527431 weight 1647137028: share 1514662502
+Client 2527433 weight 2477976836: share 2278680238
+Client 2576043 weight 2393044228: share 2200578517
+Client 2761701 weight 2772453226 (provisional): share 2549472734
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 5261574816
+Adjusting max GPU bytes of client 2527427 to 816523354
+Adjusting max GPU bytes of client 2527431 to 1363196252
+Adjusting max GPU bytes of client 2527433 to 2050812214
+Adjusting max GPU bytes of client 2576043 to 1980520666
+Adjusting max GPU bytes of client 2761701 to 2294525460
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 6 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 5846194240
+Client 2527427 weight 986597380: share 907248171
+Client 2527431 weight 1647137028: share 1514662502
+Client 2527433 weight 2477976836: share 2278680238
+Client 2576043 weight 2393044228: share 2200578517
+Client 2761701 weight 2772453226 (provisional): share 2549472734
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 5261574816
+Adjusting max GPU bytes of client 2527427 to 816523354
+Adjusting max GPU bytes of client 2527431 to 1363196252
+Adjusting max GPU bytes of client 2527433 to 2050812214
+Adjusting max GPU bytes of client 2576043 to 1980520666
+Adjusting max GPU bytes of client 2761701 to 2294525460
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 5261574816 to client 2464509
+Sending max GPU bytes 816523354 to client 2527427
+Sending max GPU bytes 1363196252 to client 2527431
+Sending max GPU bytes 2050812214 to client 2527433
+Sending max GPU bytes 1980520666 to client 2576043
+Cut 5 client(s); waiting for them to shrink before sending 1 other limit(s)
+Connection established with 127.0.0.1:46340
+Registered client pid 2761698, model 'resnet152_64', model size 0 bytes
+Adding client 2761698
+PID 2761701 not found in GPU compute processes
+Cut clients within their new limits after 0.4 s
+Sending max GPU bytes 2294525460 to client 2761701
+Connection established with 127.0.0.1:46356
+Registered client pid 2761700, model 'stochasticdepth101_32', model size 0 bytes
+Adding client 2761700
+Connection established with 127.0.0.1:46364
+Registered client pid 2761705, model 'googlenet_32', model size 0 bytes
+Adding client 2761705
+Connection established with 127.0.0.1:46378
+Registered client pid 2761699, model 'resnet152_32', model size 0 bytes
+Adding client 2761699
+PID 2761701 not found in GPU compute processes
+GPU memory usage decreased below threshold: 5592055808 bytes
+Start training ...
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 7 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 5011023634
+Client 2527427 weight 986597380: share 777641290
+Client 2527431 weight 1647137028: share 1298282145
+Client 2527433 weight 2477976836: share 1953154490
+Client 2576043 weight 2393044228: share 1886210158
+Client 2761701 weight 2772453226 (provisional): share 2185262343
+Client 2761698 weight 2772453226 (provisional): share 2185262343
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 4509921271
+Adjusting max GPU bytes of client 2527427 to 699877161
+Adjusting max GPU bytes of client 2527431 to 1168453930
+Adjusting max GPU bytes of client 2527433 to 1757839041
+Adjusting max GPU bytes of client 2576043 to 1697589142
+Adjusting max GPU bytes of client 2761701 to 1966736109
+Adjusting max GPU bytes of client 2761698 to 1966736109
+Client added. Total clients: 8
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 8 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 4384645680
+Client 2527427 weight 986597380: share 680436128
+Client 2527431 weight 1647137028: share 1135996877
+Client 2527433 weight 2477976836: share 1709010179
+Client 2576043 weight 2393044228: share 1650433888
+Client 2761701 weight 2772453226 (provisional): share 1912104550
+Client 2761698 weight 2772453226 (provisional): share 1912104550
+Client 2761700 weight 2772453226 (provisional): share 1912104550
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3946181112
+Adjusting max GPU bytes of client 2527427 to 612392516
+Adjusting max GPU bytes of client 2527431 to 1022397189
+Adjusting max GPU bytes of client 2527433 to 1538109161
+Adjusting max GPU bytes of client 2576043 to 1485390499
+Adjusting max GPU bytes of client 2761701 to 1720894095
+Adjusting max GPU bytes of client 2761698 to 1720894095
+Adjusting max GPU bytes of client 2761700 to 1720894095
+Client added. Total clients: 9
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 9 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 3897462827
+Client 2527427 weight 986597380: share 604832114
+Client 2527431 weight 1647137028: share 1009775002
+Client 2527433 weight 2477976836: share 1519120159
+Client 2576043 weight 2393044228: share 1467052345
+Client 2761701 weight 2772453226 (provisional): share 1699648489
+Client 2761698 weight 2772453226 (provisional): share 1699648489
+Client 2761700 weight 2772453226 (provisional): share 1699648489
+Client 2761705 weight 2772453226 (provisional): share 1699648489
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3507716544
+Adjusting max GPU bytes of client 2527427 to 544348903
+Adjusting max GPU bytes of client 2527431 to 908797501
+Adjusting max GPU bytes of client 2527433 to 1367208143
+Adjusting max GPU bytes of client 2576043 to 1320347110
+Adjusting max GPU bytes of client 2761701 to 1529683640
+Adjusting max GPU bytes of client 2761698 to 1529683640
+Adjusting max GPU bytes of client 2761700 to 1529683640
+Adjusting max GPU bytes of client 2761705 to 1529683640
+Client added. Total clients: 10
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 10 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 3507716544
+Client 2527427 weight 986597380: share 544348903
+Client 2527431 weight 1647137028: share 908797501
+Client 2527433 weight 2477976836: share 1367208143
+Client 2576043 weight 2393044228: share 1320347110
+Client 2761701 weight 2772453226 (provisional): share 1529683640
+Client 2761698 weight 2772453226 (provisional): share 1529683640
+Client 2761700 weight 2772453226 (provisional): share 1529683640
+Client 2761705 weight 2772453226 (provisional): share 1529683640
+Client 2761699 weight 2772453226 (provisional): share 1529683640
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3156944890
+Adjusting max GPU bytes of client 2527427 to 489914012
+Adjusting max GPU bytes of client 2527431 to 817917751
+Adjusting max GPU bytes of client 2527433 to 1230487329
+Adjusting max GPU bytes of client 2576043 to 1188312399
+Adjusting max GPU bytes of client 2761701 to 1376715276
+Adjusting max GPU bytes of client 2761698 to 1376715276
+Adjusting max GPU bytes of client 2761700 to 1376715276
+Adjusting max GPU bytes of client 2761705 to 1376715276
+Adjusting max GPU bytes of client 2761699 to 1376715276
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 10 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 3507716544
+Client 2527427 weight 986597380: share 544348903
+Client 2527431 weight 1647137028: share 908797501
+Client 2527433 weight 2477976836: share 1367208143
+Client 2576043 weight 2393044228: share 1320347110
+Client 2761701 weight 2772453226 (provisional): share 1529683640
+Client 2761698 weight 2772453226 (provisional): share 1529683640
+Client 2761700 weight 2772453226 (provisional): share 1529683640
+Client 2761705 weight 2772453226 (provisional): share 1529683640
+Client 2761699 weight 2772453226 (provisional): share 1529683640
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3156944890
+Adjusting max GPU bytes of client 2527427 to 489914012
+Adjusting max GPU bytes of client 2527431 to 817917751
+Adjusting max GPU bytes of client 2527433 to 1230487329
+Adjusting max GPU bytes of client 2576043 to 1188312399
+Adjusting max GPU bytes of client 2761701 to 1376715276
+Adjusting max GPU bytes of client 2761698 to 1376715276
+Adjusting max GPU bytes of client 2761700 to 1376715276
+Adjusting max GPU bytes of client 2761705 to 1376715276
+Adjusting max GPU bytes of client 2761699 to 1376715276
+Signaling running clients to adjust memory usage...
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 10 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 3507716544
+Client 2527427 weight 986597380: share 544348903
+Client 2527431 weight 1647137028: share 908797501
+Client 2527433 weight 2477976836: share 1367208143
+Client 2576043 weight 2393044228: share 1320347110
+Client 2761701 weight 2772453226 (provisional): share 1529683640
+Client 2761698 weight 2772453226 (provisional): share 1529683640
+Client 2761700 weight 2772453226 (provisional): share 1529683640
+Client 2761705 weight 2772453226 (provisional): share 1529683640
+Client 2761699 weight 2772453226 (provisional): share 1529683640
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3156944890
+Adjusting max GPU bytes of client 2527427 to 489914012
+Adjusting max GPU bytes of client 2527431 to 817917751
+Adjusting max GPU bytes of client 2527433 to 1230487329
+Adjusting max GPU bytes of client 2576043 to 1188312399
+Adjusting max GPU bytes of client 2761701 to 1376715276
+Adjusting max GPU bytes of client 2761698 to 1376715276
+Adjusting max GPU bytes of client 2761700 to 1376715276
+Adjusting max GPU bytes of client 2761705 to 1376715276
+Adjusting max GPU bytes of client 2761699 to 1376715276
+Signaling running clients to adjust memory usage...
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 10 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 3507716544
+Client 2527427 weight 986597380: share 544348903
+Client 2527431 weight 1647137028: share 908797501
+Client 2527433 weight 2477976836: share 1367208143
+Client 2576043 weight 2393044228: share 1320347110
+Client 2761701 weight 2772453226 (provisional): share 1529683640
+Client 2761698 weight 2772453226 (provisional): share 1529683640
+Client 2761700 weight 2772453226 (provisional): share 1529683640
+Client 2761705 weight 2772453226 (provisional): share 1529683640
+Client 2761699 weight 2772453226 (provisional): share 1529683640
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3156944890
+Adjusting max GPU bytes of client 2527427 to 489914012
+Adjusting max GPU bytes of client 2527431 to 817917751
+Adjusting max GPU bytes of client 2527433 to 1230487329
+Adjusting max GPU bytes of client 2576043 to 1188312399
+Adjusting max GPU bytes of client 2761701 to 1376715276
+Adjusting max GPU bytes of client 2761698 to 1376715276
+Adjusting max GPU bytes of client 2761700 to 1376715276
+Adjusting max GPU bytes of client 2761705 to 1376715276
+Adjusting max GPU bytes of client 2761699 to 1376715276
+Signaling running clients to adjust memory usage...
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 10 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 3507716544
+Client 2527427 weight 986597380: share 544348903
+Client 2527431 weight 1647137028: share 908797501
+Client 2527433 weight 2477976836: share 1367208143
+Client 2576043 weight 2393044228: share 1320347110
+Client 2761701 weight 2772453226 (provisional): share 1529683640
+Client 2761698 weight 2772453226 (provisional): share 1529683640
+Client 2761700 weight 2772453226 (provisional): share 1529683640
+Client 2761705 weight 2772453226 (provisional): share 1529683640
+Client 2761699 weight 2772453226 (provisional): share 1529683640
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3156944890
+Adjusting max GPU bytes of client 2527427 to 489914012
+Adjusting max GPU bytes of client 2527431 to 817917751
+Adjusting max GPU bytes of client 2527433 to 1230487329
+Adjusting max GPU bytes of client 2576043 to 1188312399
+Adjusting max GPU bytes of client 2761701 to 1376715276
+Adjusting max GPU bytes of client 2761698 to 1376715276
+Adjusting max GPU bytes of client 2761700 to 1376715276
+Adjusting max GPU bytes of client 2761705 to 1376715276
+Adjusting max GPU bytes of client 2761699 to 1376715276
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3156944890 to client 2464509
+Sending max GPU bytes 489914012 to client 2527427
+Sending max GPU bytes 817917751 to client 2527431
+Sending max GPU bytes 1230487329 to client 2527433
+Sending max GPU bytes 1188312399 to client 2576043
+Sending max GPU bytes 1376715276 to client 2761701
+Cut 6 client(s); waiting for them to shrink before sending 4 other limit(s)
+Connection established with 127.0.0.1:46382
+Registered client pid 2761702, model 'googlenet_64', model size 0 bytes
+Adding client 2761702
+PID 2761701 not found in GPU compute processes
+Connection established with 127.0.0.1:46398
+Registered client pid 2761703, model 'resnet152_32', model size 0 bytes
+Adding client 2761703
+Connection established with 127.0.0.1:46402
+Registered client pid 2761704, model 'inceptionv4_32', model size 0 bytes
+Adding client 2761704
+PID 2761699 not found in GPU compute processes
+PID 2761705 not found in GPU compute processes
+PID 2761700 not found in GPU compute processes
+PID 2761698 not found in GPU compute processes
+PID 2761701 not found in GPU compute processes
+PID 2761699 not found in GPU compute processes
+PID 2761705 not found in GPU compute processes
+PID 2761700 not found in GPU compute processes
+PID 2761698 not found in GPU compute processes
+PID 2761701 not found in GPU compute processes
+PID 2761699 not found in GPU compute processes
+PID 2761705 not found in GPU compute processes
+PID 2761700 not found in GPU compute processes
+PID 2761698 not found in GPU compute processes
+PID 2761701 not found in GPU compute processes
+PID 2761699 not found in GPU compute processes
+PID 2761705 not found in GPU compute processes
+PID 2761700 not found in GPU compute processes
+PID 2761698 not found in GPU compute processes
+PID 2761699 not found in GPU compute processes
+PID 2761700 not found in GPU compute processes
+Cut clients within their new limits after 5.3 s
+Sending max GPU bytes 1376715276 to client 2761698
+Sending max GPU bytes 1376715276 to client 2761700
+Sending max GPU bytes 1376715276 to client 2761705
+Sending max GPU bytes 1376715276 to client 2761699
+GPU memory usage decreased below threshold: 7981760512 bytes
+Start training ...
+Sending max GPU bytes 3156944890 to client 2464509
+Sending max GPU bytes 489914012 to client 2527427
+Sending max GPU bytes 817917751 to client 2527431
+Sending max GPU bytes 1230487329 to client 2527433
+Sending max GPU bytes 1188312399 to client 2576043
+Sending max GPU bytes 1376715276 to client 2761701
+Sending max GPU bytes 1376715276 to client 2761698
+Sending max GPU bytes 1376715276 to client 2761700
+Sending max GPU bytes 1376715276 to client 2761705
+Sending max GPU bytes 1376715276 to client 2761699
+GPU memory usage decreased below threshold: 7126122496 bytes
+Start training ...
+Sending max GPU bytes 3156944890 to client 2464509
+Sending max GPU bytes 489914012 to client 2527427
+Sending max GPU bytes 817917751 to client 2527431
+Sending max GPU bytes 1230487329 to client 2527433
+Sending max GPU bytes 1188312399 to client 2576043
+Sending max GPU bytes 1376715276 to client 2761701
+Sending max GPU bytes 1376715276 to client 2761698
+Sending max GPU bytes 1376715276 to client 2761700
+Sending max GPU bytes 1376715276 to client 2761705
+Sending max GPU bytes 1376715276 to client 2761699
+GPU memory usage decreased below threshold: 6744440832 bytes
+Start training ...
+Sending max GPU bytes 3156944890 to client 2464509
+Sending max GPU bytes 489914012 to client 2527427
+Sending max GPU bytes 817917751 to client 2527431
+Sending max GPU bytes 1230487329 to client 2527433
+Sending max GPU bytes 1188312399 to client 2576043
+Sending max GPU bytes 1376715276 to client 2761701
+Sending max GPU bytes 1376715276 to client 2761698
+Sending max GPU bytes 1376715276 to client 2761700
+Sending max GPU bytes 1376715276 to client 2761705
+Sending max GPU bytes 1376715276 to client 2761699
+GPU memory usage decreased below threshold: 6247415808 bytes
+Start training ...
+Client added. Total clients: 11
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 11 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 3188833222
+Client 2527427 weight 986597380: share 494862639
+Client 2527431 weight 1647137028: share 826179547
+Client 2527433 weight 2477976836: share 1242916494
+Client 2576043 weight 2393044228: share 1200315555
+Client 2761701 weight 2772453226 (provisional): share 1390621491
+Client 2761698 weight 2772453226 (provisional): share 1390621491
+Client 2761700 weight 2772453226 (provisional): share 1390621491
+Client 2761705 weight 2772453226 (provisional): share 1390621491
+Client 2761699 weight 2772453226 (provisional): share 1390621491
+Client 2761702 weight 2772453226 (provisional): share 1390621491
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2869949900
+Adjusting max GPU bytes of client 2527427 to 445376375
+Adjusting max GPU bytes of client 2527431 to 743561592
+Adjusting max GPU bytes of client 2527433 to 1118624844
+Adjusting max GPU bytes of client 2576043 to 1080283999
+Adjusting max GPU bytes of client 2761701 to 1251559342
+Adjusting max GPU bytes of client 2761698 to 1251559342
+Adjusting max GPU bytes of client 2761700 to 1251559342
+Adjusting max GPU bytes of client 2761705 to 1251559342
+Adjusting max GPU bytes of client 2761699 to 1251559342
+Adjusting max GPU bytes of client 2761702 to 1251559342
+Client added. Total clients: 12
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 12 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 2923097120
+Client 2527427 weight 986597380: share 453624086
+Client 2527431 weight 1647137028: share 757331251
+Client 2527433 weight 2477976836: share 1139340119
+Client 2576043 weight 2393044228: share 1100289259
+Client 2761701 weight 2772453226 (provisional): share 1274736367
+Client 2761698 weight 2772453226 (provisional): share 1274736367
+Client 2761700 weight 2772453226 (provisional): share 1274736367
+Client 2761705 weight 2772453226 (provisional): share 1274736367
+Client 2761699 weight 2772453226 (provisional): share 1274736367
+Client 2761702 weight 2772453226 (provisional): share 1274736367
+Client 2761703 weight 2772453226 (provisional): share 1274736367
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2630787408
+Adjusting max GPU bytes of client 2527427 to 408261677
+Adjusting max GPU bytes of client 2527431 to 681598126
+Adjusting max GPU bytes of client 2527433 to 1025406107
+Adjusting max GPU bytes of client 2576043 to 990260333
+Adjusting max GPU bytes of client 2761701 to 1147262730
+Adjusting max GPU bytes of client 2761698 to 1147262730
+Adjusting max GPU bytes of client 2761700 to 1147262730
+Adjusting max GPU bytes of client 2761705 to 1147262730
+Adjusting max GPU bytes of client 2761699 to 1147262730
+Adjusting max GPU bytes of client 2761702 to 1147262730
+Adjusting max GPU bytes of client 2761703 to 1147262730
+Client added. Total clients: 13
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 13 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 2698243495
+Client 2527427 weight 986597380: share 418729925
+Client 2527431 weight 1647137028: share 699075001
+Client 2527433 weight 2477976836: share 1051698571
+Client 2576043 weight 2393044228: share 1015651623
+Client 2761701 weight 2772453226 (provisional): share 1176679723
+Client 2761698 weight 2772453226 (provisional): share 1176679723
+Client 2761700 weight 2772453226 (provisional): share 1176679723
+Client 2761705 weight 2772453226 (provisional): share 1176679723
+Client 2761699 weight 2772453226 (provisional): share 1176679723
+Client 2761702 weight 2772453226 (provisional): share 1176679723
+Client 2761703 weight 2772453226 (provisional): share 1176679723
+Client 2761704 weight 2772453226 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2428419146
+Adjusting max GPU bytes of client 2527427 to 376856933
+Adjusting max GPU bytes of client 2527431 to 629167501
+Adjusting max GPU bytes of client 2527433 to 946528714
+Adjusting max GPU bytes of client 2576043 to 914086461
+Adjusting max GPU bytes of client 2761701 to 1059011751
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 1059011751
+Adjusting max GPU bytes of client 2761705 to 1059011751
+Adjusting max GPU bytes of client 2761699 to 1059011751
+Adjusting max GPU bytes of client 2761702 to 1059011751
+Adjusting max GPU bytes of client 2761703 to 1059011751
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 13 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 2698243495
+Client 2527427 weight 986597380: share 418729925
+Client 2527431 weight 1647137028: share 699075001
+Client 2527433 weight 2477976836: share 1051698571
+Client 2576043 weight 2393044228: share 1015651623
+Client 2761701 weight 2772453226 (provisional): share 1176679723
+Client 2761698 weight 2772453226 (provisional): share 1176679723
+Client 2761700 weight 2772453226 (provisional): share 1176679723
+Client 2761705 weight 2772453226 (provisional): share 1176679723
+Client 2761699 weight 2772453226 (provisional): share 1176679723
+Client 2761702 weight 2772453226 (provisional): share 1176679723
+Client 2761703 weight 2772453226 (provisional): share 1176679723
+Client 2761704 weight 2772453226 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2428419146
+Adjusting max GPU bytes of client 2527427 to 376856933
+Adjusting max GPU bytes of client 2527431 to 629167501
+Adjusting max GPU bytes of client 2527433 to 946528714
+Adjusting max GPU bytes of client 2576043 to 914086461
+Adjusting max GPU bytes of client 2761701 to 1059011751
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 1059011751
+Adjusting max GPU bytes of client 2761705 to 1059011751
+Adjusting max GPU bytes of client 2761699 to 1059011751
+Adjusting max GPU bytes of client 2761702 to 1059011751
+Adjusting max GPU bytes of client 2761703 to 1059011751
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2428419146 to client 2464509
+Sending max GPU bytes 376856933 to client 2527427
+Sending max GPU bytes 629167501 to client 2527431
+Sending max GPU bytes 946528714 to client 2527433
+Sending max GPU bytes 914086461 to client 2576043
+Sending max GPU bytes 1059011751 to client 2761701
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 1059011751 to client 2761700
+Sending max GPU bytes 1059011751 to client 2761705
+Sending max GPU bytes 1059011751 to client 2761699
+Cut 10 client(s); waiting for them to shrink before sending 3 other limit(s)
+Recv TOTAL_LAYER_SIZE 863204240 from client 2761705
+Cut clients within their new limits after 5.8 s
+Sending max GPU bytes 1059011751 to client 2761702
+Sending max GPU bytes 1059011751 to client 2761703
+Sending max GPU bytes 1059011751 to client 2761704
+GPU memory usage decreased below threshold: 5345640448 bytes
+Start training ...
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 13 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 2698243495
+Client 2527427 weight 986597380: share 418729925
+Client 2527431 weight 1647137028: share 699075001
+Client 2527433 weight 2477976836: share 1051698571
+Client 2576043 weight 2393044228: share 1015651623
+Client 2761701 weight 2772453226 (provisional): share 1176679723
+Client 2761698 weight 2772453226 (provisional): share 1176679723
+Client 2761700 weight 2772453226 (provisional): share 1176679723
+Client 2761705 weight 2772453226 (provisional): share 1176679723
+Client 2761699 weight 2772453226 (provisional): share 1176679723
+Client 2761702 weight 2772453226 (provisional): share 1176679723
+Client 2761703 weight 2772453226 (provisional): share 1176679723
+Client 2761704 weight 2772453226 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2428419146
+Adjusting max GPU bytes of client 2527427 to 376856933
+Adjusting max GPU bytes of client 2527431 to 629167501
+Adjusting max GPU bytes of client 2527433 to 946528714
+Adjusting max GPU bytes of client 2576043 to 914086461
+Adjusting max GPU bytes of client 2761701 to 1059011751
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 1059011751
+Adjusting max GPU bytes of client 2761705 to 1059011751
+Adjusting max GPU bytes of client 2761699 to 1059011751
+Adjusting max GPU bytes of client 2761702 to 1059011751
+Adjusting max GPU bytes of client 2761703 to 1059011751
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 13 reported, provisional weight 2772453226
+Client 2464509 weight 6357510660: share 2698243495
+Client 2527427 weight 986597380: share 418729925
+Client 2527431 weight 1647137028: share 699075001
+Client 2527433 weight 2477976836: share 1051698571
+Client 2576043 weight 2393044228: share 1015651623
+Client 2761701 weight 2772453226 (provisional): share 1176679723
+Client 2761698 weight 2772453226 (provisional): share 1176679723
+Client 2761700 weight 2772453226 (provisional): share 1176679723
+Client 2761705 weight 2772453226 (provisional): share 1176679723
+Client 2761699 weight 2772453226 (provisional): share 1176679723
+Client 2761702 weight 2772453226 (provisional): share 1176679723
+Client 2761703 weight 2772453226 (provisional): share 1176679723
+Client 2761704 weight 2772453226 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2428419146
+Adjusting max GPU bytes of client 2527427 to 376856933
+Adjusting max GPU bytes of client 2527431 to 629167501
+Adjusting max GPU bytes of client 2527433 to 946528714
+Adjusting max GPU bytes of client 2576043 to 914086461
+Adjusting max GPU bytes of client 2761701 to 1059011751
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 1059011751
+Adjusting max GPU bytes of client 2761705 to 1059011751
+Adjusting max GPU bytes of client 2761699 to 1059011751
+Adjusting max GPU bytes of client 2761702 to 1059011751
+Adjusting max GPU bytes of client 2761703 to 1059011751
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2428419146 to client 2464509
+Recv ACTIVATION_MEMORY 545330436 (floor + saved activations) from client 2761705
+Sending max GPU bytes 376856933 to client 2527427
+Sending max GPU bytes 629167501 to client 2527431
+Sending max GPU bytes 946528714 to client 2527433
+Sending max GPU bytes 914086461 to client 2576043
+Sending max GPU bytes 1059011751 to client 2761701
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 1059011751 to client 2761700
+Sending max GPU bytes 1059011751 to client 2761705
+Sending max GPU bytes 1059011751 to client 2761699
+Sending max GPU bytes 1059011751 to client 2761702
+Sending max GPU bytes 1059011751 to client 2761703
+Sending max GPU bytes 1059011751 to client 2761704
+GPU memory usage decreased below threshold: 5574230016 bytes
+Start training ...
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 13 reported, provisional weight 2401266095
+Client 2464509 weight 6357510660: share 3115337322
+Client 2527427 weight 986597380: share 483457096
+Client 2527431 weight 1647137028: share 807137846
+Client 2527433 weight 2477976836: share 1214269882
+Client 2576043 weight 2393044228: share 1172650805
+Client 2761701 weight 2401266095 (provisional): share 1176679723
+Client 2761698 weight 2401266095 (provisional): share 1176679723
+Client 2761700 weight 2401266095 (provisional): share 1176679723
+Client 2761705 weight 545330436: share 267225389
+Client 2761699 weight 2401266095 (provisional): share 1176679723
+Client 2761702 weight 2401266095 (provisional): share 1176679723
+Client 2761703 weight 2401266095 (provisional): share 1176679723
+Client 2761704 weight 2401266095 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2803803590
+Adjusting max GPU bytes of client 2527427 to 435111386
+Adjusting max GPU bytes of client 2527431 to 726424061
+Adjusting max GPU bytes of client 2527433 to 1092842894
+Adjusting max GPU bytes of client 2576043 to 1055385725
+Adjusting max GPU bytes of client 2761701 to 1059011751
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 1059011751
+Adjusting max GPU bytes of client 2761705 to 240502850
+Adjusting max GPU bytes of client 2761699 to 1059011751
+Adjusting max GPU bytes of client 2761702 to 1059011751
+Adjusting max GPU bytes of client 2761703 to 1059011751
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 240502850 to client 2761705
+Signaling running clients to adjust memory usage...
+Cut 1 client(s); waiting for them to shrink before sending 12 other limit(s)
+Cut clients within their new limits after 1.7 s
+Sending max GPU bytes 2803803590 to client 2464509
+Sending max GPU bytes 435111386 to client 2527427
+Sending max GPU bytes 726424061 to client 2527431
+Sending max GPU bytes 1092842894 to client 2527433
+Sending max GPU bytes 1055385725 to client 2576043
+Sending max GPU bytes 1059011751 to client 2761701
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 1059011751 to client 2761700
+Sending max GPU bytes 1059011751 to client 2761699
+Sending max GPU bytes 1059011751 to client 2761702
+Sending max GPU bytes 1059011751 to client 2761703
+Sending max GPU bytes 1059011751 to client 2761704
+Sending max GPU bytes 2803803590 to client 2464509
+Sending max GPU bytes 435111386 to client 2527427
+Sending max GPU bytes 726424061 to client 2527431
+Sending max GPU bytes 1092842894 to client 2527433
+Sending max GPU bytes 1055385725 to client 2576043
+Sending max GPU bytes 1059011751 to client 2761701
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 1059011751 to client 2761700
+Sending max GPU bytes 240502850 to client 2761705
+Sending max GPU bytes 1059011751 to client 2761699
+Sending max GPU bytes 1059011751 to client 2761702
+Sending max GPU bytes 1059011751 to client 2761703
+Sending max GPU bytes 1059011751 to client 2761704
+GPU memory usage decreased below threshold: 4922015744 bytes
+Start training ...
+Recv ACTIVATION_MEMORY 1070223364 (floor + saved activations) from client 2527427
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 13 reported, provisional weight 2415203759
+Client 2464509 weight 6357510660: share 3097359325
+Client 2527427 weight 1070223364: share 521409478
+Client 2527431 weight 1647137028: share 802480012
+Client 2527433 weight 2477976836: share 1207262570
+Client 2576043 weight 2393044228: share 1165883669
+Client 2761701 weight 2415203759 (provisional): share 1176679723
+Client 2761698 weight 2415203759 (provisional): share 1176679723
+Client 2761700 weight 2415203759 (provisional): share 1176679723
+Client 2761705 weight 545330436: share 265683284
+Client 2761699 weight 2415203759 (provisional): share 1176679723
+Client 2761702 weight 2415203759 (provisional): share 1176679723
+Client 2761703 weight 2415203759 (provisional): share 1176679723
+Client 2761704 weight 2415203759 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2787623393
+Adjusting max GPU bytes of client 2527427 to 469268530
+Adjusting max GPU bytes of client 2527431 to 722232011
+Adjusting max GPU bytes of client 2527433 to 1086536313
+Adjusting max GPU bytes of client 2576043 to 1049295302
+Adjusting max GPU bytes of client 2761701 to 1059011751
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 1059011751
+Adjusting max GPU bytes of client 2761705 to 239114956
+Adjusting max GPU bytes of client 2761699 to 1059011751
+Adjusting max GPU bytes of client 2761702 to 1059011751
+Adjusting max GPU bytes of client 2761703 to 1059011751
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2787623393 to client 2464509
+Sending max GPU bytes 722232011 to client 2527431
+Sending max GPU bytes 1086536313 to client 2527433
+Sending max GPU bytes 1049295302 to client 2576043
+Sending max GPU bytes 239114956 to client 2761705
+Cut 5 client(s); waiting for them to shrink before sending 8 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 469268530 to client 2527427
+Sending max GPU bytes 1059011751 to client 2761701
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 1059011751 to client 2761700
+Sending max GPU bytes 1059011751 to client 2761699
+Sending max GPU bytes 1059011751 to client 2761702
+Sending max GPU bytes 1059011751 to client 2761703
+Sending max GPU bytes 1059011751 to client 2761704
+Recv TOTAL_LAYER_SIZE 1610626704 from client 2761700
+Recv TOTAL_LAYER_SIZE 5989711504 from client 2761701
+Recv TOTAL_LAYER_SIZE 1700419472 from client 2761702
+Recv TOTAL_LAYER_SIZE 5989711504 from client 2761699
+Recv ACTIVATION_MEMORY 996915204 (floor + saved activations) from client 2761702
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 7 of 13 reported, provisional weight 2212591108
+Client 2464509 weight 6357510660: share 3380992474
+Client 2527427 weight 1070223364: share 569156283
+Client 2527431 weight 1647137028: share 875965168
+Client 2527433 weight 2477976836: share 1317814705
+Client 2576043 weight 2393044228: share 1272646631
+Client 2761701 weight 2212591108 (provisional): share 1176679723
+Client 2761698 weight 2212591108 (provisional): share 1176679723
+Client 2761700 weight 2212591108 (provisional): share 1176679723
+Client 2761705 weight 545330436: share 290012585
+Client 2761699 weight 2212591108 (provisional): share 1176679723
+Client 2761702 weight 996915204: share 530170216
+Client 2761703 weight 2212591108 (provisional): share 1176679723
+Client 2761704 weight 2212591108 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3042893227
+Adjusting max GPU bytes of client 2527427 to 512240655
+Adjusting max GPU bytes of client 2527431 to 788368651
+Adjusting max GPU bytes of client 2527433 to 1186033234
+Adjusting max GPU bytes of client 2576043 to 1145381968
+Adjusting max GPU bytes of client 2761701 to 1059011751
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 1059011751
+Adjusting max GPU bytes of client 2761705 to 261011326
+Adjusting max GPU bytes of client 2761699 to 1059011751
+Adjusting max GPU bytes of client 2761702 to 477153195
+Adjusting max GPU bytes of client 2761703 to 1059011751
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 477153195 to client 2761702
+Cut 1 client(s); waiting for them to shrink before sending 12 other limit(s)
+Recv TOTAL_LAYER_SIZE 11745239696 from client 2761698
+Cut clients within their new limits after 0.9 s
+Sending max GPU bytes 3042893227 to client 2464509
+Sending max GPU bytes 512240655 to client 2527427
+Sending max GPU bytes 788368651 to client 2527431
+Sending max GPU bytes 1186033234 to client 2527433
+Sending max GPU bytes 1145381968 to client 2576043
+Sending max GPU bytes 1059011751 to client 2761701
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 1059011751 to client 2761700
+Sending max GPU bytes 261011326 to client 2761705
+Sending max GPU bytes 1059011751 to client 2761699
+Sending max GPU bytes 1059011751 to client 2761703
+Sending max GPU bytes 1059011751 to client 2761704
+Recv TOTAL_LAYER_SIZE 5989711504 from client 2761703
+Recv TOTAL_LAYER_SIZE 4874219024 from client 2761704
+Recv ACTIVATION_MEMORY 2106771716 (floor + saved activations) from client 2761701
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 8 of 13 reported, provisional weight 2199363684
+Client 2464509 weight 6357510660: share 3401326456
+Client 2527427 weight 1070223364: share 572579306
+Client 2527431 weight 1647137028: share 881233402
+Client 2527433 weight 2477976836: share 1325740313
+Client 2576043 weight 2393044228: share 1280300589
+Client 2761701 weight 2106771716: share 1127142172
+Client 2761698 weight 2199363684 (provisional): share 1176679723
+Client 2761700 weight 2199363684 (provisional): share 1176679723
+Client 2761705 weight 545330436: share 291756780
+Client 2761699 weight 2199363684 (provisional): share 1176679723
+Client 2761702 weight 996915204: share 533358769
+Client 2761703 weight 2199363684 (provisional): share 1176679723
+Client 2761704 weight 2199363684 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3061193810
+Adjusting max GPU bytes of client 2527427 to 515321375
+Adjusting max GPU bytes of client 2527431 to 793110062
+Adjusting max GPU bytes of client 2527433 to 1193166281
+Adjusting max GPU bytes of client 2576043 to 1152270530
+Adjusting max GPU bytes of client 2761701 to 1014427955
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 1059011751
+Adjusting max GPU bytes of client 2761705 to 262581102
+Adjusting max GPU bytes of client 2761699 to 1059011751
+Adjusting max GPU bytes of client 2761702 to 480022892
+Adjusting max GPU bytes of client 2761703 to 1059011751
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1014427955 to client 2761701
+Cut 1 client(s); waiting for them to shrink before sending 12 other limit(s)
+Cut clients within their new limits after 0.3 s
+Sending max GPU bytes 3061193810 to client 2464509
+Sending max GPU bytes 515321375 to client 2527427
+Sending max GPU bytes 793110062 to client 2527431
+Sending max GPU bytes 1193166281 to client 2527433
+Sending max GPU bytes 1152270530 to client 2576043
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 1059011751 to client 2761700
+Sending max GPU bytes 262581102 to client 2761705
+Sending max GPU bytes 1059011751 to client 2761699
+Sending max GPU bytes 480022892 to client 2761702
+Sending max GPU bytes 1059011751 to client 2761703
+Sending max GPU bytes 1059011751 to client 2761704
+Recv ACTIVATION_MEMORY 2109950212 (floor + saved activations) from client 2761699
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 9 of 13 reported, provisional weight 2189428854
+Client 2464509 weight 6357510660: share 3416760436
+Client 2527427 weight 1070223364: share 575177462
+Client 2527431 weight 1647137028: share 885232118
+Client 2527433 weight 2477976836: share 1331756039
+Client 2576043 weight 2393044228: share 1286110126
+Client 2761701 weight 2106771716: share 1132256732
+Client 2761698 weight 2189428854 (provisional): share 1176679723
+Client 2761700 weight 2189428854 (provisional): share 1176679723
+Client 2761705 weight 545330436: share 293080666
+Client 2761699 weight 2109950212: share 1133964973
+Client 2761702 weight 996915204: share 535778956
+Client 2761703 weight 2189428854 (provisional): share 1176679723
+Client 2761704 weight 2189428854 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3075084392
+Adjusting max GPU bytes of client 2527427 to 517659716
+Adjusting max GPU bytes of client 2527431 to 796708907
+Adjusting max GPU bytes of client 2527433 to 1198580435
+Adjusting max GPU bytes of client 2576043 to 1157499114
+Adjusting max GPU bytes of client 2761701 to 1019031059
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 1059011751
+Adjusting max GPU bytes of client 2761705 to 263772599
+Adjusting max GPU bytes of client 2761699 to 1020568476
+Adjusting max GPU bytes of client 2761702 to 482201061
+Adjusting max GPU bytes of client 2761703 to 1059011751
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1020568476 to client 2761699
+Cut 1 client(s); waiting for them to shrink before sending 12 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 3075084392 to client 2464509
+Sending max GPU bytes 517659716 to client 2527427
+Sending max GPU bytes 796708907 to client 2527431
+Sending max GPU bytes 1198580435 to client 2527433
+Sending max GPU bytes 1157499114 to client 2576043
+Sending max GPU bytes 1019031059 to client 2761701
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 1059011751 to client 2761700
+Sending max GPU bytes 263772599 to client 2761705
+Sending max GPU bytes 482201061 to client 2761702
+Sending max GPU bytes 1059011751 to client 2761703
+Sending max GPU bytes 1059011751 to client 2761704
+Recv ACTIVATION_MEMORY 1544376580 (floor + saved activations) from client 2761700
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 13 reported, provisional weight 2124923626
+Client 2464509 weight 6357510660: share 3520481297
+Client 2527427 weight 1070223364: share 592637832
+Client 2527431 weight 1647137028: share 912104660
+Client 2527433 weight 2477976836: share 1372183481
+Client 2576043 weight 2393044228: share 1325151918
+Client 2761701 weight 2106771716: share 1166628075
+Client 2761698 weight 2124923626 (provisional): share 1176679723
+Client 2761700 weight 1544376580: share 855200904
+Client 2761705 weight 545330436: share 301977567
+Client 2761699 weight 2109950212: share 1168388172
+Client 2761702 weight 996915204: share 552043326
+Client 2761703 weight 2124923626 (provisional): share 1176679723
+Client 2761704 weight 2124923626 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3168433167
+Adjusting max GPU bytes of client 2527427 to 533374049
+Adjusting max GPU bytes of client 2527431 to 820894194
+Adjusting max GPU bytes of client 2527433 to 1234965133
+Adjusting max GPU bytes of client 2576043 to 1192636727
+Adjusting max GPU bytes of client 2761701 to 1049965268
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 769680814
+Adjusting max GPU bytes of client 2761705 to 271779810
+Adjusting max GPU bytes of client 2761699 to 1051549355
+Adjusting max GPU bytes of client 2761702 to 496838993
+Adjusting max GPU bytes of client 2761703 to 1059011751
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 769680814 to client 2761700
+Cut 1 client(s); waiting for them to shrink before sending 12 other limit(s)
+Cut clients within their new limits after 0.8 s
+Sending max GPU bytes 3168433167 to client 2464509
+Sending max GPU bytes 533374049 to client 2527427
+Sending max GPU bytes 820894194 to client 2527431
+Sending max GPU bytes 1234965133 to client 2527433
+Sending max GPU bytes 1192636727 to client 2576043
+Sending max GPU bytes 1049965268 to client 2761701
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 271779810 to client 2761705
+Sending max GPU bytes 1051549355 to client 2761699
+Sending max GPU bytes 496838993 to client 2761702
+Sending max GPU bytes 1059011751 to client 2761703
+Sending max GPU bytes 1059011751 to client 2761704
+Recv ACTIVATION_MEMORY 2112047876 (floor + saved activations) from client 2761703
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 11 of 13 reported, provisional weight 2123753104
+Client 2464509 weight 6357510660: share 3522421637
+Client 2527427 weight 1070223364: share 592964469
+Client 2527431 weight 1647137028: share 912607374
+Client 2527433 weight 2477976836: share 1372939770
+Client 2576043 weight 2393044228: share 1325882286
+Client 2761701 weight 2106771716: share 1167271071
+Client 2761698 weight 2123753104 (provisional): share 1176679723
+Client 2761700 weight 1544376580: share 855672255
+Client 2761705 weight 545330436: share 302144004
+Client 2761699 weight 2109950212: share 1169032138
+Client 2761702 weight 996915204: share 552347589
+Client 2761703 weight 2112047876: share 1170194363
+Client 2761704 weight 2123753104 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3170179473
+Adjusting max GPU bytes of client 2527427 to 533668022
+Adjusting max GPU bytes of client 2527431 to 821346636
+Adjusting max GPU bytes of client 2527433 to 1235645793
+Adjusting max GPU bytes of client 2576043 to 1193294057
+Adjusting max GPU bytes of client 2761701 to 1050543964
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 770105029
+Adjusting max GPU bytes of client 2761705 to 271929604
+Adjusting max GPU bytes of client 2761699 to 1052128924
+Adjusting max GPU bytes of client 2761702 to 497112830
+Adjusting max GPU bytes of client 2761703 to 1053174927
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1053174927 to client 2761703
+Cut 1 client(s); waiting for them to shrink before sending 12 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 3170179473 to client 2464509
+Sending max GPU bytes 533668022 to client 2527427
+Sending max GPU bytes 821346636 to client 2527431
+Sending max GPU bytes 1235645793 to client 2527433
+Sending max GPU bytes 1193294057 to client 2576043
+Sending max GPU bytes 1050543964 to client 2761701
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 770105029 to client 2761700
+Sending max GPU bytes 271929604 to client 2761705
+Sending max GPU bytes 1052128924 to client 2761699
+Sending max GPU bytes 497112830 to client 2761702
+Sending max GPU bytes 1059011751 to client 2761704
+Recv ACTIVATION_MEMORY 1746907908 (floor + saved activations) from client 2527431
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 11 of 13 reported, provisional weight 2132823184
+Client 2464509 weight 6357510660: share 3507442127
+Client 2527427 weight 1070223364: share 590442818
+Client 2527431 weight 1746907908: share 963770054
+Client 2527433 weight 2477976836: share 1367101183
+Client 2576043 weight 2393044228: share 1320243817
+Client 2761701 weight 2106771716: share 1162307114
+Client 2761698 weight 2132823184 (provisional): share 1176679723
+Client 2761700 weight 1544376580: share 852033408
+Client 2761705 weight 545330436: share 300859101
+Client 2761699 weight 2109950212: share 1164060692
+Client 2761702 weight 996915204: share 549998666
+Client 2761703 weight 2112047876: share 1165217975
+Client 2761704 weight 2132823184 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3156697915
+Adjusting max GPU bytes of client 2527427 to 531398537
+Adjusting max GPU bytes of client 2527431 to 867393048
+Adjusting max GPU bytes of client 2527433 to 1230391065
+Adjusting max GPU bytes of client 2576043 to 1188219435
+Adjusting max GPU bytes of client 2761701 to 1046076403
+Adjusting max GPU bytes of client 2761698 to 1059011751
+Adjusting max GPU bytes of client 2761700 to 766830068
+Adjusting max GPU bytes of client 2761705 to 270773191
+Adjusting max GPU bytes of client 2761699 to 1047654623
+Adjusting max GPU bytes of client 2761702 to 494998800
+Adjusting max GPU bytes of client 2761703 to 1048696177
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3156697915 to client 2464509
+Sending max GPU bytes 531398537 to client 2527427
+Sending max GPU bytes 1230391065 to client 2527433
+Sending max GPU bytes 1188219435 to client 2576043
+Sending max GPU bytes 1046076403 to client 2761701
+Sending max GPU bytes 766830068 to client 2761700
+Sending max GPU bytes 270773191 to client 2761705
+Sending max GPU bytes 1047654623 to client 2761699
+Sending max GPU bytes 494998800 to client 2761702
+Sending max GPU bytes 1048696177 to client 2761703
+Cut 10 client(s); waiting for them to shrink before sending 3 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 867393048 to client 2527431
+Sending max GPU bytes 1059011751 to client 2761698
+Sending max GPU bytes 1059011751 to client 2761704
+Recv ACTIVATION_MEMORY 3274715652 (floor + saved activations) from client 2761698
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 12 of 13 reported, provisional weight 2227980889
+Client 2464509 weight 6357510660: share 3357638263
+Client 2527427 weight 1070223364: share 565224836
+Client 2527431 weight 1746907908: share 922607157
+Client 2527433 weight 2477976836: share 1308711898
+Client 2576043 weight 2393044228: share 1263855823
+Client 2761701 weight 2106771716: share 1112664643
+Client 2761698 weight 3274715652: share 1729499353
+Client 2761700 weight 1544376580: share 815642816
+Client 2761705 weight 545330436: share 288009323
+Client 2761699 weight 2109950212: share 1114343325
+Client 2761702 weight 996915204: share 526508065
+Client 2761703 weight 2112047876: share 1115451179
+Client 2761704 weight 2227980889 (provisional): share 1176679723
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3021874437
+Adjusting max GPU bytes of client 2527427 to 508702352
+Adjusting max GPU bytes of client 2527431 to 830346441
+Adjusting max GPU bytes of client 2527433 to 1177840708
+Adjusting max GPU bytes of client 2576043 to 1137470241
+Adjusting max GPU bytes of client 2761701 to 1001398178
+Adjusting max GPU bytes of client 2761698 to 1556549418
+Adjusting max GPU bytes of client 2761700 to 734078535
+Adjusting max GPU bytes of client 2761705 to 259208390
+Adjusting max GPU bytes of client 2761699 to 1002908992
+Adjusting max GPU bytes of client 2761702 to 473857258
+Adjusting max GPU bytes of client 2761703 to 1003906061
+Adjusting max GPU bytes of client 2761704 to 1059011751
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3021874437 to client 2464509
+Sending max GPU bytes 508702352 to client 2527427
+Sending max GPU bytes 830346441 to client 2527431
+Sending max GPU bytes 1177840708 to client 2527433
+Sending max GPU bytes 1137470241 to client 2576043
+Sending max GPU bytes 1001398178 to client 2761701
+Sending max GPU bytes 734078535 to client 2761700
+Sending max GPU bytes 259208390 to client 2761705
+Sending max GPU bytes 1002908992 to client 2761699
+Sending max GPU bytes 473857258 to client 2761702
+Sending max GPU bytes 1003906061 to client 2761703
+Cut 11 client(s); waiting for them to shrink before sending 2 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 1556549418 to client 2761698
+Sending max GPU bytes 1059011751 to client 2761704
+Recv ACTIVATION_MEMORY 2762517892 (floor + saved activations) from client 2761704
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 13 of 13 reported, provisional weight 2269099120
+Client 2464509 weight 6357510660: share 3296794669
+Client 2527427 weight 1070223364: share 554982425
+Client 2527431 weight 1746907908: share 905888639
+Client 2527433 weight 2477976836: share 1284996795
+Client 2576043 weight 2393044228: share 1240953555
+Client 2761701 weight 2106771716: share 1092502103
+Client 2761698 weight 3274715652: share 1698159183
+Client 2761700 weight 1544376580: share 800862594
+Client 2761705 weight 545330436: share 282790320
+Client 2761699 weight 2109950212: share 1094150365
+Client 2761702 weight 996915204: share 516967239
+Client 2761703 weight 2112047876: share 1095238145
+Client 2761704 weight 2762517892: share 1432550372
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2967115203
+Adjusting max GPU bytes of client 2527427 to 499484182
+Adjusting max GPU bytes of client 2527431 to 815299775
+Adjusting max GPU bytes of client 2527433 to 1156497116
+Adjusting max GPU bytes of client 2576043 to 1116858200
+Adjusting max GPU bytes of client 2761701 to 983251892
+Adjusting max GPU bytes of client 2761698 to 1528343264
+Adjusting max GPU bytes of client 2761700 to 720776334
+Adjusting max GPU bytes of client 2761705 to 254511288
+Adjusting max GPU bytes of client 2761699 to 984735329
+Adjusting max GPU bytes of client 2761702 to 465270515
+Adjusting max GPU bytes of client 2761703 to 985714330
+Adjusting max GPU bytes of client 2761704 to 1289295335
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2967115203 to client 2464509
+Sending max GPU bytes 499484182 to client 2527427
+Sending max GPU bytes 815299775 to client 2527431
+Sending max GPU bytes 1156497116 to client 2527433
+Sending max GPU bytes 1116858200 to client 2576043
+Sending max GPU bytes 983251892 to client 2761701
+Sending max GPU bytes 1528343264 to client 2761698
+Sending max GPU bytes 720776334 to client 2761700
+Sending max GPU bytes 254511288 to client 2761705
+Sending max GPU bytes 984735329 to client 2761699
+Sending max GPU bytes 465270515 to client 2761702
+Sending max GPU bytes 985714330 to client 2761703
+Cut 12 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 1289295335 to client 2761704
+Recv ACTIVATION_MEMORY 2517816580 (floor + saved activations) from client 2576043
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 13 of 13 reported, provisional weight 2278696994
+Client 2464509 weight 6357510660: share 3282908568
+Client 2527427 weight 1070223364: share 552644838
+Client 2527431 weight 1746907908: share 902073035
+Client 2527433 weight 2477976836: share 1279584388
+Client 2576043 weight 2517816580: share 1300156943
+Client 2761701 weight 2106771716: share 1087900483
+Client 2761698 weight 3274715652: share 1691006535
+Client 2761700 weight 1544376580: share 797489360
+Client 2761705 weight 545330436: share 281599207
+Client 2761699 weight 2109950212: share 1089541803
+Client 2761702 weight 996915204: share 514789772
+Client 2761703 weight 2112047876: share 1090625001
+Client 2761704 weight 2762517892: share 1426516469
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2954617711
+Adjusting max GPU bytes of client 2527427 to 497380355
+Adjusting max GPU bytes of client 2527431 to 811865732
+Adjusting max GPU bytes of client 2527433 to 1151625949
+Adjusting max GPU bytes of client 2576043 to 1170141249
+Adjusting max GPU bytes of client 2761701 to 979110435
+Adjusting max GPU bytes of client 2761698 to 1521905881
+Adjusting max GPU bytes of client 2761700 to 717740424
+Adjusting max GPU bytes of client 2761705 to 253439286
+Adjusting max GPU bytes of client 2761699 to 980587623
+Adjusting max GPU bytes of client 2761702 to 463310795
+Adjusting max GPU bytes of client 2761703 to 981562501
+Adjusting max GPU bytes of client 2761704 to 1283864822
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2954617711 to client 2464509
+Sending max GPU bytes 497380355 to client 2527427
+Sending max GPU bytes 811865732 to client 2527431
+Sending max GPU bytes 1151625949 to client 2527433
+Sending max GPU bytes 979110435 to client 2761701
+Sending max GPU bytes 1521905881 to client 2761698
+Sending max GPU bytes 717740424 to client 2761700
+Sending max GPU bytes 253439286 to client 2761705
+Sending max GPU bytes 980587623 to client 2761699
+Sending max GPU bytes 463310795 to client 2761702
+Sending max GPU bytes 981562501 to client 2761703
+Sending max GPU bytes 1283864822 to client 2761704
+Cut 12 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 1170141249 to client 2576043
+Recv ACTIVATION_MEMORY 1634259204 (floor + saved activations) from client 2761700
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 13 of 13 reported, provisional weight 2285611042
+Client 2464509 weight 6357510660: share 3272977663
+Client 2527427 weight 1070223364: share 550973070
+Client 2527431 weight 1746907908: share 899344235
+Client 2527433 weight 2477976836: share 1275713603
+Client 2576043 weight 2517816580: share 1296223926
+Client 2761701 weight 2106771716: share 1084609549
+Client 2761698 weight 3274715652: share 1685891185
+Client 2761700 weight 1634259204: share 841350358
+Client 2761705 weight 545330436: share 280747360
+Client 2761699 weight 2109950212: share 1086245904
+Client 2761702 weight 996915204: share 513232516
+Client 2761703 weight 2112047876: share 1087325825
+Client 2761704 weight 2762517892: share 1422201210
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2945679896
+Adjusting max GPU bytes of client 2527427 to 495875763
+Adjusting max GPU bytes of client 2527431 to 809409812
+Adjusting max GPU bytes of client 2527433 to 1148142243
+Adjusting max GPU bytes of client 2576043 to 1166601533
+Adjusting max GPU bytes of client 2761701 to 976148594
+Adjusting max GPU bytes of client 2761698 to 1517302067
+Adjusting max GPU bytes of client 2761700 to 757215322
+Adjusting max GPU bytes of client 2761705 to 252672624
+Adjusting max GPU bytes of client 2761699 to 977621313
+Adjusting max GPU bytes of client 2761702 to 461909265
+Adjusting max GPU bytes of client 2761703 to 978593242
+Adjusting max GPU bytes of client 2761704 to 1279981089
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2945679896 to client 2464509
+Sending max GPU bytes 495875763 to client 2527427
+Sending max GPU bytes 809409812 to client 2527431
+Sending max GPU bytes 1148142243 to client 2527433
+Sending max GPU bytes 1166601533 to client 2576043
+Sending max GPU bytes 976148594 to client 2761701
+Sending max GPU bytes 1517302067 to client 2761698
+Sending max GPU bytes 252672624 to client 2761705
+Sending max GPU bytes 977621313 to client 2761699
+Sending max GPU bytes 461909265 to client 2761702
+Sending max GPU bytes 978593242 to client 2761703
+Sending max GPU bytes 1279981089 to client 2761704
+Cut 12 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.3 s
+Sending max GPU bytes 757215322 to client 2761700
+Client 2527427 (127.0.0.1:44356) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 12 of 12 reported, provisional weight 2386893348
+Client 2464509 weight 6357510660: share 3395271116
+Client 2527431 weight 1746907908: share 932947860
+Client 2527433 weight 2477976836: share 1323380113
+Client 2576043 weight 2517816580: share 1344656795
+Client 2761701 weight 2106771716: share 1125135535
+Client 2761698 weight 3274715652: share 1748883810
+Client 2761700 weight 1634259204: share 872787065
+Client 2761705 weight 545330436: share 291237369
+Client 2761699 weight 2109950212: share 1126833032
+Client 2761702 weight 996915204: share 532409237
+Client 2761703 weight 2112047876: share 1127953303
+Client 2761704 weight 2762517892: share 1475341169
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3055744004
+Adjusting max GPU bytes of client 2527431 to 839653074
+Adjusting max GPU bytes of client 2527433 to 1191042102
+Adjusting max GPU bytes of client 2576043 to 1210191116
+Adjusting max GPU bytes of client 2761701 to 1012621981
+Adjusting max GPU bytes of client 2761698 to 1573995429
+Adjusting max GPU bytes of client 2761700 to 785508359
+Adjusting max GPU bytes of client 2761705 to 262113632
+Adjusting max GPU bytes of client 2761699 to 1014149729
+Adjusting max GPU bytes of client 2761702 to 479168313
+Adjusting max GPU bytes of client 2761703 to 1015157973
+Adjusting max GPU bytes of client 2761704 to 1327807052
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3055744004 to client 2464509
+Sending max GPU bytes 839653074 to client 2527431
+Sending max GPU bytes 1191042102 to client 2527433
+Sending max GPU bytes 1210191116 to client 2576043
+Sending max GPU bytes 1012621981 to client 2761701
+Sending max GPU bytes 1573995429 to client 2761698
+Sending max GPU bytes 785508359 to client 2761700
+Sending max GPU bytes 262113632 to client 2761705
+Sending max GPU bytes 1014149729 to client 2761699
+Sending max GPU bytes 479168313 to client 2761702
+Sending max GPU bytes 1015157973 to client 2761703
+Sending max GPU bytes 1327807052 to client 2761704
+Client 2527427 removed.
+Recv ACTIVATION_MEMORY 3522177540 (floor + saved activations) from client 2761698
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 12 of 12 reported, provisional weight 2407515172
+Client 2464509 weight 6357510660: share 3366188565
+Client 2527431 weight 1746907908: share 924956597
+Client 2527433 weight 2477976836: share 1312044562
+Client 2576043 weight 2517816580: share 1333138996
+Client 2761701 weight 2106771716: share 1115498068
+Client 2761698 weight 3522177540: share 1864930221
+Client 2761700 weight 1634259204: share 865311116
+Client 2761705 weight 545330436: share 288742745
+Client 2761699 weight 2109950212: share 1117181025
+Client 2761702 weight 996915204: share 527848829
+Client 2761703 weight 2112047876: share 1118291701
+Client 2761704 weight 2762517892: share 1462703979
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3029569708
+Adjusting max GPU bytes of client 2527431 to 832460937
+Adjusting max GPU bytes of client 2527433 to 1180840106
+Adjusting max GPU bytes of client 2576043 to 1199825097
+Adjusting max GPU bytes of client 2761701 to 1003948261
+Adjusting max GPU bytes of client 2761698 to 1678437199
+Adjusting max GPU bytes of client 2761700 to 778780004
+Adjusting max GPU bytes of client 2761705 to 259868470
+Adjusting max GPU bytes of client 2761699 to 1005462923
+Adjusting max GPU bytes of client 2761702 to 475063946
+Adjusting max GPU bytes of client 2761703 to 1006462531
+Adjusting max GPU bytes of client 2761704 to 1316433581
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3029569708 to client 2464509
+Sending max GPU bytes 832460937 to client 2527431
+Sending max GPU bytes 1180840106 to client 2527433
+Sending max GPU bytes 1199825097 to client 2576043
+Sending max GPU bytes 1003948261 to client 2761701
+Sending max GPU bytes 778780004 to client 2761700
+Sending max GPU bytes 259868470 to client 2761705
+Sending max GPU bytes 1005462923 to client 2761699
+Sending max GPU bytes 475063946 to client 2761702
+Sending max GPU bytes 1006462531 to client 2761703
+Sending max GPU bytes 1316433581 to client 2761704
+Cut 11 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 1678437199 to client 2761698
+Client 2761705 (127.0.0.1:46364) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 11 of 11 reported, provisional weight 2576804693
+Client 2464509 weight 6357510660: share 3430951122
+Client 2527431 weight 1746907908: share 942751962
+Client 2527433 weight 2477976836: share 1337287165
+Client 2576043 weight 2517816580: share 1358787438
+Client 2761701 weight 2106771716: share 1136959286
+Client 2761698 weight 3522177540: share 1900809866
+Client 2761700 weight 1634259204: share 881958954
+Client 2761699 weight 2109950212: share 1138674622
+Client 2761702 weight 996915204: share 538004184
+Client 2761703 weight 2112047876: share 1139806666
+Client 2761704 weight 2762517892: share 1490845139
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3087856010
+Adjusting max GPU bytes of client 2527431 to 848476766
+Adjusting max GPU bytes of client 2527433 to 1203558448
+Adjusting max GPU bytes of client 2576043 to 1222908694
+Adjusting max GPU bytes of client 2761701 to 1023263358
+Adjusting max GPU bytes of client 2761698 to 1710728879
+Adjusting max GPU bytes of client 2761700 to 793763058
+Adjusting max GPU bytes of client 2761699 to 1024807160
+Adjusting max GPU bytes of client 2761702 to 484203766
+Adjusting max GPU bytes of client 2761703 to 1025825999
+Adjusting max GPU bytes of client 2761704 to 1341760625
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3087856010 to client 2464509
+Sending max GPU bytes 848476766 to client 2527431
+Sending max GPU bytes 1203558448 to client 2527433
+Sending max GPU bytes 1222908694 to client 2576043
+Sending max GPU bytes 1023263358 to client 2761701
+Sending max GPU bytes 1710728879 to client 2761698
+Sending max GPU bytes 793763058 to client 2761700
+Sending max GPU bytes 1024807160 to client 2761699
+Sending max GPU bytes 484203766 to client 2761702
+Sending max GPU bytes 1025825999 to client 2761703
+Sending max GPU bytes 1341760625 to client 2761704
+Client 2761705 removed.
+Client 2527431 (127.0.0.1:44372) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 10 reported, provisional weight 2659794372
+Client 2464509 weight 6357510660: share 3656290182
+Client 2527433 weight 2477976836: share 1425117922
+Client 2576043 weight 2517816580: share 1448030296
+Client 2761701 weight 2106771716: share 1211632847
+Client 2761698 weight 3522177540: share 2025651839
+Client 2761700 weight 1634259204: share 939884524
+Client 2761699 weight 2109950212: share 1213460843
+Client 2761702 weight 996915204: share 573339388
+Client 2761703 weight 2112047876: share 1214667238
+Client 2761704 weight 2762517892: share 1588761323
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3290661164
+Adjusting max GPU bytes of client 2527433 to 1282606129
+Adjusting max GPU bytes of client 2576043 to 1303227266
+Adjusting max GPU bytes of client 2761701 to 1090469562
+Adjusting max GPU bytes of client 2761698 to 1823086655
+Adjusting max GPU bytes of client 2761700 to 845896072
+Adjusting max GPU bytes of client 2761699 to 1092114759
+Adjusting max GPU bytes of client 2761702 to 516005449
+Adjusting max GPU bytes of client 2761703 to 1093200514
+Adjusting max GPU bytes of client 2761704 to 1429885191
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3290661164 to client 2464509
+Sending max GPU bytes 1282606129 to client 2527433
+Sending max GPU bytes 1303227266 to client 2576043
+Sending max GPU bytes 1090469562 to client 2761701
+Sending max GPU bytes 1823086655 to client 2761698
+Sending max GPU bytes 845896072 to client 2761700
+Sending max GPU bytes 1092114759 to client 2761699
+Sending max GPU bytes 516005449 to client 2761702
+Sending max GPU bytes 1093200514 to client 2761703
+Sending max GPU bytes 1429885191 to client 2761704
+Client 2527431 removed.
+Connection established with 127.0.0.1:57384
+Registered client pid 3569630, model 'stochasticdepth101_64', model size 0 bytes
+Adding client 3569630
+Client added. Total clients: 11
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 11 reported, provisional weight 2659794372
+Client 2464509 weight 6357510660: share 3323900166
+Client 2527433 weight 2477976836: share 1295561747
+Client 2576043 weight 2517816580: share 1316391178
+Client 2761701 weight 2106771716: share 1101484407
+Client 2761698 weight 3522177540: share 1841501672
+Client 2761700 weight 1634259204: share 854440477
+Client 2761699 weight 2109950212: share 1103146221
+Client 2761702 weight 996915204: share 521217626
+Client 2761703 weight 2112047876: share 1104242944
+Client 2761704 weight 2762517892: share 1444328475
+Client 3569630 weight 2659794372 (provisional): share 1390621491
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2991510149
+Adjusting max GPU bytes of client 2527433 to 1166005572
+Adjusting max GPU bytes of client 2576043 to 1184752060
+Adjusting max GPU bytes of client 2761701 to 991335966
+Adjusting max GPU bytes of client 2761698 to 1657351505
+Adjusting max GPU bytes of client 2761700 to 768996429
+Adjusting max GPU bytes of client 2761699 to 992831599
+Adjusting max GPU bytes of client 2761702 to 469095863
+Adjusting max GPU bytes of client 2761703 to 993818649
+Adjusting max GPU bytes of client 2761704 to 1299895628
+Adjusting max GPU bytes of client 3569630 to 1251559342
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 11 reported, provisional weight 2659794372
+Client 2464509 weight 6357510660: share 3323900166
+Client 2527433 weight 2477976836: share 1295561747
+Client 2576043 weight 2517816580: share 1316391178
+Client 2761701 weight 2106771716: share 1101484407
+Client 2761698 weight 3522177540: share 1841501672
+Client 2761700 weight 1634259204: share 854440477
+Client 2761699 weight 2109950212: share 1103146221
+Client 2761702 weight 996915204: share 521217626
+Client 2761703 weight 2112047876: share 1104242944
+Client 2761704 weight 2762517892: share 1444328475
+Client 3569630 weight 2659794372 (provisional): share 1390621491
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2991510149
+Adjusting max GPU bytes of client 2527433 to 1166005572
+Adjusting max GPU bytes of client 2576043 to 1184752060
+Adjusting max GPU bytes of client 2761701 to 991335966
+Adjusting max GPU bytes of client 2761698 to 1657351505
+Adjusting max GPU bytes of client 2761700 to 768996429
+Adjusting max GPU bytes of client 2761699 to 992831599
+Adjusting max GPU bytes of client 2761702 to 469095863
+Adjusting max GPU bytes of client 2761703 to 993818649
+Adjusting max GPU bytes of client 2761704 to 1299895628
+Adjusting max GPU bytes of client 3569630 to 1251559342
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2991510149 to client 2464509
+Sending max GPU bytes 1166005572 to client 2527433
+Sending max GPU bytes 1184752060 to client 2576043
+Sending max GPU bytes 991335966 to client 2761701
+Sending max GPU bytes 1657351505 to client 2761698
+Sending max GPU bytes 768996429 to client 2761700
+Sending max GPU bytes 992831599 to client 2761699
+Sending max GPU bytes 469095863 to client 2761702
+Sending max GPU bytes 993818649 to client 2761703
+Sending max GPU bytes 1299895628 to client 2761704
+Cut 10 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.3 s
+Sending max GPU bytes 1251559342 to client 3569630
+PID 3569630 not found in GPU compute processes
+PID 3569630 not found in GPU compute processes
+GPU memory usage decreased below threshold: 4243587072 bytes
+Start training ...
+PID 3569630 not found in GPU compute processes
+PID 3569630 not found in GPU compute processes
+PID 3569630 not found in GPU compute processes
+PID 3569630 not found in GPU compute processes
+PID 3569630 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 3979022992 from client 3569630
+Recv ACTIVATION_MEMORY 2356868100 (floor + saved activations) from client 3569630
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 11 of 11 reported, provisional weight 2632255620
+Client 2464509 weight 6357510660: share 3358674928
+Client 2527433 weight 2477976836: share 1309115960
+Client 2576043 weight 2517816580: share 1330163310
+Client 2761701 weight 2106771716: share 1113008176
+Client 2761698 weight 3522177540: share 1860767528
+Client 2761700 weight 1634259204: share 863379663
+Client 2761699 weight 2109950212: share 1114687376
+Client 2761702 weight 996915204: share 526670623
+Client 2761703 weight 2112047876: share 1115795573
+Client 2761704 weight 2762517892: share 1459439091
+Client 3569630 weight 2356868100: share 1245134176
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3022807435
+Adjusting max GPU bytes of client 2527433 to 1178204364
+Adjusting max GPU bytes of client 2576043 to 1197146979
+Adjusting max GPU bytes of client 2761701 to 1001707358
+Adjusting max GPU bytes of client 2761698 to 1674690775
+Adjusting max GPU bytes of client 2761700 to 777041697
+Adjusting max GPU bytes of client 2761699 to 1003218638
+Adjusting max GPU bytes of client 2761702 to 474003561
+Adjusting max GPU bytes of client 2761703 to 1004216015
+Adjusting max GPU bytes of client 2761704 to 1313495182
+Adjusting max GPU bytes of client 3569630 to 1120620758
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1120620758 to client 3569630
+Cut 1 client(s); waiting for them to shrink before sending 10 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 3022807435 to client 2464509
+Sending max GPU bytes 1178204364 to client 2527433
+Sending max GPU bytes 1197146979 to client 2576043
+Sending max GPU bytes 1001707358 to client 2761701
+Sending max GPU bytes 1674690775 to client 2761698
+Sending max GPU bytes 777041697 to client 2761700
+Sending max GPU bytes 1003218638 to client 2761699
+Sending max GPU bytes 474003561 to client 2761702
+Sending max GPU bytes 1004216015 to client 2761703
+Sending max GPU bytes 1313495182 to client 2761704
+Client 2761702 (127.0.0.1:46382) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 10 reported, provisional weight 2795789662
+Client 2464509 weight 6357510660: share 3478437660
+Client 2527433 weight 2477976836: share 1355796067
+Client 2576043 weight 2517816580: share 1377593917
+Client 2761701 weight 2106771716: share 1152695524
+Client 2761698 weight 3522177540: share 1927118279
+Client 2761700 weight 1634259204: share 894165825
+Client 2761699 weight 2109950212: share 1154434601
+Client 2761703 weight 2112047876: share 1155582313
+Client 2761704 weight 2762517892: share 1511479380
+Client 3569630 weight 2356868100: share 1289532837
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3130593894
+Adjusting max GPU bytes of client 2527433 to 1220216460
+Adjusting max GPU bytes of client 2576043 to 1239834526
+Adjusting max GPU bytes of client 2761701 to 1037425971
+Adjusting max GPU bytes of client 2761698 to 1734406451
+Adjusting max GPU bytes of client 2761700 to 804749242
+Adjusting max GPU bytes of client 2761699 to 1038991140
+Adjusting max GPU bytes of client 2761703 to 1040024082
+Adjusting max GPU bytes of client 2761704 to 1360331442
+Adjusting max GPU bytes of client 3569630 to 1160579554
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3130593894 to client 2464509
+Sending max GPU bytes 1220216460 to client 2527433
+Sending max GPU bytes 1239834526 to client 2576043
+Sending max GPU bytes 1037425971 to client 2761701
+Sending max GPU bytes 1734406451 to client 2761698
+Sending max GPU bytes 804749242 to client 2761700
+Sending max GPU bytes 1038991140 to client 2761699
+Sending max GPU bytes 1040024082 to client 2761703
+Sending max GPU bytes 1360331442 to client 2761704
+Sending max GPU bytes 1160579554 to client 3569630
+Client 2761702 removed.
+Recv ACTIVATION_MEMORY 2513598468 (floor + saved activations) from client 3569630
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 10 reported, provisional weight 2811462698
+Client 2464509 weight 6357510660: share 3459046444
+Client 2527433 weight 2477976836: share 1348237922
+Client 2576043 weight 2517816580: share 1369914256
+Client 2761701 weight 2106771716: share 1146269602
+Client 2761698 weight 3522177540: share 1916375189
+Client 2761700 weight 1634259204: share 889181126
+Client 2761699 weight 2109950212: share 1147998984
+Client 2761703 weight 2112047876: share 1149140298
+Client 2761704 weight 2762517892: share 1503053349
+Client 3569630 weight 2513598468: share 1367619231
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3113141800
+Adjusting max GPU bytes of client 2527433 to 1213414130
+Adjusting max GPU bytes of client 2576043 to 1232922831
+Adjusting max GPU bytes of client 2761701 to 1031642642
+Adjusting max GPU bytes of client 2761698 to 1724737670
+Adjusting max GPU bytes of client 2761700 to 800263014
+Adjusting max GPU bytes of client 2761699 to 1033199086
+Adjusting max GPU bytes of client 2761703 to 1034226268
+Adjusting max GPU bytes of client 2761704 to 1352748014
+Adjusting max GPU bytes of client 3569630 to 1230857308
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3113141800 to client 2464509
+Sending max GPU bytes 1213414130 to client 2527433
+Sending max GPU bytes 1232922831 to client 2576043
+Sending max GPU bytes 1031642642 to client 2761701
+Sending max GPU bytes 1724737670 to client 2761698
+Sending max GPU bytes 800263014 to client 2761700
+Sending max GPU bytes 1033199086 to client 2761699
+Sending max GPU bytes 1034226268 to client 2761703
+Sending max GPU bytes 1352748014 to client 2761704
+Cut 9 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 1230857308 to client 3569630
+Client 2761700 (127.0.0.1:46356) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 9 of 9 reported, provisional weight 2942263087
+Client 2464509 weight 6357510660: share 3672524540
+Client 2527433 weight 2477976836: share 1431445612
+Client 2576043 weight 2517816580: share 1454459720
+Client 2761701 weight 2106771716: share 1217012639
+Client 2761698 weight 3522177540: share 2034645971
+Client 2761699 weight 2109950212: share 1218848752
+Client 2761703 weight 2112047876: share 1220060503
+Client 2761704 weight 2762517892: share 1595815610
+Client 3569630 weight 2513598468: share 1452023056
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3305272086
+Adjusting max GPU bytes of client 2527433 to 1288301051
+Adjusting max GPU bytes of client 2576043 to 1309013748
+Adjusting max GPU bytes of client 2761701 to 1095311375
+Adjusting max GPU bytes of client 2761698 to 1831181374
+Adjusting max GPU bytes of client 2761699 to 1096963876
+Adjusting max GPU bytes of client 2761703 to 1098054453
+Adjusting max GPU bytes of client 2761704 to 1436234049
+Adjusting max GPU bytes of client 3569630 to 1306820750
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3305272086 to client 2464509
+Sending max GPU bytes 1288301051 to client 2527433
+Sending max GPU bytes 1309013748 to client 2576043
+Sending max GPU bytes 1095311375 to client 2761701
+Sending max GPU bytes 1831181374 to client 2761698
+Sending max GPU bytes 1096963876 to client 2761699
+Sending max GPU bytes 1098054453 to client 2761703
+Sending max GPU bytes 1436234049 to client 2761704
+Sending max GPU bytes 1306820750 to client 3569630
+Client 2761700 removed.
+Connection established with 127.0.0.1:37538
+Registered client pid 4080901, model 'inceptionv4_64', model size 0 bytes
+Adding client 4080901
+Client added. Total clients: 10
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 9 of 10 reported, provisional weight 2942263087
+Client 2464509 weight 6357510660: share 3305272086
+Client 2527433 weight 2477976836: share 1288301051
+Client 2576043 weight 2517816580: share 1309013748
+Client 2761701 weight 2106771716: share 1095311375
+Client 2761698 weight 3522177540: share 1831181374
+Client 2761699 weight 2109950212: share 1096963876
+Client 2761703 weight 2112047876: share 1098054453
+Client 2761704 weight 2762517892: share 1436234049
+Client 3569630 weight 2513598468: share 1306820750
+Client 4080901 weight 2942263087 (provisional): share 1529683640
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2974744877
+Adjusting max GPU bytes of client 2527433 to 1159470946
+Adjusting max GPU bytes of client 2576043 to 1178112374
+Adjusting max GPU bytes of client 2761701 to 985780238
+Adjusting max GPU bytes of client 2761698 to 1648063236
+Adjusting max GPU bytes of client 2761699 to 987267489
+Adjusting max GPU bytes of client 2761703 to 988249007
+Adjusting max GPU bytes of client 2761704 to 1292610644
+Adjusting max GPU bytes of client 3569630 to 1176138675
+Adjusting max GPU bytes of client 4080901 to 1376715276
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 9 of 10 reported, provisional weight 2942263087
+Client 2464509 weight 6357510660: share 3305272086
+Client 2527433 weight 2477976836: share 1288301051
+Client 2576043 weight 2517816580: share 1309013748
+Client 2761701 weight 2106771716: share 1095311375
+Client 2761698 weight 3522177540: share 1831181374
+Client 2761699 weight 2109950212: share 1096963876
+Client 2761703 weight 2112047876: share 1098054453
+Client 2761704 weight 2762517892: share 1436234049
+Client 3569630 weight 2513598468: share 1306820750
+Client 4080901 weight 2942263087 (provisional): share 1529683640
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2974744877
+Adjusting max GPU bytes of client 2527433 to 1159470946
+Adjusting max GPU bytes of client 2576043 to 1178112374
+Adjusting max GPU bytes of client 2761701 to 985780238
+Adjusting max GPU bytes of client 2761698 to 1648063236
+Adjusting max GPU bytes of client 2761699 to 987267489
+Adjusting max GPU bytes of client 2761703 to 988249007
+Adjusting max GPU bytes of client 2761704 to 1292610644
+Adjusting max GPU bytes of client 3569630 to 1176138675
+Adjusting max GPU bytes of client 4080901 to 1376715276
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2974744877 to client 2464509
+Sending max GPU bytes 1159470946 to client 2527433
+Sending max GPU bytes 1178112374 to client 2576043
+Sending max GPU bytes 985780238 to client 2761701
+Sending max GPU bytes 1648063236 to client 2761698
+Sending max GPU bytes 987267489 to client 2761699
+Sending max GPU bytes 988249007 to client 2761703
+Sending max GPU bytes 1292610644 to client 2761704
+Sending max GPU bytes 1176138675 to client 3569630
+Cut 9 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 1376715276 to client 4080901
+PID 4080901 not found in GPU compute processes
+PID 4080901 not found in GPU compute processes
+GPU memory usage decreased below threshold: 3084910592 bytes
+Start training ...
+PID 4080901 not found in GPU compute processes
+PID 4080901 not found in GPU compute processes
+PID 4080901 not found in GPU compute processes
+PID 4080901 not found in GPU compute processes
+PID 4080901 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 9582637584 from client 4080901
+Recv ACTIVATION_MEMORY 4590903300 (floor + saved activations) from client 4080901
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 10 reported, provisional weight 3107127108
+Client 2464509 weight 6357510660: share 3129894501
+Client 2527433 weight 2477976836: share 1219943857
+Client 2576043 weight 2517816580: share 1239557539
+Client 2761701 weight 2106771716: share 1037194204
+Client 2761698 weight 3522177540: share 1734018974
+Client 2761699 weight 2109950212: share 1038759024
+Client 2761703 weight 2112047876: share 1039791734
+Client 2761704 weight 2762517892: share 1360027536
+Client 3569630 weight 2513598468: share 1237480902
+Client 4080901 weight 4590903300: share 2260168132
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2816905051
+Adjusting max GPU bytes of client 2527433 to 1097949471
+Adjusting max GPU bytes of client 2576043 to 1115601785
+Adjusting max GPU bytes of client 2761701 to 933474784
+Adjusting max GPU bytes of client 2761698 to 1560617077
+Adjusting max GPU bytes of client 2761699 to 934883121
+Adjusting max GPU bytes of client 2761703 to 935812561
+Adjusting max GPU bytes of client 2761704 to 1224024783
+Adjusting max GPU bytes of client 3569630 to 1113732811
+Adjusting max GPU bytes of client 4080901 to 2034151319
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2816905051 to client 2464509
+Sending max GPU bytes 1097949471 to client 2527433
+Sending max GPU bytes 1115601785 to client 2576043
+Sending max GPU bytes 933474784 to client 2761701
+Sending max GPU bytes 1560617077 to client 2761698
+Sending max GPU bytes 934883121 to client 2761699
+Sending max GPU bytes 935812561 to client 2761703
+Sending max GPU bytes 1224024783 to client 2761704
+Sending max GPU bytes 1113732811 to client 3569630
+Cut 9 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 2034151319 to client 4080901
+Recv ACTIVATION_MEMORY 2230525700 (floor + saved activations) from client 2761703
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 10 reported, provisional weight 3118974890
+Client 2464509 weight 6357510660: share 3118005239
+Client 2527433 weight 2477976836: share 1215309761
+Client 2576043 weight 2517816580: share 1234848938
+Client 2761701 weight 2106771716: share 1033254303
+Client 2761698 weight 3522177540: share 1727432105
+Client 2761699 weight 2109950212: share 1034813179
+Client 2761703 weight 2230525700: share 1093948747
+Client 2761704 weight 2762517892: share 1354861316
+Client 3569630 weight 2513598468: share 1232780189
+Client 4080901 weight 4590903300: share 2251582625
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2806204715
+Adjusting max GPU bytes of client 2527433 to 1093778784
+Adjusting max GPU bytes of client 2576043 to 1111364044
+Adjusting max GPU bytes of client 2761701 to 929928873
+Adjusting max GPU bytes of client 2761698 to 1554688895
+Adjusting max GPU bytes of client 2761699 to 931331861
+Adjusting max GPU bytes of client 2761703 to 984553872
+Adjusting max GPU bytes of client 2761704 to 1219375185
+Adjusting max GPU bytes of client 3569630 to 1109502170
+Adjusting max GPU bytes of client 4080901 to 2026424363
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2806204715 to client 2464509
+Sending max GPU bytes 1093778784 to client 2527433
+Sending max GPU bytes 1111364044 to client 2576043
+Sending max GPU bytes 929928873 to client 2761701
+Sending max GPU bytes 1554688895 to client 2761698
+Sending max GPU bytes 931331861 to client 2761699
+Sending max GPU bytes 1219375185 to client 2761704
+Sending max GPU bytes 1109502170 to client 3569630
+Sending max GPU bytes 2026424363 to client 4080901
+Cut 9 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 984553872 to client 2761703
+Recv ACTIVATION_MEMORY 2237851908 (floor + saved activations) from client 2761701
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 10 reported, provisional weight 3132082910
+Client 2464509 weight 6357510660: share 3104956136
+Client 2527433 weight 2477976836: share 1210223591
+Client 2576043 weight 2517816580: share 1229680996
+Client 2761701 weight 2237851908: share 1092948543
+Client 2761698 weight 3522177540: share 1720202663
+Client 2761699 weight 2109950212: share 1030482402
+Client 2761703 weight 2230525700: share 1089370483
+Client 2761704 weight 2762517892: share 1349191113
+Client 3569630 weight 2513598468: share 1227620905
+Client 4080901 weight 4590903300: share 2242159571
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2794460523
+Adjusting max GPU bytes of client 2527433 to 1089201232
+Adjusting max GPU bytes of client 2576043 to 1106712896
+Adjusting max GPU bytes of client 2761701 to 983653689
+Adjusting max GPU bytes of client 2761698 to 1548182397
+Adjusting max GPU bytes of client 2761699 to 927434162
+Adjusting max GPU bytes of client 2761703 to 980433435
+Adjusting max GPU bytes of client 2761704 to 1214272001
+Adjusting max GPU bytes of client 3569630 to 1104858814
+Adjusting max GPU bytes of client 4080901 to 2017943614
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2794460523 to client 2464509
+Sending max GPU bytes 1089201232 to client 2527433
+Sending max GPU bytes 1106712896 to client 2576043
+Sending max GPU bytes 1548182397 to client 2761698
+Sending max GPU bytes 927434162 to client 2761699
+Sending max GPU bytes 980433435 to client 2761703
+Sending max GPU bytes 1214272001 to client 2761704
+Sending max GPU bytes 1104858814 to client 3569630
+Sending max GPU bytes 2017943614 to client 4080901
+Cut 9 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 983653689 to client 2761701
+Recv ACTIVATION_MEMORY 2257786116 (floor + saved activations) from client 2761699
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 10 reported, provisional weight 3146866500
+Client 2464509 weight 6357510660: share 3090369436
+Client 2527433 weight 2477976836: share 1204538110
+Client 2576043 weight 2517816580: share 1223904106
+Client 2761701 weight 2237851908: share 1087814006
+Client 2761698 weight 3522177540: share 1712121363
+Client 2761699 weight 2257786116: share 1097503973
+Client 2761703 weight 2230525700: share 1084252755
+Client 2761704 weight 2762517892: share 1342852779
+Client 3569630 weight 2513598468: share 1221853693
+Client 4080901 weight 4590903300: share 2231626182
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2781332492
+Adjusting max GPU bytes of client 2527433 to 1084084299
+Adjusting max GPU bytes of client 2576043 to 1101513696
+Adjusting max GPU bytes of client 2761701 to 979032605
+Adjusting max GPU bytes of client 2761698 to 1540909227
+Adjusting max GPU bytes of client 2761699 to 987753575
+Adjusting max GPU bytes of client 2761703 to 975827480
+Adjusting max GPU bytes of client 2761704 to 1208567501
+Adjusting max GPU bytes of client 3569630 to 1099668324
+Adjusting max GPU bytes of client 4080901 to 2008463564
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2781332492 to client 2464509
+Sending max GPU bytes 1084084299 to client 2527433
+Sending max GPU bytes 1101513696 to client 2576043
+Sending max GPU bytes 979032605 to client 2761701
+Sending max GPU bytes 1540909227 to client 2761698
+Sending max GPU bytes 975827480 to client 2761703
+Sending max GPU bytes 1208567501 to client 2761704
+Sending max GPU bytes 1099668324 to client 3569630
+Sending max GPU bytes 2008463564 to client 4080901
+Cut 9 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 987753575 to client 2761699
+Recv ACTIVATION_MEMORY 4901654020 (floor + saved activations) from client 4080901
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 10 reported, provisional weight 3177941572
+Client 2464509 weight 6357510660: share 3060150676
+Client 2527433 weight 2477976836: share 1192759697
+Client 2576043 weight 2517816580: share 1211936326
+Client 2761701 weight 2237851908: share 1077176964
+Client 2761698 weight 3522177540: share 1695379616
+Client 2761699 weight 2257786116: share 1086772178
+Client 2761703 weight 2230525700: share 1073650536
+Client 2761704 weight 2762517892: share 1329721875
+Client 3569630 weight 2513598468: share 1209905962
+Client 4080901 weight 4901654020: share 2359382574
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2754135608
+Adjusting max GPU bytes of client 2527433 to 1073483727
+Adjusting max GPU bytes of client 2576043 to 1090742693
+Adjusting max GPU bytes of client 2761701 to 969459267
+Adjusting max GPU bytes of client 2761698 to 1525841654
+Adjusting max GPU bytes of client 2761699 to 978094961
+Adjusting max GPU bytes of client 2761703 to 966285483
+Adjusting max GPU bytes of client 2761704 to 1196749687
+Adjusting max GPU bytes of client 3569630 to 1088915366
+Adjusting max GPU bytes of client 4080901 to 2123444316
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2754135608 to client 2464509
+Sending max GPU bytes 1073483727 to client 2527433
+Sending max GPU bytes 1090742693 to client 2576043
+Sending max GPU bytes 969459267 to client 2761701
+Sending max GPU bytes 1525841654 to client 2761698
+Sending max GPU bytes 978094961 to client 2761699
+Sending max GPU bytes 966285483 to client 2761703
+Sending max GPU bytes 1196749687 to client 2761704
+Sending max GPU bytes 1088915366 to client 3569630
+Cut 9 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 2123444316 to client 4080901
+Recv ACTIVATION_MEMORY 2688368132 (floor + saved activations) from client 3569630
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 10 of 10 reported, provisional weight 3195418538
+Client 2464509 weight 6357510660: share 3043413541
+Client 2527433 weight 2477976836: share 1186236038
+Client 2576043 weight 2517816580: share 1205307782
+Client 2761701 weight 2237851908: share 1071285471
+Client 2761698 weight 3522177540: share 1686106936
+Client 2761699 weight 2257786116: share 1080828206
+Client 2761703 weight 2230525700: share 1067778331
+Client 2761704 weight 2762517892: share 1322449117
+Client 3569630 weight 2688368132: share 1286952774
+Client 4080901 weight 4901654020: share 2346478208
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2739072187
+Adjusting max GPU bytes of client 2527433 to 1067612434
+Adjusting max GPU bytes of client 2576043 to 1084777004
+Adjusting max GPU bytes of client 2761701 to 964156924
+Adjusting max GPU bytes of client 2761698 to 1517496242
+Adjusting max GPU bytes of client 2761699 to 972745385
+Adjusting max GPU bytes of client 2761703 to 961000498
+Adjusting max GPU bytes of client 2761704 to 1190204206
+Adjusting max GPU bytes of client 3569630 to 1158257496
+Adjusting max GPU bytes of client 4080901 to 2111830387
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2739072187 to client 2464509
+Sending max GPU bytes 1067612434 to client 2527433
+Sending max GPU bytes 1084777004 to client 2576043
+Sending max GPU bytes 964156924 to client 2761701
+Sending max GPU bytes 1517496242 to client 2761698
+Sending max GPU bytes 972745385 to client 2761699
+Sending max GPU bytes 961000498 to client 2761703
+Sending max GPU bytes 1190204206 to client 2761704
+Sending max GPU bytes 2111830387 to client 4080901
+Cut 9 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 1158257496 to client 3569630
+Client 2527433 (127.0.0.1:44384) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 9 of 9 reported, provisional weight 3275134283
+Client 2464509 weight 6357510660: share 3299264230
+Client 2576043 weight 2517816580: share 1306634408
+Client 2761701 weight 2237851908: share 1161345241
+Client 2761698 weight 3522177540: share 1827852911
+Client 2761699 weight 2257786116: share 1171690205
+Client 2761703 weight 2230525700: share 1157543266
+Client 2761704 weight 2762517892: share 1433623466
+Client 3569630 weight 2688368132: share 1395143050
+Client 4080901 weight 4901654020: share 2543739624
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2969337807
+Adjusting max GPU bytes of client 2576043 to 1175970968
+Adjusting max GPU bytes of client 2761701 to 1045210717
+Adjusting max GPU bytes of client 2761698 to 1645067620
+Adjusting max GPU bytes of client 2761699 to 1054521185
+Adjusting max GPU bytes of client 2761703 to 1041788940
+Adjusting max GPU bytes of client 2761704 to 1290261119
+Adjusting max GPU bytes of client 3569630 to 1255628745
+Adjusting max GPU bytes of client 4080901 to 2289365662
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2969337807 to client 2464509
+Sending max GPU bytes 1175970968 to client 2576043
+Sending max GPU bytes 1045210717 to client 2761701
+Sending max GPU bytes 1645067620 to client 2761698
+Sending max GPU bytes 1054521185 to client 2761699
+Sending max GPU bytes 1041788940 to client 2761703
+Sending max GPU bytes 1290261119 to client 2761704
+Sending max GPU bytes 1255628745 to client 3569630
+Sending max GPU bytes 2289365662 to client 4080901
+Client 2527433 removed.
+PID 2527433 not found in GPU compute processes
+Recv ACTIVATION_MEMORY 5156125956 (floor + saved activations) from client 4080901
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 9 of 9 reported, provisional weight 3303408943
+Client 2464509 weight 6357510660: share 3271025046
+Client 2576043 weight 2517816580: share 1295450615
+Client 2761701 weight 2237851908: share 1151405012
+Client 2761698 weight 3522177540: share 1812207885
+Client 2761699 weight 2257786116: share 1161661431
+Client 2761703 weight 2230525700: share 1147635579
+Client 2761704 weight 2762517892: share 1421352743
+Client 3569630 weight 2688368132: share 1383201691
+Client 4080901 weight 5156125956: share 2652896400
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2943922541
+Adjusting max GPU bytes of client 2576043 to 1165905553
+Adjusting max GPU bytes of client 2761701 to 1036264511
+Adjusting max GPU bytes of client 2761698 to 1630987097
+Adjusting max GPU bytes of client 2761699 to 1045495288
+Adjusting max GPU bytes of client 2761703 to 1032872022
+Adjusting max GPU bytes of client 2761704 to 1279217469
+Adjusting max GPU bytes of client 3569630 to 1244881521
+Adjusting max GPU bytes of client 4080901 to 2387606760
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2943922541 to client 2464509
+Sending max GPU bytes 1165905553 to client 2576043
+Sending max GPU bytes 1036264511 to client 2761701
+Sending max GPU bytes 1630987097 to client 2761698
+Sending max GPU bytes 1045495288 to client 2761699
+Sending max GPU bytes 1032872022 to client 2761703
+Sending max GPU bytes 1279217469 to client 2761704
+Sending max GPU bytes 1244881521 to client 3569630
+Cut 8 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 2387606760 to client 4080901
+Client 2576043 (127.0.0.1:48096) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 8 of 8 reported, provisional weight 3401607988
+Client 2464509 weight 6357510660: share 3573670189
+Client 2761701 weight 2237851908: share 1257936491
+Client 2761698 weight 3522177540: share 1979878847
+Client 2761699 weight 2257786116: share 1269141865
+Client 2761703 weight 2230525700: share 1253818299
+Client 2761704 weight 2762517892: share 1552860603
+Client 3569630 weight 2688368132: share 1511179700
+Client 4080901 weight 5156125956: share 2898350409
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3216303170
+Adjusting max GPU bytes of client 2761701 to 1132142842
+Adjusting max GPU bytes of client 2761698 to 1781890962
+Adjusting max GPU bytes of client 2761699 to 1142227679
+Adjusting max GPU bytes of client 2761703 to 1128436469
+Adjusting max GPU bytes of client 2761704 to 1397574543
+Adjusting max GPU bytes of client 3569630 to 1360061730
+Adjusting max GPU bytes of client 4080901 to 2608515368
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3216303170 to client 2464509
+Sending max GPU bytes 1132142842 to client 2761701
+Sending max GPU bytes 1781890962 to client 2761698
+Sending max GPU bytes 1142227679 to client 2761699
+Sending max GPU bytes 1128436469 to client 2761703
+Sending max GPU bytes 1397574543 to client 2761704
+Sending max GPU bytes 1360061730 to client 3569630
+Sending max GPU bytes 2608515368 to client 4080901
+Client 2576043 removed.
+Connection established with 127.0.0.1:57044
+Registered client pid 431691, model 'stochasticdepth101_32', model size 0 bytes
+Adding client 431691
+Client added. Total clients: 9
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 8 of 9 reported, provisional weight 3401607988
+Client 2464509 weight 6357510660: share 3176595724
+Client 2761701 weight 2237851908: share 1118165770
+Client 2761698 weight 3522177540: share 1759892309
+Client 2761699 weight 2257786116: share 1128126102
+Client 2761703 weight 2230525700: share 1114505154
+Client 2761704 weight 2762517892: share 1380320536
+Client 3569630 weight 2688368132: share 1343270844
+Client 4080901 weight 5156125956: share 2576311475
+Client 431691 weight 3401607988 (provisional): share 1699648489
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2858936151
+Adjusting max GPU bytes of client 2761701 to 1006349193
+Adjusting max GPU bytes of client 2761698 to 1583903078
+Adjusting max GPU bytes of client 2761699 to 1015313492
+Adjusting max GPU bytes of client 2761703 to 1003054639
+Adjusting max GPU bytes of client 2761704 to 1242288482
+Adjusting max GPU bytes of client 3569630 to 1208943760
+Adjusting max GPU bytes of client 4080901 to 2318680327
+Adjusting max GPU bytes of client 431691 to 1529683640
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 8 of 9 reported, provisional weight 3401607988
+Client 2464509 weight 6357510660: share 3176595724
+Client 2761701 weight 2237851908: share 1118165770
+Client 2761698 weight 3522177540: share 1759892309
+Client 2761699 weight 2257786116: share 1128126102
+Client 2761703 weight 2230525700: share 1114505154
+Client 2761704 weight 2762517892: share 1380320536
+Client 3569630 weight 2688368132: share 1343270844
+Client 4080901 weight 5156125956: share 2576311475
+Client 431691 weight 3401607988 (provisional): share 1699648489
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2858936151
+Adjusting max GPU bytes of client 2761701 to 1006349193
+Adjusting max GPU bytes of client 2761698 to 1583903078
+Adjusting max GPU bytes of client 2761699 to 1015313492
+Adjusting max GPU bytes of client 2761703 to 1003054639
+Adjusting max GPU bytes of client 2761704 to 1242288482
+Adjusting max GPU bytes of client 3569630 to 1208943760
+Adjusting max GPU bytes of client 4080901 to 2318680327
+Adjusting max GPU bytes of client 431691 to 1529683640
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2858936151 to client 2464509
+Sending max GPU bytes 1006349193 to client 2761701
+Sending max GPU bytes 1583903078 to client 2761698
+Sending max GPU bytes 1015313492 to client 2761699
+Sending max GPU bytes 1003054639 to client 2761703
+Sending max GPU bytes 1242288482 to client 2761704
+Sending max GPU bytes 1208943760 to client 3569630
+Sending max GPU bytes 2318680327 to client 4080901
+Cut 8 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 431691 not found in GPU compute processes
+Cut clients within their new limits after 0.8 s
+Sending max GPU bytes 1529683640 to client 431691
+PID 431691 not found in GPU compute processes
+PID 431691 not found in GPU compute processes
+GPU memory usage decreased below threshold: 4700766208 bytes
+Start training ...
+PID 431691 not found in GPU compute processes
+PID 431691 not found in GPU compute processes
+PID 431691 not found in GPU compute processes
+PID 431691 not found in GPU compute processes
+PID 431691 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 1610626704 from client 431691
+Recv ACTIVATION_MEMORY 1611368708 (floor + saved activations) from client 431691
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 9 of 9 reported, provisional weight 3202692512
+Client 2464509 weight 6357510660: share 3373890358
+Client 2761701 weight 2237851908: share 1187613734
+Client 2761698 weight 3522177540: share 1869197156
+Client 2761699 weight 2257786116: share 1198192691
+Client 2761703 weight 2230525700: share 1183725762
+Client 2761704 weight 2762517892: share 1466050626
+Client 3569630 weight 2688368132: share 1426699821
+Client 4080901 weight 5156125956: share 2736323158
+Client 431691 weight 1611368708: share 855143096
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3036501323
+Adjusting max GPU bytes of client 2761701 to 1068852361
+Adjusting max GPU bytes of client 2761698 to 1682277440
+Adjusting max GPU bytes of client 2761699 to 1078373422
+Adjusting max GPU bytes of client 2761703 to 1065353186
+Adjusting max GPU bytes of client 2761704 to 1319445563
+Adjusting max GPU bytes of client 3569630 to 1284029839
+Adjusting max GPU bytes of client 4080901 to 2462690843
+Adjusting max GPU bytes of client 431691 to 769628786
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 769628786 to client 431691
+Cut 1 client(s); waiting for them to shrink before sending 8 other limit(s)
+Cut clients within their new limits after 0.7 s
+Sending max GPU bytes 3036501323 to client 2464509
+Sending max GPU bytes 1068852361 to client 2761701
+Sending max GPU bytes 1682277440 to client 2761698
+Sending max GPU bytes 1078373422 to client 2761699
+Sending max GPU bytes 1065353186 to client 2761703
+Sending max GPU bytes 1319445563 to client 2761704
+Sending max GPU bytes 1284029839 to client 3569630
+Sending max GPU bytes 2462690843 to client 4080901
+Recv ACTIVATION_MEMORY 1693305604 (floor + saved activations) from client 431691
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 9 of 9 reported, provisional weight 3211796612
+Client 2464509 weight 6357510660: share 3364326791
+Client 2761701 weight 2237851908: share 1184247346
+Client 2761698 weight 3522177540: share 1863898764
+Client 2761699 weight 2257786116: share 1194796316
+Client 2761703 weight 2230525700: share 1180370395
+Client 2761704 weight 2762517892: share 1461894986
+Client 3569630 weight 2688368132: share 1422655724
+Client 4080901 weight 5156125956: share 2728566827
+Client 431691 weight 1693305604: share 896079254
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3027894112
+Adjusting max GPU bytes of client 2761701 to 1065822612
+Adjusting max GPU bytes of client 2761698 to 1677508887
+Adjusting max GPU bytes of client 2761699 to 1075316685
+Adjusting max GPU bytes of client 2761703 to 1062333356
+Adjusting max GPU bytes of client 2761704 to 1315705487
+Adjusting max GPU bytes of client 3569630 to 1280390151
+Adjusting max GPU bytes of client 4080901 to 2455710145
+Adjusting max GPU bytes of client 431691 to 806471328
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3027894112 to client 2464509
+Sending max GPU bytes 1065822612 to client 2761701
+Sending max GPU bytes 1677508887 to client 2761698
+Sending max GPU bytes 1075316685 to client 2761699
+Sending max GPU bytes 1062333356 to client 2761703
+Sending max GPU bytes 1315705487 to client 2761704
+Sending max GPU bytes 1280390151 to client 3569630
+Sending max GPU bytes 2455710145 to client 4080901
+Cut 8 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 806471328 to client 431691
+Client 2761701 (127.0.0.1:57704) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 8 of 8 reported, provisional weight 3333539700
+Client 2464509 weight 6357510660: share 3646641755
+Client 2761698 weight 3522177540: share 2020306433
+Client 2761699 weight 2257786116: share 1295056755
+Client 2761703 weight 2230525700: share 1279420293
+Client 2761704 weight 2762517892: share 1584568809
+Client 3569630 weight 2688368132: share 1542036814
+Client 4080901 weight 5156125956: share 2957532470
+Client 431691 weight 1693305604: share 971273074
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3281977580
+Adjusting max GPU bytes of client 2761698 to 1818275790
+Adjusting max GPU bytes of client 2761699 to 1165551079
+Adjusting max GPU bytes of client 2761703 to 1151478264
+Adjusting max GPU bytes of client 2761704 to 1426111928
+Adjusting max GPU bytes of client 3569630 to 1387833133
+Adjusting max GPU bytes of client 4080901 to 2661779223
+Adjusting max GPU bytes of client 431691 to 874145766
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3281977580 to client 2464509
+Sending max GPU bytes 1818275790 to client 2761698
+Sending max GPU bytes 1165551079 to client 2761699
+Sending max GPU bytes 1151478264 to client 2761703
+Sending max GPU bytes 1426111928 to client 2761704
+Sending max GPU bytes 1387833133 to client 3569630
+Sending max GPU bytes 2661779223 to client 4080901
+Sending max GPU bytes 874145766 to client 431691
+Client 2761701 removed.
+Client 2761703 (127.0.0.1:46398) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 7 of 7 reported, provisional weight 3491113129
+Client 2464509 weight 6357510660: share 3979483944
+Client 2761698 weight 3522177540: share 2204707112
+Client 2761699 weight 2257786116: share 1413261271
+Client 2761704 weight 2762517892: share 1729198138
+Client 3569630 weight 2688368132: share 1682784094
+Client 4080901 weight 5156125956: share 3227477161
+Client 431691 weight 1693305604: share 1059924682
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3581535550
+Adjusting max GPU bytes of client 2761698 to 1984236401
+Adjusting max GPU bytes of client 2761699 to 1271935144
+Adjusting max GPU bytes of client 2761704 to 1556278324
+Adjusting max GPU bytes of client 3569630 to 1514505685
+Adjusting max GPU bytes of client 4080901 to 2904729445
+Adjusting max GPU bytes of client 431691 to 953932214
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3581535550 to client 2464509
+Sending max GPU bytes 1984236401 to client 2761698
+Sending max GPU bytes 1271935144 to client 2761699
+Sending max GPU bytes 1556278324 to client 2761704
+Sending max GPU bytes 1514505685 to client 3569630
+Sending max GPU bytes 2904729445 to client 4080901
+Sending max GPU bytes 953932214 to client 431691
+Client 2761703 removed.
+Client 2761699 (127.0.0.1:46378) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 6 reported, provisional weight 3696667631
+Client 2464509 weight 6357510660: share 4384570565
+Client 2761698 weight 3522177540: share 2429132532
+Client 2761704 weight 2762517892: share 1905219713
+Client 3569630 weight 2688368132: share 1854081009
+Client 4080901 weight 5156125956: share 3556014186
+Client 431691 weight 1693305604: share 1167818397
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3946113509
+Adjusting max GPU bytes of client 2761698 to 2186219279
+Adjusting max GPU bytes of client 2761704 to 1714697742
+Adjusting max GPU bytes of client 3569630 to 1668672908
+Adjusting max GPU bytes of client 4080901 to 3200412768
+Adjusting max GPU bytes of client 431691 to 1051036557
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3946113509 to client 2464509
+Sending max GPU bytes 2186219279 to client 2761698
+Sending max GPU bytes 1714697742 to client 2761704
+Sending max GPU bytes 1668672908 to client 3569630
+Sending max GPU bytes 3200412768 to client 4080901
+Sending max GPU bytes 1051036557 to client 431691
+Client 2761699 removed.
+Recv ACTIVATION_MEMORY 2925475076 (floor + saved activations) from client 2761704
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 6 reported, provisional weight 3723827161
+Client 2464509 weight 6357510660: share 4352591938
+Client 2761698 weight 3522177540: share 2411415786
+Client 2761704 weight 2925475076: share 2002890740
+Client 3569630 weight 2688368132: share 1840558370
+Client 4080901 weight 5156125956: share 3530078591
+Client 431691 weight 1693305604: share 1159300977
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3917332745
+Adjusting max GPU bytes of client 2761698 to 2170274208
+Adjusting max GPU bytes of client 2761704 to 1802601666
+Adjusting max GPU bytes of client 3569630 to 1656502533
+Adjusting max GPU bytes of client 4080901 to 3177070731
+Adjusting max GPU bytes of client 431691 to 1043370880
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3917332745 to client 2464509
+Sending max GPU bytes 2170274208 to client 2761698
+Sending max GPU bytes 1656502533 to client 3569630
+Sending max GPU bytes 3177070731 to client 4080901
+Sending max GPU bytes 1043370880 to client 431691
+Cut 5 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 1802601666 to client 2761704
+Recv ACTIVATION_MEMORY 3767547908 (floor + saved activations) from client 2761698
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 6 reported, provisional weight 3764722223
+Client 2464509 weight 6357510660: share 4305311023
+Client 2761698 weight 3767547908: share 2551386290
+Client 2761704 weight 2925475076: share 1981133932
+Client 3569630 weight 2688368132: share 1820564930
+Client 4080901 weight 5156125956: share 3491732393
+Client 431691 weight 1693305604: share 1146707834
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3874779920
+Adjusting max GPU bytes of client 2761698 to 2296247661
+Adjusting max GPU bytes of client 2761704 to 1783020539
+Adjusting max GPU bytes of client 3569630 to 1638508437
+Adjusting max GPU bytes of client 4080901 to 3142559154
+Adjusting max GPU bytes of client 431691 to 1032037051
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3874779920 to client 2464509
+Sending max GPU bytes 1783020539 to client 2761704
+Sending max GPU bytes 1638508437 to client 3569630
+Sending max GPU bytes 3142559154 to client 4080901
+Sending max GPU bytes 1032037051 to client 431691
+Cut 5 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 2296247661 to client 2761698
+Recv ACTIVATION_MEMORY 5460410884 (floor + saved activations) from client 4080901
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 6 reported, provisional weight 3815436377
+Client 2464509 weight 6357510660: share 4248085535
+Client 2761698 weight 3767547908: share 2517473682
+Client 2761704 weight 2925475076: share 1954801025
+Client 3569630 weight 2688368132: share 1796366280
+Client 4080901 weight 5460410884: share 3648643900
+Client 431691 weight 1693305604: share 1131465982
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3823276981
+Adjusting max GPU bytes of client 2761698 to 2265726314
+Adjusting max GPU bytes of client 2761704 to 1759320922
+Adjusting max GPU bytes of client 3569630 to 1616729652
+Adjusting max GPU bytes of client 4080901 to 3283779510
+Adjusting max GPU bytes of client 431691 to 1018319384
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3823276981 to client 2464509
+Sending max GPU bytes 2265726314 to client 2761698
+Sending max GPU bytes 1759320922 to client 2761704
+Sending max GPU bytes 1616729652 to client 3569630
+Sending max GPU bytes 1018319384 to client 431691
+Cut 5 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 3283779510 to client 4080901
+Connection established with 127.0.0.1:37092
+Registered client pid 678063, model 'inceptionv4_32', model size 0 bytes
+Adding client 678063
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 7 reported, provisional weight 3815436377
+Client 2464509 weight 6357510660: share 3641216173
+Client 2761698 weight 3767547908: share 2157834584
+Client 2761704 weight 2925475076: share 1675543735
+Client 3569630 weight 2688368132: share 1539742526
+Client 4080901 weight 5460410884: share 3127409057
+Client 431691 weight 1693305604: share 969827985
+Client 678063 weight 3815436377 (provisional): share 2185262343
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3277094555
+Adjusting max GPU bytes of client 2761698 to 1942051126
+Adjusting max GPU bytes of client 2761704 to 1507989362
+Adjusting max GPU bytes of client 3569630 to 1385768273
+Adjusting max GPU bytes of client 4080901 to 2814668151
+Adjusting max GPU bytes of client 431691 to 872845186
+Adjusting max GPU bytes of client 678063 to 1966736109
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 7 reported, provisional weight 3815436377
+Client 2464509 weight 6357510660: share 3641216173
+Client 2761698 weight 3767547908: share 2157834584
+Client 2761704 weight 2925475076: share 1675543735
+Client 3569630 weight 2688368132: share 1539742526
+Client 4080901 weight 5460410884: share 3127409057
+Client 431691 weight 1693305604: share 969827985
+Client 678063 weight 3815436377 (provisional): share 2185262343
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3277094555
+Adjusting max GPU bytes of client 2761698 to 1942051126
+Adjusting max GPU bytes of client 2761704 to 1507989362
+Adjusting max GPU bytes of client 3569630 to 1385768273
+Adjusting max GPU bytes of client 4080901 to 2814668151
+Adjusting max GPU bytes of client 431691 to 872845186
+Adjusting max GPU bytes of client 678063 to 1966736109
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3277094555 to client 2464509
+Sending max GPU bytes 1942051126 to client 2761698
+Sending max GPU bytes 1507989362 to client 2761704
+Sending max GPU bytes 1385768273 to client 3569630
+Sending max GPU bytes 2814668151 to client 4080901
+Sending max GPU bytes 872845186 to client 431691
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 678063 not found in GPU compute processes
+Cut clients within their new limits after 0.7 s
+Sending max GPU bytes 1966736109 to client 678063
+PID 678063 not found in GPU compute processes
+PID 678063 not found in GPU compute processes
+GPU memory usage decreased below threshold: 7056916480 bytes
+Start training ...
+PID 678063 not found in GPU compute processes
+PID 678063 not found in GPU compute processes
+PID 678063 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 4874219024 from client 678063
+Recv ACTIVATION_MEMORY 2948450564 (floor + saved activations) from client 678063
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 7 of 7 reported, provisional weight 3691581261
+Client 2464509 weight 6357510660: share 3763381505
+Client 2761698 weight 3767547908: share 2230231434
+Client 2761704 weight 2925475076: share 1731759392
+Client 3569630 weight 2688368132: share 1591401957
+Client 4080901 weight 5460410884: share 3232335804
+Client 431691 weight 1693305604: share 1002366387
+Client 678063 weight 2948450564: share 1745359924
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3387043354
+Adjusting max GPU bytes of client 2761698 to 2007208291
+Adjusting max GPU bytes of client 2761704 to 1558583453
+Adjusting max GPU bytes of client 3569630 to 1432261761
+Adjusting max GPU bytes of client 4080901 to 2909102224
+Adjusting max GPU bytes of client 431691 to 902129749
+Adjusting max GPU bytes of client 678063 to 1570823931
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 1570823931 to client 678063
+Cut 1 client(s); waiting for them to shrink before sending 6 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 3387043354 to client 2464509
+Sending max GPU bytes 2007208291 to client 2761698
+Sending max GPU bytes 1558583453 to client 2761704
+Sending max GPU bytes 1432261761 to client 3569630
+Sending max GPU bytes 2909102224 to client 4080901
+Sending max GPU bytes 902129749 to client 431691
+Connection established with 127.0.0.1:47430
+Registered client pid 796010, model 'googlenet_64', model size 0 bytes
+Adding client 796010
+Client added. Total clients: 8
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 7 of 8 reported, provisional weight 3691581261
+Client 2464509 weight 6357510660: share 3292958817
+Client 2761698 weight 3767547908: share 1951452505
+Client 2761704 weight 2925475076: share 1515289468
+Client 3569630 weight 2688368132: share 1392476712
+Client 4080901 weight 5460410884: share 2828293828
+Client 431691 weight 1693305604: share 877070589
+Client 678063 weight 2948450564: share 1527189933
+Client 796010 weight 3691581261 (provisional): share 1912104550
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2963662935
+Adjusting max GPU bytes of client 2761698 to 1756307254
+Adjusting max GPU bytes of client 2761704 to 1363760521
+Adjusting max GPU bytes of client 3569630 to 1253229041
+Adjusting max GPU bytes of client 4080901 to 2545464446
+Adjusting max GPU bytes of client 431691 to 789363530
+Adjusting max GPU bytes of client 678063 to 1374470940
+Adjusting max GPU bytes of client 796010 to 1720894095
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 7 of 8 reported, provisional weight 3691581261
+Client 2464509 weight 6357510660: share 3292958817
+Client 2761698 weight 3767547908: share 1951452505
+Client 2761704 weight 2925475076: share 1515289468
+Client 3569630 weight 2688368132: share 1392476712
+Client 4080901 weight 5460410884: share 2828293828
+Client 431691 weight 1693305604: share 877070589
+Client 678063 weight 2948450564: share 1527189933
+Client 796010 weight 3691581261 (provisional): share 1912104550
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 2963662935
+Adjusting max GPU bytes of client 2761698 to 1756307254
+Adjusting max GPU bytes of client 2761704 to 1363760521
+Adjusting max GPU bytes of client 3569630 to 1253229041
+Adjusting max GPU bytes of client 4080901 to 2545464446
+Adjusting max GPU bytes of client 431691 to 789363530
+Adjusting max GPU bytes of client 678063 to 1374470940
+Adjusting max GPU bytes of client 796010 to 1720894095
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2963662935 to client 2464509
+Sending max GPU bytes 1756307254 to client 2761698
+Sending max GPU bytes 1363760521 to client 2761704
+Sending max GPU bytes 1253229041 to client 3569630
+Sending max GPU bytes 2545464446 to client 4080901
+Sending max GPU bytes 789363530 to client 431691
+Sending max GPU bytes 1374470940 to client 678063
+Cut 7 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 1720894095 to client 796010
+PID 796010 not found in GPU compute processes
+PID 796010 not found in GPU compute processes
+GPU memory usage decreased below threshold: 3201302528 bytes
+Start training ...
+PID 796010 not found in GPU compute processes
+PID 796010 not found in GPU compute processes
+PID 796010 not found in GPU compute processes
+PID 796010 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 1700419472 from client 796010
+Recv ACTIVATION_MEMORY 986597380 (floor + saved activations) from client 796010
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 8 of 8 reported, provisional weight 3353458276
+Client 2464509 weight 6357510660: share 3624981754
+Client 2761698 weight 3767547908: share 2148213845
+Client 2761704 weight 2925475076: share 1668073298
+Client 3569630 weight 2688368132: share 1532877560
+Client 4080901 weight 5460410884: share 3113465455
+Client 431691 weight 1693305604: share 965503991
+Client 678063 weight 2948450564: share 1681173665
+Client 796010 weight 986597380: share 562546835
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3262483578
+Adjusting max GPU bytes of client 2761698 to 1933392461
+Adjusting max GPU bytes of client 2761704 to 1501265968
+Adjusting max GPU bytes of client 3569630 to 1379589804
+Adjusting max GPU bytes of client 4080901 to 2802118910
+Adjusting max GPU bytes of client 431691 to 868953592
+Adjusting max GPU bytes of client 678063 to 1513056298
+Adjusting max GPU bytes of client 796010 to 506292152
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 506292152 to client 796010
+Cut 1 client(s); waiting for them to shrink before sending 7 other limit(s)
+Cut clients within their new limits after 0.7 s
+Sending max GPU bytes 3262483578 to client 2464509
+Sending max GPU bytes 1933392461 to client 2761698
+Sending max GPU bytes 1501265968 to client 2761704
+Sending max GPU bytes 1379589804 to client 3569630
+Sending max GPU bytes 2802118910 to client 4080901
+Sending max GPU bytes 868953592 to client 431691
+Sending max GPU bytes 1513056298 to client 678063
+Recv ACTIVATION_MEMORY 1036770820 (floor + saved activations) from client 796010
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 8 of 8 reported, provisional weight 3359729956
+Client 2464509 weight 6357510660: share 3618214922
+Client 2761698 weight 3767547908: share 2144203729
+Client 2761704 weight 2925475076: share 1664959469
+Client 3569630 weight 2688368132: share 1530016104
+Client 4080901 weight 5460410884: share 3107653483
+Client 431691 weight 1693305604: share 963701664
+Client 678063 weight 2948450564: share 1678035382
+Client 796010 weight 1036770820: share 590051650
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3256393430
+Adjusting max GPU bytes of client 2761698 to 1929783356
+Adjusting max GPU bytes of client 2761704 to 1498463522
+Adjusting max GPU bytes of client 3569630 to 1377014494
+Adjusting max GPU bytes of client 4080901 to 2796888134
+Adjusting max GPU bytes of client 431691 to 867331498
+Adjusting max GPU bytes of client 678063 to 1510231844
+Adjusting max GPU bytes of client 796010 to 531046485
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3256393430 to client 2464509
+Sending max GPU bytes 1929783356 to client 2761698
+Sending max GPU bytes 1498463522 to client 2761704
+Sending max GPU bytes 1377014494 to client 3569630
+Sending max GPU bytes 2796888134 to client 4080901
+Sending max GPU bytes 867331498 to client 431691
+Sending max GPU bytes 1510231844 to client 678063
+Cut 7 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 531046485 to client 796010
+Client 3569630 (127.0.0.1:57384) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 7 of 7 reported, provisional weight 3455638788
+Client 2464509 weight 6357510660: share 4020335890
+Client 2761698 weight 3767547908: share 2382506123
+Client 2761704 weight 2925475076: share 1849999642
+Client 4080901 weight 5460410884: share 3453031701
+Client 431691 weight 1693305604: share 1070805486
+Client 678063 weight 2948450564: share 1864528784
+Client 796010 weight 1036770820: share 655628777
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3618302301
+Adjusting max GPU bytes of client 2761698 to 2144255510
+Adjusting max GPU bytes of client 2761704 to 1664999678
+Adjusting max GPU bytes of client 4080901 to 3107728531
+Adjusting max GPU bytes of client 431691 to 963724937
+Adjusting max GPU bytes of client 678063 to 1678075906
+Adjusting max GPU bytes of client 796010 to 590065899
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3618302301 to client 2464509
+Sending max GPU bytes 2144255510 to client 2761698
+Sending max GPU bytes 1664999678 to client 2761704
+Sending max GPU bytes 3107728531 to client 4080901
+Sending max GPU bytes 963724937 to client 431691
+Sending max GPU bytes 1678075906 to client 678063
+Sending max GPU bytes 590065899 to client 796010
+Client 3569630 removed.
+Client 431691 (127.0.0.1:57044) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 6 of 6 reported, provisional weight 3749360985
+Client 2464509 weight 6357510660: share 4322950003
+Client 2761698 weight 3767547908: share 2561839391
+Client 2761704 weight 2925475076: share 1989250693
+Client 4080901 weight 5460410884: share 3712944344
+Client 678063 weight 2948450564: share 2004873457
+Client 796010 weight 1036770820: share 704978514
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 3890655003
+Adjusting max GPU bytes of client 2761698 to 2305655452
+Adjusting max GPU bytes of client 2761704 to 1790325624
+Adjusting max GPU bytes of client 4080901 to 3341649910
+Adjusting max GPU bytes of client 678063 to 1804386111
+Adjusting max GPU bytes of client 796010 to 634480663
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3890655003 to client 2464509
+Sending max GPU bytes 2305655452 to client 2761698
+Sending max GPU bytes 1790325624 to client 2761704
+Sending max GPU bytes 3341649910 to client 4080901
+Sending max GPU bytes 1804386111 to client 678063
+Sending max GPU bytes 634480663 to client 796010
+Client 431691 removed.
+Client 796010 (127.0.0.1:47430) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 5 reported, provisional weight 4291879018
+Client 2464509 weight 6357510660: share 4531805304
+Client 2761698 weight 3767547908: share 2685609904
+Client 2761704 weight 2925475076: share 2085357646
+Client 4080901 weight 5460410884: share 3892328354
+Client 678063 weight 2948450564: share 2101735195
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 4078624774
+Adjusting max GPU bytes of client 2761698 to 2417048913
+Adjusting max GPU bytes of client 2761704 to 1876821882
+Adjusting max GPU bytes of client 4080901 to 3503095519
+Adjusting max GPU bytes of client 678063 to 1891561675
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 4078624774 to client 2464509
+Sending max GPU bytes 2417048913 to client 2761698
+Sending max GPU bytes 1876821882 to client 2761704
+Sending max GPU bytes 3503095519 to client 4080901
+Sending max GPU bytes 1891561675 to client 678063
+Client 796010 removed.
+Recv ACTIVATION_MEMORY 5771230468 (floor + saved activations) from client 4080901
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 5 of 5 reported, provisional weight 4354042935
+Client 2464509 weight 6357510660: share 4467103423
+Client 2761698 weight 3767547908: share 2647266683
+Client 2761704 weight 2925475076: share 2055584398
+Client 4080901 weight 5771230468: share 4055153779
+Client 678063 weight 2948450564: share 2071728120
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 4020393081
+Adjusting max GPU bytes of client 2761698 to 2382540015
+Adjusting max GPU bytes of client 2761704 to 1850025959
+Adjusting max GPU bytes of client 4080901 to 3649638401
+Adjusting max GPU bytes of client 678063 to 1864555308
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 4020393081 to client 2464509
+Sending max GPU bytes 2382540015 to client 2761698
+Sending max GPU bytes 1850025959 to client 2761704
+Sending max GPU bytes 1864555308 to client 678063
+Cut 4 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 3649638401 to client 4080901
+Client 2761704 (127.0.0.1:46402) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 4 of 4 reported, provisional weight 4711184900
+Client 2464509 weight 6357510660: share 5160580754
+Client 2761698 weight 3767547908: share 3058230849
+Client 4080901 weight 5771230468: share 4684679661
+Client 678063 weight 2948450564: share 2393345139
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 4644522679
+Adjusting max GPU bytes of client 2761698 to 2752407764
+Adjusting max GPU bytes of client 4080901 to 4216211695
+Adjusting max GPU bytes of client 678063 to 2154010625
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 4644522679 to client 2464509
+Sending max GPU bytes 2752407764 to client 2761698
+Sending max GPU bytes 4216211695 to client 4080901
+Sending max GPU bytes 2154010625 to client 678063
+Client 2761704 removed.
+Client 2761698 (127.0.0.1:46340) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 3 of 3 reported, provisional weight 5025730564
+Client 2464509 weight 6357510660: share 6450126952
+Client 4080901 weight 5771230468: share 5855305823
+Client 678063 weight 2948450564: share 2991403627
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 5805114257
+Adjusting max GPU bytes of client 4080901 to 5269775241
+Adjusting max GPU bytes of client 678063 to 2692263265
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 5805114257 to client 2464509
+Sending max GPU bytes 5269775241 to client 4080901
+Sending max GPU bytes 2692263265 to client 678063
+Client 2761698 removed.
+Recv ACTIVATION_MEMORY 3155795204 (floor + saved activations) from client 678063
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 3 of 3 reported, provisional weight 5094845444
+Client 2464509 weight 6357510660: share 6362626800
+Client 4080901 weight 5771230468: share 5775874805
+Client 678063 weight 3155795204: share 3158334797
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 5726364120
+Adjusting max GPU bytes of client 4080901 to 5198287325
+Adjusting max GPU bytes of client 678063 to 2842501318
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 5726364120 to client 2464509
+Sending max GPU bytes 5198287325 to client 4080901
+Cut 2 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 2842501318 to client 678063
+Recv ACTIVATION_MEMORY 6345643012 (floor + saved activations) from client 4080901
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 3 of 3 reported, provisional weight 5286316292
+Client 2464509 weight 6357510660: share 6132171890
+Client 4080901 weight 6345643012: share 6120724884
+Client 678063 weight 3155795204: share 3043939629
+Use solver mode: 0
+Adjusting max GPU bytes of client 2464509 to 5518954701
+Adjusting max GPU bytes of client 4080901 to 5508652396
+Adjusting max GPU bytes of client 678063 to 2739545666
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 5518954701 to client 2464509
+Sending max GPU bytes 2739545666 to client 678063
+Cut 2 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 5508652396 to client 4080901
+Client 2464509 (127.0.0.1:49836) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 2 of 2 reported, provisional weight 4750719108
+Client 4080901 weight 6345643012: share 10216165260
+Client 678063 weight 3155795204: share 5080671143
+Use solver mode: 0
+Adjusting max GPU bytes of client 4080901 to 9194548734
+Adjusting max GPU bytes of client 678063 to 4572604028
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 9194548734 to client 4080901
+Sending max GPU bytes 4572604028 to client 678063
+Client 2464509 removed.
+Recv ACTIVATION_MEMORY 3422723332 (floor + saved activations) from client 678063
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 2 of 2 reported, provisional weight 4884183172
+Client 4080901 weight 6345643012: share 9937000682
+Client 678063 weight 3422723332: share 5359835721
+Use solver mode: 0
+Adjusting max GPU bytes of client 4080901 to 8943300614
+Adjusting max GPU bytes of client 678063 to 4823852149
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 8943300614 to client 4080901
+Cut 1 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 4823852149 to client 678063
+Recv ACTIVATION_MEMORY 6740218884 (floor + saved activations) from client 4080901
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 2 of 2 reported, provisional weight 5081471108
+Client 4080901 weight 6740218884: share 10145096115
+Client 678063 weight 3422723332: share 5151740288
+Use solver mode: 0
+Adjusting max GPU bytes of client 4080901 to 9130586503
+Adjusting max GPU bytes of client 678063 to 4636566260
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 4636566260 to client 678063
+Cut 1 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 9130586503 to client 4080901
+Client 678063 (127.0.0.1:37092) disconnected
+Adjusting max GPU bytes...
+Memory for jobs without a budget: 15296836403; 1 of 1 reported, provisional weight 6740218884
+Client 4080901 weight 6740218884: share 15296836403
+Use solver mode: 0
+Adjusting max GPU bytes of client 4080901 to 13767152763
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 13767152763 to client 4080901
+Client 678063 removed.
+Client 4080901 (127.0.0.1:37538) disconnected
+Adjusting max GPU bytes...
+Signaling running clients to adjust memory usage...
+Client 4080901 removed.

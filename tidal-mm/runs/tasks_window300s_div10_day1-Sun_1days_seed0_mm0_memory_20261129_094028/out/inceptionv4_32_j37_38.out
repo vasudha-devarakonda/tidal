@@ -1,0 +1,84 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+This should be called once
+Torch set rank to 0
+Connecting to orchestrator at 127.0.0.1:12402 (pid 3629508, model 'inceptionv4_32', 0 bytes)
+mm: connected to orchestrator at 127.0.0.1:12402 (pid 3629508)
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: Not set
+CUDA_VISIBLE_DEVICES: 2
+Training GPU: NVIDIA A16
+============================================================
+Model: inceptionv4
+Parameters: 41.3M
+Model parameters use 157.91 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-29 10:28:14
+Emptying cache ...
+reporting floor 546 MiB (non-offloadable 490 MiB + headroom 56 MiB) + saved activations 2269 MiB to the orchestrator
+offload_boundary is adjusted to 86 (non-offloadable memory stable at 490 MiB, headroom 56 MiB)
+Current memory usage: 1866465280 GPU mem limit: 1966736109 
+Current memory usage: 1866465280 marginal GPU mem limit: 1609147725 
+Epoch [1/2], Iteration [50/500], Loss: 4.6763, LR: 0.0100
+Epoch [1/2], Iteration [100/500], Loss: 4.5772, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 4.5013, LR: 0.0300
+Epoch [1/2], Iteration [200/500], Loss: 4.7298, LR: 0.0400
+Epoch [1/2], Iteration [250/500], Loss: 4.2443, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 4.5453, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 4.4050, LR: 0.0700
+memory limit changed to 2294525460: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+memory limit changed to 1966736109: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 86 (non-offloadable memory stable at 490 MiB, headroom 56 MiB)
+Current memory usage: 1866465280 GPU mem limit: 1966736109 
+Current memory usage: 1866465280 marginal GPU mem limit: 1609147725 
+Epoch [1/2], Iteration [400/500], Loss: 4.5904, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 4.5971, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.5270, LR: 0.1000
+Epoch 1 completed | Average loss: 4.5208 | Train acc: 2.34% | Time: 6349.57s
+Epoch 1 memory | avg after fwd: 1.57 GB | avg after bwd: 0.48 GB | avg peak: 1.58 GB
+Epoch [2/2], Iteration [50/500], Loss: 4.3118, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 3.9016, LR: 0.1000
+memory limit changed to 2294525460: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+memory limit changed to 1966736109: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 86 (non-offloadable memory stable at 490 MiB, headroom 56 MiB)
+Current memory usage: 2013265920 GPU mem limit: 1966736109 
+Current memory usage: 2013265920 marginal GPU mem limit: 1609147725 
+Epoch [2/2], Iteration [150/500], Loss: 4.2149, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 4.2404, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.3701, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 4.3059, LR: 0.1000
+memory limit changed to 2294525460: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 70 (non-offloadable memory stable at 490 MiB, headroom 56 MiB)
+Current memory usage: 2327838720 GPU mem limit: 2294525460 
+Current memory usage: 2327838720 marginal GPU mem limit: 1877339012 
+Epoch [2/2], Iteration [350/500], Loss: 4.5486, LR: 0.1000
+memory limit changed to 2753430553: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+reporting floor 546 MiB (non-offloadable 490 MiB + headroom 56 MiB) + saved activations 2500 MiB to the orchestrator
+offload_boundary is adjusted to 50 (non-offloadable memory stable at 490 MiB, headroom 56 MiB)
+Current memory usage: 2789212160 GPU mem limit: 2753430553 
+Current memory usage: 2789212160 marginal GPU mem limit: 2252806816 
+Epoch [2/2], Iteration [400/500], Loss: 4.0059, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 4.4728, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 3.9508, LR: 0.1000
+Epoch 2 completed | Average loss: 4.2371 | Train acc: 4.12% | Time: 5761.52s
+Epoch 2 memory | avg after fwd: 1.78 GB | avg after bwd: 0.48 GB | avg peak: 1.79 GB
+============================================================
+TRAINING COMPLETED
+Model: inceptionv4
+Training started:  2026-11-29 10:28:14
+Training finished: 2026-11-29 13:50:05
+Total training time: 12111.10 seconds
+Peak GPU memory: 2.28 GB
+============================================================

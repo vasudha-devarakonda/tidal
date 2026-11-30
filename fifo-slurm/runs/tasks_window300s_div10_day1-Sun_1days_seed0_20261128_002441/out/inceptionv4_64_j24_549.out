@@ -1,0 +1,50 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: 549
+CUDA_VISIBLE_DEVICES: 1
+Training GPU: NVIDIA A16
+============================================================
+Model: inceptionv4
+Parameters: 41.3M
+Model parameters use 161.62 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 64
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-28 01:21:34
+Epoch [1/2], Iteration [50/500], Loss: 4.9047, LR: 0.0100
+Epoch [1/2], Iteration [100/500], Loss: 4.5987, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 4.4649, LR: 0.0300
+Epoch [1/2], Iteration [200/500], Loss: 4.3822, LR: 0.0400
+Epoch [1/2], Iteration [250/500], Loss: 4.2707, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 4.3543, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 4.2252, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 4.2416, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 4.1721, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.0213, LR: 0.1000
+Epoch 1 completed | Average loss: 4.3774 | Train acc: 3.50% | Time: 4649.25s
+Epoch 1 memory | avg after fwd: 5.71 GB | avg after bwd: 0.51 GB | avg peak: 5.73 GB
+Epoch [2/2], Iteration [50/500], Loss: 4.1499, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 3.9722, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 4.1403, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 4.0317, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.0715, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 4.0612, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 4.0928, LR: 0.1000
+Epoch [2/2], Iteration [400/500], Loss: 3.9664, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 3.8875, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 3.9664, LR: 0.1000
+Epoch 2 completed | Average loss: 4.0265 | Train acc: 6.88% | Time: 4748.29s
+Epoch 2 memory | avg after fwd: 5.71 GB | avg after bwd: 0.51 GB | avg peak: 5.73 GB
+============================================================
+TRAINING COMPLETED
+Model: inceptionv4
+Training started:  2026-11-28 01:21:34
+Training finished: 2026-11-28 03:58:12
+Total training time: 9397.54 seconds
+Peak GPU memory: 5.73 GB
+============================================================

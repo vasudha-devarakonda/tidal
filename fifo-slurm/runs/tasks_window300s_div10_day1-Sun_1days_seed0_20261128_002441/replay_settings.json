@@ -1,0 +1,11 @@
+{
+  "schedule": "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/schedules/tasks_window300s_div10_day1-Sun_1days_seed0",
+  "max_windows": 10,
+  "speedup": 1.0,
+  "poll": 60,
+  "mem": "8G",
+  "time": "24:00:00",
+  "python": "/home/tiendat.ng.cs/anaconda3/envs/pytorch_mm/bin/python",
+  "windows": 10,
+  "jobs": 86
+}

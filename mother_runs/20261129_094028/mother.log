@@ -1,0 +1,15 @@
+[2026-11-29 09:40:28] session /home/tiendat.ng.cs/tidal/mother_runs/20261129_094028 | WINDOWS=10 MM_MODES='0 1' PY=/home/tiendat.ng.cs/anaconda3/envs/pytorch_mm/bin/python | pid 3192334
+[2026-11-29 09:40:28] step 1: FIFO skipped (commented out)
+[2026-11-29 09:40:28] step 2: mm -mode 0 (memory-aware admission), 10 windows
+[2026-11-29 16:14:10] step 2 (-mode 0) exited 0 | run /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261129_094028
+[2026-11-29 16:14:10] step 2: mm -mode 1 (memory-aware admission), 10 windows
+[2026-11-29 23:11:43] step 2 (-mode 1) exited 0 | run /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261129_161410
+[2026-11-29 23:11:43] step 3: analysis
+[2026-11-29 23:11:43] analysis of /home/tiendat.ng.cs/tidal/mother_runs/20261129_094028
+[2026-11-29 23:11:45]   analyzed mm0: /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261129_094028/analysis/
+[2026-11-29 23:11:47]   analyzed mm1: /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261129_161410/analysis/
+[2026-11-29 23:11:47]   no FIFO run in runs.txt: the notebook compares with the newest FIFO run in fifo-slurm/runs/
+[2026-11-29 23:11:47]   nbconvert not available: open analysis/compare_fifo_mm.ipynb with COMPARE_RUNS=/home/tiendat.ng.cs/tidal/mother_runs/20261129_094028/runs.txt
+[2026-11-29 23:11:47] analysis done: 2 run(s) analyzed, 0 failure(s)
+[2026-11-29 23:11:47] step 3 exited 0
+[2026-11-29 23:11:47] done

@@ -1,0 +1,2 @@
+mm0 /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261129_094028
+mm1 /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261129_161410
