@@ -24,6 +24,8 @@
 #                     its job types (tidal-mm/measure_floors.py).
 #   WINDOWS=10        windows per replay (window_000 .. window_<WINDOWS-1>)
 #   MM_MODES="0 1"    orchestrator modes to run, in order (0 equal shares, 1 proportional)
+#   PLACEMENT=shards  mm GPU placement (replay_mm.py -placement): shards (least shards in use,
+#                     like Slurm), work (least remaining work), jobs, or round-robin
 #   PY=~/anaconda3/envs/pytorch_mm/bin/python
 #
 # Everything a session writes goes to mother_runs/<start time>/:
@@ -37,6 +39,7 @@ SELF="$TIDAL/mother_script.sh"
 PY="${PY:-$HOME/anaconda3/envs/pytorch_mm/bin/python}"
 WINDOWS="${WINDOWS:-10}"
 MM_MODES="${MM_MODES-0 1}"   # MM_MODES="" runs no mm (FIFO only)
+PLACEMENT="${PLACEMENT:-shards}"
 SCHEDULE="${SCHEDULE:-tasks_window300s_div10_day1-Sun_1days_seed0}"
 # A bare name is a folder in fifo-slurm/workloads/schedules/; anything else is a path.
 [[ "$SCHEDULE" == */* ]] || SCHEDULE="$TIDAL/fifo-slurm/workloads/schedules/$SCHEDULE"
@@ -99,23 +102,23 @@ run_dir_of() { grep -m1 -oP '^run dir: \K\S+' "$1" 2>/dev/null; }
 main() {
   local session="$1"
   cd "$TIDAL" || exit 1
-  log "session $session | SCHEDULE=$SCHEDULE WINDOWS=$WINDOWS MM_MODES='$MM_MODES' PY=$PY | pid $$"
+  log "session $session | SCHEDULE=$SCHEDULE WINDOWS=$WINDOWS PLACEMENT=$PLACEMENT MM_MODES='$MM_MODES' PY=$PY | pid $$"
   : > "$session/runs.txt"
 
   # ---- 1. FIFO ----
-  wait_idle
-  log "step 1: FIFO (Slurm), $WINDOWS windows"
-  ( cd fifo-slurm && env -u USE_MM -u USE_MAESTRO -u PYTORCH_CUDA_ALLOC_CONF \
-      "$PY" -u replay_workload.py "$SCHEDULE" -max-windows "$WINDOWS" -python "$PY" ) > "$session/fifo.log" 2>&1
-  log "step 1 exited $? | run $(run_dir_of "$session/fifo.log")"
-  echo "fifo $(run_dir_of "$session/fifo.log")" >> "$session/runs.txt"
+  # wait_idle
+  # log "step 1: FIFO (Slurm), $WINDOWS windows"
+  # ( cd fifo-slurm && env -u USE_MM -u USE_MAESTRO -u PYTORCH_CUDA_ALLOC_CONF \
+  #     "$PY" -u replay_workload.py "$SCHEDULE" -max-windows "$WINDOWS" -python "$PY" ) > "$session/fifo.log" 2>&1
+  # log "step 1 exited $? | run $(run_dir_of "$session/fifo.log")"
+  # echo "fifo $(run_dir_of "$session/fifo.log")" >> "$session/runs.txt"
 
   # ---- 2. mm, one run per mode ----
   local m
   for m in $MM_MODES; do
     wait_idle
-    log "step 2: mm -mode $m (memory-aware admission), $WINDOWS windows"
-    ( cd tidal-mm && "$PY" -u replay_mm.py "$SCHEDULE" -max-windows "$WINDOWS" -mode "$m" -admission memory ) \
+    log "step 2: mm -mode $m (memory-aware admission, placement $PLACEMENT), $WINDOWS windows"
+    ( cd tidal-mm && "$PY" -u replay_mm.py "$SCHEDULE" -max-windows "$WINDOWS" -mode "$m" -admission memory -placement "$PLACEMENT" ) \
       > "$session/mm$m.log" 2>&1
     log "step 2 (-mode $m) exited $? | run $(run_dir_of "$session/mm$m.log")"
     echo "mm$m $(run_dir_of "$session/mm$m.log")" >> "$session/runs.txt"
@@ -132,8 +135,8 @@ stop() {
   local pid; pid="$(running_pid)" || { echo "mother_script.sh is not running"; }
   if [[ -n "${pid:-}" ]]; then
     # SIGINT first: the replays then cancel their own Slurm / mm jobs and save their CSVs.
-    pkill -INT -u "$(id -u)" -f "replay_workload.py -max-windows" 2>/dev/null
-    pkill -INT -u "$(id -u)" -f "replay_mm.py -max-windows" 2>/dev/null
+    pkill -INT -u "$(id -u)" -f "replay_workload.py .*-max-windows" 2>/dev/null
+    pkill -INT -u "$(id -u)" -f "replay_mm.py .*-max-windows" 2>/dev/null
     sleep 15
     kill -TERM -- "-$pid" 2>/dev/null || kill -TERM "$pid" 2>/dev/null   # its whole process group
     echo "stopped mother_script.sh (pid $pid)"
@@ -160,9 +163,10 @@ case "${1:-start}" in
   --dry-run)
     check_schedule || exit 1
     echo "schedule: $SCHEDULE"
-    echo "1. FIFO:  (cd fifo-slurm && $PY -u replay_workload.py $SCHEDULE -max-windows $WINDOWS -python $PY)"
+    # echo "1. FIFO:  (cd fifo-slurm && $PY -u replay_workload.py $SCHEDULE -max-windows $WINDOWS -python $PY)"
+    echo "1. FIFO:  skipped (commented out in main())"
     for m in $MM_MODES; do
-      echo "2. mm:    (cd tidal-mm && $PY -u replay_mm.py $SCHEDULE -max-windows $WINDOWS -mode $m -admission memory)"
+      echo "2. mm:    (cd tidal-mm && $PY -u replay_mm.py $SCHEDULE -max-windows $WINDOWS -mode $m -admission memory -placement $PLACEMENT)"
     done
     echo "3. analysis:  $TIDAL/final_analysis.sh <session>"
     echo "logs:     $SESSIONS/<start time>/" ;;
@@ -183,3 +187,8 @@ case "${1:-start}" in
     echo "  stop:   $SELF stop" ;;
   *) echo "usage: $0 [start|status|stop|--dry-run]"; exit 1 ;;
 esac
+
+
+# usage in the past
+
+# SCHEDULE=tasks_window300s_div10_day1-Sun_1days_seed0_updated_final PLACEMENT=work ./mother_script.sh
