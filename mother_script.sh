@@ -9,6 +9,9 @@
 #
 # Steps, one after the other, on the same schedule ($SCHEDULE):
 #   1. FIFO:  fifo-slurm/replay_workload.py <schedule> -max-windows $WINDOWS -python <pytorch_mm python>
+#   1b. FIFO static_hook: the same on $STATIC_HOOK_SCHEDULE, the schedule's static_hook version
+#             (fifo-slurm/workloads/make_static_hook_schedule.py): every job trains its
+#             models/*_hooked.py copy (-saved-tensor-hooks), with the shards that copy needs
 #   2. mm:    tidal-mm/replay_mm.py <schedule> -max-windows $WINDOWS -mode M   for each M in $MM_MODES
 #             (memory-aware admission, the default)
 #   3. final_analysis.sh <session>: slurm_analyze_run.py on every run folder, and
@@ -22,6 +25,9 @@
 #                     folder in the same format (window_NNN.json files, as generate_workload.py
 #                     writes them). With mm, tidal-mm/floors.json must have a floor for each of
 #                     its job types (tidal-mm/measure_floors.py).
+#   STATIC_HOOK_SCHEDULE=tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_50pct
+#                     the static_hook schedule for step 1b (a folder name or path, as SCHEDULE),
+#                     independent of SCHEDULE
 #   WINDOWS=10        windows per replay (window_000 .. window_<WINDOWS-1>)
 #   MM_MODES="0 1"    orchestrator modes to run, in order (0 equal shares, 1 proportional)
 #   PLACEMENT=shards  mm GPU placement (replay_mm.py -placement): shards (least shards in use,
@@ -30,7 +36,7 @@
 #
 # Everything a session writes goes to mother_runs/<start time>/:
 #   mother.log                 what ran, when, exit codes, the run folders
-#   fifo.log, mm<M>.log        each replay's console output
+#   fifo.log, fifo_static_hook.log, mm<M>.log   each replay's console output
 #   runs.txt                   step -> run folder (fifo-slurm/runs/..., tidal-mm/runs/...)
 #   compare_fifo_mm.ipynb      the comparison notebook, executed (if possible)
 set -u
@@ -44,6 +50,9 @@ SCHEDULE="${SCHEDULE:-tasks_window300s_div10_day1-Sun_1days_seed0}"
 # A bare name is a folder in fifo-slurm/workloads/schedules/; anything else is a path.
 [[ "$SCHEDULE" == */* ]] || SCHEDULE="$TIDAL/fifo-slurm/workloads/schedules/$SCHEDULE"
 SCHEDULE="$(readlink -f "$SCHEDULE" 2>/dev/null || echo "$SCHEDULE")"
+STATIC_HOOK_SCHEDULE="${STATIC_HOOK_SCHEDULE:-tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_50pct}"
+[[ "$STATIC_HOOK_SCHEDULE" == */* ]] || STATIC_HOOK_SCHEDULE="$TIDAL/fifo-slurm/workloads/schedules/$STATIC_HOOK_SCHEDULE"
+STATIC_HOOK_SCHEDULE="$(readlink -f "$STATIC_HOOK_SCHEDULE" 2>/dev/null || echo "$STATIC_HOOK_SCHEDULE")"
 SESSIONS="$TIDAL/mother_runs"
 PIDFILE="$SESSIONS/mother.pid"
 
@@ -73,6 +82,11 @@ wait_idle() {
 # windows, and (for mm) has a floor in tidal-mm/floors.json for every job type in them.
 # Runs before the session starts, so a bad SCHEDULE fails here, not hours later.
 check_schedule() {
+  if [[ ! -f "$STATIC_HOOK_SCHEDULE/window_000.json" ]] || ! grep -q '"saved_tensor_hooks": true' "$STATIC_HOOK_SCHEDULE/window_000.json"; then
+    echo "STATIC_HOOK_SCHEDULE: $STATIC_HOOK_SCHEDULE is not a static_hook schedule (make it with"
+    echo "  fifo-slurm/workloads/make_static_hook_schedule.py <base schedule> <profile csv>)"
+    return 1
+  fi
   SCHEDULE="$SCHEDULE" WINDOWS="$WINDOWS" MM_MODES="$MM_MODES" FLOORS="$TIDAL/tidal-mm/floors.json" \
   "$PY" - <<'PYEOF' 2>&1 | grep -v "is set to\|^Pytorch"
 import glob, json, os, sys
@@ -113,22 +127,31 @@ main() {
   # log "step 1 exited $? | run $(run_dir_of "$session/fifo.log")"
   # echo "fifo $(run_dir_of "$session/fifo.log")" >> "$session/runs.txt"
 
+  # ---- 1b. FIFO static_hook ----
+  wait_idle
+  log "step 1b: FIFO static_hook (Slurm), $WINDOWS windows, $(basename "$STATIC_HOOK_SCHEDULE")"
+  ( cd fifo-slurm && env -u USE_MM -u USE_MAESTRO -u PYTORCH_CUDA_ALLOC_CONF \
+      "$PY" -u replay_workload.py "$STATIC_HOOK_SCHEDULE" -max-windows "$WINDOWS" -python "$PY" ) \
+      > "$session/fifo_static_hook.log" 2>&1
+  log "step 1b exited $? | run $(run_dir_of "$session/fifo_static_hook.log")"
+  echo "fifo_static_hook $(run_dir_of "$session/fifo_static_hook.log")" >> "$session/runs.txt"
+
   # ---- 2. mm, one run per mode ----
-  local m
-  for m in $MM_MODES; do
-    wait_idle
-    log "step 2: mm -mode $m (memory-aware admission, placement $PLACEMENT), $WINDOWS windows"
-    ( cd tidal-mm && "$PY" -u replay_mm.py "$SCHEDULE" -max-windows "$WINDOWS" -mode "$m" -admission memory -placement "$PLACEMENT" ) \
-      > "$session/mm$m.log" 2>&1
-    log "step 2 (-mode $m) exited $? | run $(run_dir_of "$session/mm$m.log")"
-    echo "mm$m $(run_dir_of "$session/mm$m.log")" >> "$session/runs.txt"
-  done
+  # local m
+  # for m in $MM_MODES; do
+  #   wait_idle
+  #   log "step 2: mm -mode $m (memory-aware admission, placement $PLACEMENT), $WINDOWS windows"
+  #   ( cd tidal-mm && "$PY" -u replay_mm.py "$SCHEDULE" -max-windows "$WINDOWS" -mode "$m" -admission memory -placement "$PLACEMENT" ) \
+  #     > "$session/mm$m.log" 2>&1
+  #   log "step 2 (-mode $m) exited $? | run $(run_dir_of "$session/mm$m.log")"
+  #   echo "mm$m $(run_dir_of "$session/mm$m.log")" >> "$session/runs.txt"
+  # done
 
   # ---- 3. analysis (final_analysis.sh; also runs on its own) ----
-  log "step 3: analysis"
-  PY="$PY" "$TIDAL/final_analysis.sh" "$session"
-  log "step 3 exited $?"
-  log "done"
+  # log "step 3: analysis"
+  # PY="$PY" "$TIDAL/final_analysis.sh" "$session"
+  # log "step 3 exited $?"
+  # log "done"
 }
 
 stop() {
@@ -152,7 +175,7 @@ status() {
   local last; last="$(ls -d "$SESSIONS"/20* 2>/dev/null | tail -1)"
   [[ -n "$last" ]] || return 0
   echo "session: $last"; tail -5 "$last/mother.log"
-  local cur; cur="$(ls -t "$last"/fifo.log "$last"/mm*.log 2>/dev/null | head -1)"
+  local cur; cur="$(ls -t "$last"/fifo.log "$last"/fifo_static_hook.log "$last"/mm*.log 2>/dev/null | head -1)"
   [[ -n "$cur" ]] && { echo "--- $(basename "$cur")"; tail -3 "$cur"; }
 }
 
@@ -165,6 +188,7 @@ case "${1:-start}" in
     echo "schedule: $SCHEDULE"
     # echo "1. FIFO:  (cd fifo-slurm && $PY -u replay_workload.py $SCHEDULE -max-windows $WINDOWS -python $PY)"
     echo "1. FIFO:  skipped (commented out in main())"
+    echo "1b. FIFO static_hook:  (cd fifo-slurm && $PY -u replay_workload.py $STATIC_HOOK_SCHEDULE -max-windows $WINDOWS -python $PY)"
     for m in $MM_MODES; do
       echo "2. mm:    (cd tidal-mm && $PY -u replay_mm.py $SCHEDULE -max-windows $WINDOWS -mode $m -admission memory -placement $PLACEMENT)"
     done

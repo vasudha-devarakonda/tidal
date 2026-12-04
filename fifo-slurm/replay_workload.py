@@ -166,6 +166,12 @@ def main():
                 wrap = (f"cd {WORKLOADS} && {a.python} -u train.py -net {job['model']} "
                         f"-b {job['batch_size']} -e {job['epochs']} -iter-limit {job['iters_per_epoch']} "
                         f"-no-eval -filename {os.path.join(run_dir, 'train_rows.csv')}")
+                if job.get("saved_tensor_hooks"):
+                    # static_hook schedule (make_static_hook_schedule.py): the job's
+                    # models/*_hooked.py copy, offloading its first offload_units units
+                    wrap += " -saved-tensor-hooks"
+                    if job.get("offload_units") is not None:
+                        wrap += f" -offload-units {job['offload_units']}"
                 r = sh(["sbatch", "--parsable", "--partition=gpu",
                         f"--job-name={job['name']}", f"--gres=shard:{job['shards']}",
                         "--cpus-per-task=1", f"--mem={a.mem}", f"--time={a.time}",

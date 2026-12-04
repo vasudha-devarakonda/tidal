@@ -299,6 +299,9 @@ def main():
         sys.exit(f"no window_*.json in {a.schedule}")
     windows = [json.load(open(f)) for f in files][:a.max_windows]
     n_jobs = sum(w["num_jobs"] for w in windows)
+    if any(j.get("saved_tensor_hooks") for w in windows for j in w["jobs"]):
+        print("WARNING: this is a static_hook schedule (make_static_hook_schedule.py): mm runs its jobs "
+              "with their original models (mm offloads by itself); only shards/expected_runtime_s differ.")
     iters0 = windows[0]["jobs"][0]["iters_per_epoch"] if windows[0]["jobs"] else 500
     iter_scale = a.iter_limit / iters0 if a.iter_limit else 1.0
     span = windows[-1]["window_start_s"] / a.speedup

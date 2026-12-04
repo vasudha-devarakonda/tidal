@@ -24,3 +24,6 @@ fifo-slurm/workloads/logs/
 fifo-slurm/workloads/results.csv
 fifo-slurm/workloads/profiles/train_rows.csv
 
+
+# mother_script.sh: pid of the running session
+mother_runs/mother.pid
