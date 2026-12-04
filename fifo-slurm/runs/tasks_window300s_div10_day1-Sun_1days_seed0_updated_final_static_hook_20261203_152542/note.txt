@@ -9,7 +9,7 @@ static_hook: every job trains its models/*_hooked.py copy (train.py -saved-tenso
            saved activations of its first N units go to pinned CPU memory in forward and back for backward
            units offloaded: resnet152 9/52, googlenet 1/14, patchdropout 2/14 (the RTX 6000 copies' fractions)
            shards (from the schedule): googlenet_32 2, googlenet_64 2, patchdropout 3, resnet152_32 3, resnet152_64 4
-PyTorch:   custom build (pytorch_mm env), no USE_MM; hooked models from tidal commit c2645fd (branch static-hook-experiments)
+PyTorch:   custom build (pytorch_mm env), no USE_MM; hooked models from tidal commit 205dff4
 Launched:  mother_script.sh, session mother_runs/20261203_152542 (step 1b only)
 Ran:       2026-12-03 15:25:42 -> 2026-12-03 19:53:41
 Result:    86/86 completed | makespan 268 min | avg arrival-to-finish 6,394 s
