@@ -1,0 +1,43 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+This should be called once
+Torch set rank to 0
+Connecting to orchestrator at 127.0.0.1:12403 (pid 167193, model 'resnet152_64', 0 bytes)
+mm: connected to orchestrator at 127.0.0.1:12403 (pid 167193)
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: Not set
+CUDA_VISIBLE_DEVICES: 3
+Training GPU: NVIDIA A16
+============================================================
+Model: resnet152
+Parameters: 58.3M
+Model parameters use 223.21 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 64
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-12-02 02:19:31
+OOM: block not found orig_size 67108864, allocated bytes 843616256
+Traceback (most recent call last):
+  File "/home/tiendat.ng.cs/tidal/tidal-mm/train_mm.py", line 64, in <module>
+    main()
+  File "/home/tiendat.ng.cs/tidal/tidal-mm/train_mm.py", line 60, in main
+    runpy.run_path(FIFO_TRAIN, run_name="__main__")
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/train.py", line 222, in <module>
+    train(epoch, cifar100_training_loader)
+  File "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/train.py", line 103, in train
+    loss.backward()
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/_tensor.py", line 525, in backward
+    torch.autograd.backward(
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/autograd/__init__.py", line 267, in backward
+    _engine_run_backward(
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/autograd/graph.py", line 751, in _engine_run_backward
+    run_backward_ret = Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.cuda.OutOfMemoryError: DeviceCachingAllocator: CUDA out of memory. Tried to allocate 64.00 MiB. GPU 

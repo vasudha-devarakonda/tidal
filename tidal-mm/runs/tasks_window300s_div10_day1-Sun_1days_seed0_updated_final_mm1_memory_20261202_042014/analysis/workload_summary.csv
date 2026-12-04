@@ -1,0 +1,8 @@
+job_type,model,batch_size,jobs,completed,shards,runtime_alone_s,first_submit_min,last_end_min
+googlenet_32,googlenet,32,12,12,2,72.4,15.0,186.8
+googlenet_64,googlenet,64,19,19,3,135.8,0.0,208.0
+patchdropout_32,patchdropout,32,16,16,3,309.8,5.0,196.4
+patchdropout_64,patchdropout,64,15,15,3,588.6,0.0,206.5
+resnet152_32,resnet152,32,14,13,4,306.3,5.0,218.2
+resnet152_64,resnet152,64,10,10,5,532.7,0.0,241.3
+ALL,,,86,85,2/3/4/5,,0.0,241.3

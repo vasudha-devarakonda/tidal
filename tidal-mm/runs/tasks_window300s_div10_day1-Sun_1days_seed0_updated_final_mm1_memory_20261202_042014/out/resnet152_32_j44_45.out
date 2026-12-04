@@ -1,0 +1,136 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+This should be called once
+Torch set rank to 0
+Connecting to orchestrator at 127.0.0.1:12402 (pid 1728184, model 'resnet152_32', 0 bytes)
+mm: connected to orchestrator at 127.0.0.1:12402 (pid 1728184)
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: Not set
+CUDA_VISIBLE_DEVICES: 2
+Training GPU: NVIDIA A16
+============================================================
+Model: resnet152
+Parameters: 58.3M
+Model parameters use 223.21 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-12-02 05:21:19
+Emptying cache ...
+reporting floor 727 MiB (non-offloadable 685 MiB + headroom 42 MiB) + saved activations 1504 MiB to the orchestrator
+offload_boundary is adjusted to 85 (non-offloadable memory stable at 685 MiB, headroom 42 MiB)
+Current memory usage: 1962934272 GPU mem limit: 1596894702 
+Current memory usage: 1962934272 marginal GPU mem limit: 1306550210 
+memory limit changed to 1596894702: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 122 (non-offloadable memory stable at 685 MiB, headroom 42 MiB)
+Current memory usage: 1774190592 GPU mem limit: 1596894702 
+Current memory usage: 1774190592 marginal GPU mem limit: 1306550210 
+Epoch [1/2], Iteration [50/500], Loss: 5.3159, LR: 0.0100
+memory limit changed to 1607144417: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 122 (non-offloadable memory stable at 685 MiB, headroom 42 MiB)
+Current memory usage: 1774190592 GPU mem limit: 1607144417 
+Current memory usage: 1774190592 marginal GPU mem limit: 1314936341 
+memory limit changed to 1550157327: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 138 (non-offloadable memory stable at 685 MiB, headroom 42 MiB)
+Current memory usage: 1732247552 GPU mem limit: 1550157327 
+Current memory usage: 1732247552 marginal GPU mem limit: 1268310540 
+memory limit changed to 1535322870: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+Epoch [1/2], Iteration [100/500], Loss: 4.6630, LR: 0.0200
+offload_boundary is adjusted to 142 (non-offloadable memory stable at 685 MiB, headroom 42 MiB)
+Current memory usage: 1711276032 GPU mem limit: 1535322870 
+Current memory usage: 1711276032 marginal GPU mem limit: 1256173257 
+memory limit changed to 1364731440: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+Epoch [1/2], Iteration [150/500], Loss: 4.6145, LR: 0.0300
+offload_boundary is adjusted to 205 (non-offloadable memory stable at 685 MiB, headroom 42 MiB)
+memory limit changed to 1498406127: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+OOM: block not found orig_size 16777216, allocated bytes 1298634752
+Traceback (most recent call last):
+  File "/home/tiendat.ng.cs/tidal/tidal-mm/train_mm.py", line 64, in <module>
+    main()
+  File "/home/tiendat.ng.cs/tidal/tidal-mm/train_mm.py", line 60, in main
+    runpy.run_path(FIFO_TRAIN, run_name="__main__")
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/train.py", line 222, in <module>
+    train(epoch, cifar100_training_loader)
+  File "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/train.py", line 95, in train
+    outputs = net(images)
+              ^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/module.py", line 1596, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/module.py", line 1605, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/models/resnet.py", line 156, in forward
+    output = self.conv3_x(output)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/module.py", line 1596, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/module.py", line 1605, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/container.py", line 217, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/module.py", line 1596, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/module.py", line 1605, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/models/resnet.py", line 106, in forward
+    return nn.ReLU(inplace=False)(x1 + x2)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/module.py", line 1596, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/module.py", line 1605, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/activation.py", line 103, in forward
+    return F.relu(input, inplace=self.inplace)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/functional.py", line 1500, in relu
+    result = torch.relu(input)
+             ^^^^^^^^^^^^^^^^^
+torch.cuda.OutOfMemoryError: DeviceCachingAllocator: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 
+terminate called after throwing an instance of 'c10::Error'
+  what():  CUDA error: driver shutting down
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Exception raised from c10_cuda_check_implementation at /home/tiendat.ng.cs/pytorch-2.3.0/c10/cuda/CUDAException.cpp:43 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xbe (0x76df89f9bc8e in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libc10.so)
+frame #1: c10::detail::torchCheckFail(char const*, char const*, unsigned int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0xd5 (0x76df89f4530f in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libc10.so)
+frame #2: c10::cuda::c10_cuda_check_implementation(int, char const*, char const*, int, bool) + 0x3f6 (0x76dfa1b76f56 in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libc10_cuda.so)
+frame #3: <unknown function> + 0x3985d (0x76dfa1b4f85d in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libc10_cuda.so)
+frame #4: <unknown function> + 0x3bb05 (0x76dfa1b51b05 in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libc10_cuda.so)
+frame #5: <unknown function> + 0x51e02e (0x76dfa0b1e02e in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libtorch_python.so)
+frame #6: c10::TensorImpl::~TensorImpl() + 0xd (0x76df89f7620d in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libc10.so)
+frame #7: torch::autograd::SavedVariable::reset_data(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x1cc (0x76df8f3ee74c in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libtorch_cpu.so)
+frame #8: <unknown function> + 0x4350ed0 (0x76df8e350ed0 in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libtorch_cpu.so)
+frame #9: <unknown function> + 0x53b8c62 (0x76df8f3b8c62 in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libtorch_cpu.so)
+frame #10: torch::autograd::deleteNode(torch::autograd::Node*) + 0x97 (0x76df8f3b8d07 in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libtorch_cpu.so)
+frame #11: <unknown function> + 0x490de02 (0x76df8e90de02 in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libtorch_cpu.so)
+frame #12: <unknown function> + 0x15d60ee (0x76df8b5d60ee in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libtorch_cpu.so)
+frame #13: <unknown function> + 0x53b2b8e (0x76df8f3b2b8e in /home/tiendat.ng.cs/pytorch-2.3.0/torch/lib/libtorch_cpu.so)
+frame #14: <unknown function> + 0x47a76 (0x76dfa2e47a76 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #15: <unknown function> + 0x47bbe (0x76dfa2e47bbe in /lib/x86_64-linux-gnu/libc.so.6)
+frame #16: <unknown function> + 0x2a1d1 (0x76dfa2e2a1d1 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #17: __libc_start_main + 0x8b (0x76dfa2e2a28b in /lib/x86_64-linux-gnu/libc.so.6)
+frame #18: _start + 0x2e (0x64a5f6043e6e in /home/tiendat.ng.cs/anaconda3/envs/pytorch_mm/bin/python)
+

@@ -1,0 +1,56 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+This should be called once
+Torch set rank to 0
+Connecting to orchestrator at 127.0.0.1:12403 (pid 25976, model 'resnet152_32', 0 bytes)
+mm: connected to orchestrator at 127.0.0.1:12403 (pid 25976)
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: Not set
+CUDA_VISIBLE_DEVICES: 3
+Training GPU: NVIDIA A16
+============================================================
+Model: resnet152
+Parameters: 58.3M
+Model parameters use 223.21 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-12-02 02:08:11
+mm: still waiting for the orchestrator to start training...
+mm: still waiting for the orchestrator to start training...
+mm: still waiting for the orchestrator to start training...
+Emptying cache ...
+OOM: block not found orig_size 4194304, allocated bytes 915086848
+Traceback (most recent call last):
+  File "/home/tiendat.ng.cs/tidal/tidal-mm/train_mm.py", line 64, in <module>
+    main()
+  File "/home/tiendat.ng.cs/tidal/tidal-mm/train_mm.py", line 60, in main
+    runpy.run_path(FIFO_TRAIN, run_name="__main__")
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/train.py", line 222, in <module>
+    train(epoch, cifar100_training_loader)
+  File "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/train.py", line 104, in train
+    optimizer.step()
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/optim/lr_scheduler.py", line 75, in wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/optim/optimizer.py", line 391, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/optim/optimizer.py", line 76, in _use_grad
+    ret = func(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/optim/sgd.py", line 80, in step
+    sgd(params_with_grad,
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/optim/sgd.py", line 245, in sgd
+    func(params,
+  File "/home/tiendat.ng.cs/pytorch-2.3.0/torch/optim/sgd.py", line 347, in _multi_tensor_sgd
+    torch.clone(device_grads[i]).detach()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.cuda.OutOfMemoryError: DeviceCachingAllocator: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 

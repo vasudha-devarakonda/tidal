@@ -1,0 +1,2 @@
+iter,boundary,profiling,limit_bytes,reactive_boundary,non_offloadable_bytes,stable,headroom_bytes,threshold_bytes,forward_end_bytes,peak_alloc_bytes,peak_reserved_bytes,time_s,iter_s,alloc_bytes,reserved_bytes,offloaded_bytes,fetched_bytes,release_alloc,release_fwd,release_fwd_bytes,release_bwd,release_bwd_bytes,alloc_retries,device_frees,over_limit_allocs,over_limit_allocs_fwd
+0,0,1,1321090417,282,484871680,0,43666944,792654251,778356736,822023680,931135488,1796199005.811,21.025,484871680,931135488,1882102784,1882102784,0,0,0,0,0,0,0,0,0

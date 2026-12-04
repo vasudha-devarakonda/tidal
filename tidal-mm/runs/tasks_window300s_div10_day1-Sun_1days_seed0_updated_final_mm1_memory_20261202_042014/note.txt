@@ -1,0 +1,17 @@
+Run:       tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_mm1_memory_20261202_042014
+System:    tidal-mm (mm, USE_MM=1)
+Workload:  tasks_window300s_div10_day1-Sun_1days_seed0_updated_final
+           updated, 3 models (googlenet, patchdropout, resnet152) x batch 32/64
+           windows 0-9 (10 x 5 min), 86 jobs, real-time arrivals (speedup 1)
+Hardware:  1 node, 4x NVIDIA A16 (15 GB each)
+mm mode:   -m 1 (proportional to floor + saved activations; provisional share until a job reports)
+Admission: memory (FIFO queue; job starts only if every job on the GPU keeps its floor;
+           floors.json, admit_frac 0.9, 150 MiB/job outside limits)
+Placement: work (least remaining work: profiled solo runtime x fraction of iterations left)
+Headroom:  5% per job (+5% GPU overhead kept by the orchestrator)
+PyTorch:   custom build (pytorch_mm env), ~/pytorch-2.3.0 at 16666cb087 (release only the cache needed to
+           get under the limit; libraries built Dec 1 21:11-21:16, the commit is from Dec 2 02:43)
+Launched:  mother_script.sh, session mother_runs/20261202_001616
+Ran:       2026-12-02 04:20:16 -> 2026-12-02 08:21:34
+Result:    85/86 completed | makespan 241 min | avg arrival-to-finish 6,470 s | not completed: resnet152_32_j44 (OOM)
+Note:      OOM failure: jobs overshot their limits by up to 1.28 GiB; GPUs peaked at ~15.0 of 15.36 GB. FIFO baseline: fifo-slurm/runs/..._updated_final_20261130_011453
