@@ -94,6 +94,11 @@ def settings(d):
 def schedule_of(d):
     return os.path.basename(os.path.normpath(settings(d).get("schedule", ""))) or None
 
+def base_schedule(name):
+    # A static_hook schedule (make_static_hook_schedule.py: <base>_static_hook, or a variant
+    # such as <base>_static_hook_50pct) has the same jobs as its base.
+    return name.split("_static_hook")[0] if name and "_static_hook" in name else name
+
 def newest(dirs):
     dirs = [d for d in dirs if os.path.exists(os.path.join(d, "replay_settings.json"))]
     return max(dirs, key=lambda d: os.path.getmtime(os.path.join(d, "replay_settings.json"))) if dirs else None
@@ -105,9 +110,9 @@ ORIGINAL_FIFO = {f"{TIDAL}/fifo-slurm/runs/{DEFAULT_SCHEDULE}_20261126_161438", 
 # any schedule in the generate_workload.py format works: from the session's runs, or else
 # from the newest mm run. Runs a session does not list are filled in only with runs of the
 # same schedule and window count.
-anchor = (picked.get("fifo") or picked.get("mm0") or picked.get("mm1")
+anchor = (picked.get("fifo") or picked.get("mm0") or picked.get("mm1") or picked.get("fifo_static_hook")
           or newest(glob.glob(f"{TIDAL}/tidal-mm/runs/*_mm[01]_memory_*")))
-SCHEDULE = schedule_of(anchor) if anchor else DEFAULT_SCHEDULE
+SCHEDULE = base_schedule(schedule_of(anchor)) if anchor else DEFAULT_SCHEDULE
 W = windows(anchor) if anchor else None
 def same_workload(pattern):
     return [d for d in glob.glob(pattern) if schedule_of(d) == SCHEDULE and windows(d) == W]
@@ -117,6 +122,11 @@ MM1_RUN = picked.get("mm1") or newest(same_workload(f"{TIDAL}/tidal-mm/runs/*_mm
 # and window count (not an original stock-PyTorch run).
 FIFO_RUN = picked.get("fifo") or newest(
     [d for d in same_workload(f"{TIDAL}/fifo-slurm/runs/*") if d not in ORIGINAL_FIFO])
+# FIFO with static_hook: every job trains its models/*_hooked.py copy, on the schedule's
+# static_hook version (same jobs, the shards the hooked copies need).
+FIFO_SH_RUN = picked.get("fifo_static_hook") or newest(
+    [d for d in glob.glob(f"{TIDAL}/fifo-slurm/runs/*_static_hook*")
+     if "_static_hook" in (schedule_of(d) or "") and base_schedule(schedule_of(d)) == SCHEDULE and windows(d) == W])
 # Reference: the original FIFO run with the same schedule and number of windows, if any.
 FIFO_ORIG = next((d for d in sorted(ORIGINAL_FIFO) if schedule_of(d) == SCHEDULE and windows(d) == W), None)
 MM_NOADMIT = f"{TIDAL}/tidal-mm/runs/{DEFAULT_SCHEDULE}_mm1_20261127_122656"   # first attempt: no admission
@@ -124,19 +134,19 @@ if not (schedule_of(MM_NOADMIT) == SCHEDULE and windows(MM_NOADMIT) == W):
     MM_NOADMIT = None
 print(f"schedule {SCHEDULE}, {W} windows")
 
-RUNS = {"FIFO": FIFO_RUN, "mm -m 0": MM0_RUN, "mm -m 1": MM1_RUN,
+RUNS = {"FIFO": FIFO_RUN, "FIFO static_hook": FIFO_SH_RUN, "mm -m 0": MM0_RUN, "mm -m 1": MM1_RUN,
         "FIFO (orig, stock torch)": FIFO_ORIG, "mm no admission (failed)": MM_NOADMIT}
 RUNS = {k: v for k, v in RUNS.items() if v and os.path.exists(os.path.join(v, "jobs.csv"))}
-COLORS = {"FIFO": "#f47230", "mm -m 0": "#257de0", "mm -m 1": "#2bb673",
+COLORS = {"FIFO": "#f47230", "FIFO static_hook": "#c2185b", "mm -m 0": "#257de0", "mm -m 1": "#2bb673",
           "FIFO (orig, stock torch)": "#b0b0b0", "mm no admission (failed)": "#9b59b6"}
-MAIN = [k for k in ("FIFO", "mm -m 0", "mm -m 1") if k in RUNS]     # the three runs compared
-MMS = [k for k in MAIN if k.startswith("mm")]
+MAIN = [k for k in ("FIFO", "FIFO static_hook", "mm -m 0", "mm -m 1") if k in RUNS]   # the runs compared
+MMS = [k for k in MAIN if k != "FIFO"]   # each compared with FIFO
 OTHER = [k for k in RUNS if k not in MAIN]
 for k, v in RUNS.items():
     print(f"{k:26s} {windows(v)} windows  {v}")
 if len({windows(v) for k, v in RUNS.items() if k in MAIN}) > 1:
     print("WARNING: the compared runs replay different numbers of windows")
-if len({schedule_of(v) for k, v in RUNS.items() if k in MAIN}) > 1:
+if len({base_schedule(schedule_of(v)) for k, v in RUNS.items() if k in MAIN}) > 1:
     print("WARNING: the compared runs replay different schedules")
 if "FIFO" not in RUNS:
     print(f"WARNING: no FIFO run of {SCHEDULE} with {W} windows; mother_script.sh runs one as its first step")
@@ -344,7 +354,7 @@ Per job, from its runtime iteration log (`iter/*.csv`):
 - `gate_wait_s`: time from launch to the first training iteration (startup plus the orchestrator's start gate).
 """)
 code("""
-for k in MMS:
+for k in [k for k in MMS if k.startswith("mm")]:
     m = R[k]["jobs"].copy()
     print(f"== {k}")
     m["limit_min_mib"] = pd.to_numeric(m["limit_mib"].astype(str).str.split("-").str[0], errors="coerce")
@@ -359,9 +369,9 @@ for k in MMS:
     display(g.round(1))
 """)
 code("""
-if MMS:
+if [k for k in MMS if k.startswith("mm")]:
     fig, ax = plt.subplots(figsize=(11, 4))
-    for k in MMS:
+    for k in [k for k in MMS if k.startswith("mm")]:
         ok = R[k]["jobs"][R[k]["jobs"]["state"] == "COMPLETED"]
         ax.scatter(ok["offload_gib"], ok["slowdown"], color=COLORS[k], s=14, alpha=.6, label=k)
     ax.set_xlabel("activations offloaded (GiB)"); ax.set_ylabel("slowdown (run / solo profile)"); ax.grid(alpha=.3)
