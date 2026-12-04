@@ -1,0 +1,73 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+This should be called once
+Torch set rank to 0
+Connecting to orchestrator at 127.0.0.1:12402 (pid 3741434, model 'googlenet_32', 0 bytes)
+mm: connected to orchestrator at 127.0.0.1:12402 (pid 3741434)
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: Not set
+CUDA_VISIBLE_DEVICES: 2
+Training GPU: NVIDIA A16
+============================================================
+Model: googlenet
+Parameters: 6.4M
+Model parameters use 24.58 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-11-30 17:07:05
+Emptying cache ...
+reporting floor 102 MiB (non-offloadable 90 MiB + headroom 12 MiB) + saved activations 418 MiB to the orchestrator
+offload_boundary is adjusted to 0 (non-offloadable memory stable at 90 MiB, headroom 12 MiB)
+Epoch [1/2], Iteration [50/500], Loss: 4.7209, LR: 0.0100
+Epoch [1/2], Iteration [100/500], Loss: 4.3259, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 4.7645, LR: 0.0300
+memory limit changed to 2421999097: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 0 (non-offloadable memory stable at 90 MiB, headroom 12 MiB)
+memory limit changed to 2075999226: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 0 (non-offloadable memory stable at 90 MiB, headroom 12 MiB)
+Epoch [1/2], Iteration [200/500], Loss: 4.5295, LR: 0.0400
+memory limit changed to 2421999097: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+memory limit changed to 2075999226: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+Epoch [1/2], Iteration [250/500], Loss: 4.2756, LR: 0.0500
+offload_boundary is adjusted to 0 (non-offloadable memory stable at 90 MiB, headroom 12 MiB)
+Epoch [1/2], Iteration [300/500], Loss: 4.3624, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 4.0780, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 4.2464, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 4.2850, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.0085, LR: 0.1000
+Epoch 1 completed | Average loss: 4.4344 | Train acc: 3.79% | Time: 704.92s
+Epoch 1 memory | avg after fwd: 0.47 GB | avg after bwd: 0.09 GB | avg peak: 0.48 GB
+Epoch [2/2], Iteration [50/500], Loss: 4.2405, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 3.7156, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 3.9831, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 3.9080, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.3425, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 3.9139, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 4.1842, LR: 0.1000
+memory limit changed to 2421999097: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+memory limit changed to 2075999226: offloading reactively until the non-offloadable memory is stable
+Emptying cache ...
+offload_boundary is adjusted to 0 (non-offloadable memory stable at 90 MiB, headroom 12 MiB)
+Epoch [2/2], Iteration [400/500], Loss: 3.8018, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 3.8425, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 3.9801, LR: 0.1000
+Epoch 2 completed | Average loss: 4.0816 | Train acc: 6.44% | Time: 703.18s
+Epoch 2 memory | avg after fwd: 0.47 GB | avg after bwd: 0.09 GB | avg peak: 0.48 GB
+============================================================
+TRAINING COMPLETED
+Model: googlenet
+Training started:  2026-11-30 17:07:05
+Training finished: 2026-11-30 17:30:33
+Total training time: 1408.11 seconds
+Peak GPU memory: 0.48 GB
+============================================================

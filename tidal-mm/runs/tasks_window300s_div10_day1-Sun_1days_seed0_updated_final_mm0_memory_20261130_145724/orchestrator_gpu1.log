@@ -1,0 +1,1208 @@
+Mode set to 0
+Port set to 12401
+GPU memory 16101933056 bytes; 5% kept as overhead
+Jobs without a budget are sent 95% of their share (headroom 5%); cuts are sent first, and other limits once cut jobs shrink (up to 30 s)
+Max GPU bytes: 15296836403
+Server listening on port 12401
+Connection established with 127.0.0.1:44736
+Expected a Register message from 127.0.0.1:44736, closing connection
+Connection established with 127.0.0.1:44746
+Registered client pid 2310919, model 'resnet152_64', model size 0 bytes
+Adding client 2310919
+Client added. Total clients: 1
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 14531994583
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 14531994583
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 14531994583 to client 2310919
+Start training ...
+Connection established with 127.0.0.1:44756
+Registered client pid 2310916, model 'googlenet_64', model size 0 bytes
+Adding client 2310916
+Client added. Total clients: 2
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 7265997291
+Adjusting max GPU bytes of client 2310916 to 7265997291
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 7265997291
+Adjusting max GPU bytes of client 2310916 to 7265997291
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 7265997291 to client 2310919
+Cut 1 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2310919 not found in GPU compute processes
+PID 2310916 not found in GPU compute processes
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 7265997291 to client 2310916
+PID 2310916 not found in GPU compute processes
+GPU memory usage decreased below threshold: 16098787328 bytes
+Start training ...
+PID 2310919 not found in GPU compute processes
+PID 2310916 not found in GPU compute processes
+PID 2310919 not found in GPU compute processes
+PID 2310916 not found in GPU compute processes
+PID 2310919 not found in GPU compute processes
+PID 2310916 not found in GPU compute processes
+PID 2310919 not found in GPU compute processes
+PID 2310916 not found in GPU compute processes
+PID 2310919 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 1700419472 from client 2310916
+Recv ACTIVATION_MEMORY 986597380 (floor + saved activations) from client 2310916
+Recv TOTAL_LAYER_SIZE 11745239696 from client 2310919
+Recv ACTIVATION_MEMORY 4291766276 (floor + saved activations) from client 2310919
+Connection established with 127.0.0.1:49574
+Registered client pid 2322650, model 'patchdropout_32', model size 0 bytes
+Adding client 2322650
+Client added. Total clients: 3
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 4843998194
+Adjusting max GPU bytes of client 2310916 to 4843998194
+Adjusting max GPU bytes of client 2322650 to 4843998194
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 4843998194
+Adjusting max GPU bytes of client 2310916 to 4843998194
+Adjusting max GPU bytes of client 2322650 to 4843998194
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 4843998194 to client 2310919
+Sending max GPU bytes 4843998194 to client 2310916
+Cut 2 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2322650 not found in GPU compute processes
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 4843998194 to client 2322650
+PID 2322650 not found in GPU compute processes
+GPU memory usage decreased below threshold: 10710155264 bytes
+Start training ...
+PID 2322650 not found in GPU compute processes
+PID 2322650 not found in GPU compute processes
+PID 2322650 not found in GPU compute processes
+PID 2322650 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 4140729168 from client 2322650
+Recv ACTIVATION_MEMORY 2091191812 (floor + saved activations) from client 2322650
+Connection established with 127.0.0.1:56408
+Registered client pid 2345938, model 'patchdropout_64', model size 0 bytes
+Adding client 2345938
+Client added. Total clients: 4
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 3632998646
+Adjusting max GPU bytes of client 2310916 to 3632998646
+Adjusting max GPU bytes of client 2322650 to 3632998646
+Adjusting max GPU bytes of client 2345938 to 3632998646
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 3632998646
+Adjusting max GPU bytes of client 2310916 to 3632998646
+Adjusting max GPU bytes of client 2322650 to 3632998646
+Adjusting max GPU bytes of client 2345938 to 3632998646
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3632998646 to client 2310919
+Sending max GPU bytes 3632998646 to client 2310916
+Sending max GPU bytes 3632998646 to client 2322650
+Cut 3 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2345938 not found in GPU compute processes
+PID 2345938 not found in GPU compute processes
+PID 2345938 not found in GPU compute processes
+PID 2345938 not found in GPU compute processes
+Cut clients within their new limits after 1.8 s
+Sending max GPU bytes 3632998646 to client 2345938
+PID 2345938 not found in GPU compute processes
+GPU memory usage decreased below threshold: 9721348096 bytes
+Start training ...
+PID 2345938 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 7599882320 from client 2345938
+Recv ACTIVATION_MEMORY 2778864132 (floor + saved activations) from client 2345938
+Connection established with 127.0.0.1:51418
+Registered client pid 2378439, model 'googlenet_32', model size 0 bytes
+Adding client 2378439
+Client added. Total clients: 5
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2906398917
+Adjusting max GPU bytes of client 2310916 to 2906398917
+Adjusting max GPU bytes of client 2322650 to 2906398917
+Adjusting max GPU bytes of client 2345938 to 2906398917
+Adjusting max GPU bytes of client 2378439 to 2906398917
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2906398917
+Adjusting max GPU bytes of client 2310916 to 2906398917
+Adjusting max GPU bytes of client 2322650 to 2906398917
+Adjusting max GPU bytes of client 2345938 to 2906398917
+Adjusting max GPU bytes of client 2378439 to 2906398917
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2906398917 to client 2310919
+Sending max GPU bytes 2906398917 to client 2310916
+Sending max GPU bytes 2906398917 to client 2322650
+Sending max GPU bytes 2906398917 to client 2345938
+Cut 4 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2378439 not found in GPU compute processes
+Connection established with 127.0.0.1:51434
+Registered client pid 2378434, model 'patchdropout_32', model size 0 bytes
+Adding client 2378434
+PID 2378439 not found in GPU compute processes
+Cut clients within their new limits after 0.9 s
+Sending max GPU bytes 2906398917 to client 2378439
+PID 2378439 not found in GPU compute processes
+GPU memory usage decreased below threshold: 9372172288 bytes
+Start training ...
+Client added. Total clients: 6
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2310916 to 2421999097
+Adjusting max GPU bytes of client 2322650 to 2421999097
+Adjusting max GPU bytes of client 2345938 to 2421999097
+Adjusting max GPU bytes of client 2378439 to 2421999097
+Adjusting max GPU bytes of client 2378434 to 2421999097
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2310916 to 2421999097
+Adjusting max GPU bytes of client 2322650 to 2421999097
+Adjusting max GPU bytes of client 2345938 to 2421999097
+Adjusting max GPU bytes of client 2378439 to 2421999097
+Adjusting max GPU bytes of client 2378434 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2310916
+Sending max GPU bytes 2421999097 to client 2322650
+Sending max GPU bytes 2421999097 to client 2345938
+Sending max GPU bytes 2421999097 to client 2378439
+Cut 5 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2378434 not found in GPU compute processes
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 2421999097 to client 2378434
+PID 2378434 not found in GPU compute processes
+GPU memory usage decreased below threshold: 10081009664 bytes
+Start training ...
+PID 2378439 not found in GPU compute processes
+PID 2378434 not found in GPU compute processes
+PID 2378439 not found in GPU compute processes
+PID 2378434 not found in GPU compute processes
+PID 2378439 not found in GPU compute processes
+PID 2378434 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 4140729168 from client 2378434
+Recv TOTAL_LAYER_SIZE 863204240 from client 2378439
+Recv ACTIVATION_MEMORY 2091191812 (floor + saved activations) from client 2378434
+Recv ACTIVATION_MEMORY 545330436 (floor + saved activations) from client 2378439
+Connection established with 127.0.0.1:43460
+Registered client pid 2429129, model 'patchdropout_64', model size 0 bytes
+Adding client 2429129
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2310916 to 2075999226
+Adjusting max GPU bytes of client 2322650 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2378439 to 2075999226
+Adjusting max GPU bytes of client 2378434 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2310916 to 2075999226
+Adjusting max GPU bytes of client 2322650 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2378439 to 2075999226
+Adjusting max GPU bytes of client 2378434 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2310916
+Sending max GPU bytes 2075999226 to client 2322650
+Sending max GPU bytes 2075999226 to client 2345938
+Sending max GPU bytes 2075999226 to client 2378439
+Sending max GPU bytes 2075999226 to client 2378434
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2429129 not found in GPU compute processes
+Cut clients within their new limits after 0.3 s
+Sending max GPU bytes 2075999226 to client 2429129
+PID 2429129 not found in GPU compute processes
+GPU memory usage decreased below threshold: 7392460800 bytes
+Start training ...
+PID 2429129 not found in GPU compute processes
+PID 2429129 not found in GPU compute processes
+PID 2429129 not found in GPU compute processes
+PID 2429129 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 7599882320 from client 2429129
+Recv ACTIVATION_MEMORY 2732304644 (floor + saved activations) from client 2429129
+Client 2310916 (127.0.0.1:44756) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2322650 to 2421999097
+Adjusting max GPU bytes of client 2345938 to 2421999097
+Adjusting max GPU bytes of client 2378439 to 2421999097
+Adjusting max GPU bytes of client 2378434 to 2421999097
+Adjusting max GPU bytes of client 2429129 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2322650
+Sending max GPU bytes 2421999097 to client 2345938
+Sending max GPU bytes 2421999097 to client 2378439
+Sending max GPU bytes 2421999097 to client 2378434
+Sending max GPU bytes 2421999097 to client 2429129
+Client 2310916 removed.
+Connection established with 127.0.0.1:44826
+Registered client pid 2446227, model 'patchdropout_32', model size 0 bytes
+Adding client 2446227
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2322650 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2378439 to 2075999226
+Adjusting max GPU bytes of client 2378434 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2446227 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2322650 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2378439 to 2075999226
+Adjusting max GPU bytes of client 2378434 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2446227 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2322650
+Sending max GPU bytes 2075999226 to client 2345938
+Sending max GPU bytes 2075999226 to client 2378439
+Sending max GPU bytes 2075999226 to client 2378434
+Sending max GPU bytes 2075999226 to client 2429129
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 2075999226 to client 2446227
+PID 2446227 not found in GPU compute processes
+PID 2446227 not found in GPU compute processes
+GPU memory usage decreased below threshold: 6274678784 bytes
+Start training ...
+PID 2446227 not found in GPU compute processes
+PID 2446227 not found in GPU compute processes
+PID 2446227 not found in GPU compute processes
+PID 2446227 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 4140729168 from client 2446227
+Recv ACTIVATION_MEMORY 2091191812 (floor + saved activations) from client 2446227
+Client 2322650 (127.0.0.1:49574) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2345938 to 2421999097
+Adjusting max GPU bytes of client 2378439 to 2421999097
+Adjusting max GPU bytes of client 2378434 to 2421999097
+Adjusting max GPU bytes of client 2429129 to 2421999097
+Adjusting max GPU bytes of client 2446227 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2345938
+Sending max GPU bytes 2421999097 to client 2378439
+Sending max GPU bytes 2421999097 to client 2378434
+Sending max GPU bytes 2421999097 to client 2429129
+Sending max GPU bytes 2421999097 to client 2446227
+Client 2322650 removed.
+Connection established with 127.0.0.1:47810
+Registered client pid 2551719, model 'patchdropout_64', model size 0 bytes
+Adding client 2551719
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2378439 to 2075999226
+Adjusting max GPU bytes of client 2378434 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2446227 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2378439 to 2075999226
+Adjusting max GPU bytes of client 2378434 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2446227 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2345938
+Sending max GPU bytes 2075999226 to client 2378439
+Sending max GPU bytes 2075999226 to client 2378434
+Sending max GPU bytes 2075999226 to client 2429129
+Sending max GPU bytes 2075999226 to client 2446227
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2551719 not found in GPU compute processes
+Cut clients within their new limits after 0.3 s
+Sending max GPU bytes 2075999226 to client 2551719
+PID 2551719 not found in GPU compute processes
+GPU memory usage decreased below threshold: 6247415808 bytes
+Start training ...
+PID 2551719 not found in GPU compute processes
+PID 2551719 not found in GPU compute processes
+PID 2551719 not found in GPU compute processes
+PID 2551719 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 7599882320 from client 2551719
+Recv ACTIVATION_MEMORY 2732304644 (floor + saved activations) from client 2551719
+Client 2378439 (127.0.0.1:51418) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2345938 to 2421999097
+Adjusting max GPU bytes of client 2378434 to 2421999097
+Adjusting max GPU bytes of client 2429129 to 2421999097
+Adjusting max GPU bytes of client 2446227 to 2421999097
+Adjusting max GPU bytes of client 2551719 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2345938
+Sending max GPU bytes 2421999097 to client 2378434
+Sending max GPU bytes 2421999097 to client 2429129
+Sending max GPU bytes 2421999097 to client 2446227
+Sending max GPU bytes 2421999097 to client 2551719
+Client 2378439 removed.
+Connection established with 127.0.0.1:58760
+Registered client pid 2642430, model 'resnet152_32', model size 0 bytes
+Adding client 2642430
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2378434 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2446227 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2378434 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2446227 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2345938
+Sending max GPU bytes 2075999226 to client 2378434
+Sending max GPU bytes 2075999226 to client 2429129
+Sending max GPU bytes 2075999226 to client 2446227
+Sending max GPU bytes 2075999226 to client 2551719
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2642430 not found in GPU compute processes
+Cut clients within their new limits after 0.1 s
+Sending max GPU bytes 2075999226 to client 2642430
+PID 2642430 not found in GPU compute processes
+GPU memory usage decreased below threshold: 4661968896 bytes
+Start training ...
+PID 2642430 not found in GPU compute processes
+PID 2642430 not found in GPU compute processes
+PID 2642430 not found in GPU compute processes
+PID 2642430 not found in GPU compute processes
+PID 2642430 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 5989711504 from client 2642430
+Recv ACTIVATION_MEMORY 2425550084 (floor + saved activations) from client 2642430
+Client 2378434 (127.0.0.1:51434) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2345938 to 2421999097
+Adjusting max GPU bytes of client 2429129 to 2421999097
+Adjusting max GPU bytes of client 2446227 to 2421999097
+Adjusting max GPU bytes of client 2551719 to 2421999097
+Adjusting max GPU bytes of client 2642430 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2345938
+Sending max GPU bytes 2421999097 to client 2429129
+Sending max GPU bytes 2421999097 to client 2446227
+Sending max GPU bytes 2421999097 to client 2551719
+Sending max GPU bytes 2421999097 to client 2642430
+Client 2378434 removed.
+Connection established with 127.0.0.1:59258
+Registered client pid 2794371, model 'resnet152_32', model size 0 bytes
+Adding client 2794371
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2446227 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2446227 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2345938
+Sending max GPU bytes 2075999226 to client 2429129
+Sending max GPU bytes 2075999226 to client 2446227
+Sending max GPU bytes 2075999226 to client 2551719
+Sending max GPU bytes 2075999226 to client 2642430
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2794371 not found in GPU compute processes
+PID 2794371 not found in GPU compute processes
+Cut clients within their new limits after 0.7 s
+Sending max GPU bytes 2075999226 to client 2794371
+PID 2794371 not found in GPU compute processes
+GPU memory usage decreased below threshold: 4647288832 bytes
+Start training ...
+PID 2794371 not found in GPU compute processes
+PID 2794371 not found in GPU compute processes
+PID 2794371 not found in GPU compute processes
+PID 2794371 not found in GPU compute processes
+PID 2794371 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 5989711504 from client 2794371
+Recv ACTIVATION_MEMORY 2425550084 (floor + saved activations) from client 2794371
+Client 2446227 (127.0.0.1:44826) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2345938 to 2421999097
+Adjusting max GPU bytes of client 2429129 to 2421999097
+Adjusting max GPU bytes of client 2551719 to 2421999097
+Adjusting max GPU bytes of client 2642430 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2345938
+Sending max GPU bytes 2421999097 to client 2429129
+Sending max GPU bytes 2421999097 to client 2551719
+Sending max GPU bytes 2421999097 to client 2642430
+Sending max GPU bytes 2421999097 to client 2794371
+Client 2446227 removed.
+Connection established with 127.0.0.1:56294
+Registered client pid 2879618, model 'googlenet_64', model size 0 bytes
+Adding client 2879618
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 2879618 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2345938 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 2879618 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2345938
+Sending max GPU bytes 2075999226 to client 2429129
+Sending max GPU bytes 2075999226 to client 2551719
+Sending max GPU bytes 2075999226 to client 2642430
+Sending max GPU bytes 2075999226 to client 2794371
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 2879618 not found in GPU compute processes
+Cut clients within their new limits after 0.3 s
+Sending max GPU bytes 2075999226 to client 2879618
+PID 2879618 not found in GPU compute processes
+GPU memory usage decreased below threshold: 4609540096 bytes
+Start training ...
+PID 2879618 not found in GPU compute processes
+PID 2879618 not found in GPU compute processes
+PID 2879618 not found in GPU compute processes
+PID 2879618 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 1700419472 from client 2879618
+Recv ACTIVATION_MEMORY 986597380 (floor + saved activations) from client 2879618
+Client 2345938 (127.0.0.1:56408) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2429129 to 2421999097
+Adjusting max GPU bytes of client 2551719 to 2421999097
+Adjusting max GPU bytes of client 2642430 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Adjusting max GPU bytes of client 2879618 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2429129
+Sending max GPU bytes 2421999097 to client 2551719
+Sending max GPU bytes 2421999097 to client 2642430
+Sending max GPU bytes 2421999097 to client 2794371
+Sending max GPU bytes 2421999097 to client 2879618
+Client 2345938 removed.
+Connection established with 127.0.0.1:53182
+Registered client pid 3093833, model 'patchdropout_32', model size 0 bytes
+Adding client 3093833
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 2879618 to 2075999226
+Adjusting max GPU bytes of client 3093833 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2429129 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 2879618 to 2075999226
+Adjusting max GPU bytes of client 3093833 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2429129
+Sending max GPU bytes 2075999226 to client 2551719
+Sending max GPU bytes 2075999226 to client 2642430
+Sending max GPU bytes 2075999226 to client 2794371
+Sending max GPU bytes 2075999226 to client 2879618
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 3093833 not found in GPU compute processes
+Cut clients within their new limits after 0.9 s
+Sending max GPU bytes 2075999226 to client 3093833
+PID 3093833 not found in GPU compute processes
+PID 3093833 not found in GPU compute processes
+GPU memory usage decreased below threshold: 4829741056 bytes
+Start training ...
+PID 3093833 not found in GPU compute processes
+PID 3093833 not found in GPU compute processes
+PID 3093833 not found in GPU compute processes
+PID 3093833 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 4140729168 from client 3093833
+Recv ACTIVATION_MEMORY 2091191812 (floor + saved activations) from client 3093833
+Client 2429129 (127.0.0.1:43460) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2551719 to 2421999097
+Adjusting max GPU bytes of client 2642430 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Adjusting max GPU bytes of client 2879618 to 2421999097
+Adjusting max GPU bytes of client 3093833 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2551719
+Sending max GPU bytes 2421999097 to client 2642430
+Sending max GPU bytes 2421999097 to client 2794371
+Sending max GPU bytes 2421999097 to client 2879618
+Sending max GPU bytes 2421999097 to client 3093833
+Client 2429129 removed.
+PID 2429129 not found in GPU compute processes
+Connection established with 127.0.0.1:45674
+Registered client pid 3275943, model 'patchdropout_64', model size 0 bytes
+Adding client 3275943
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 2879618 to 2075999226
+Adjusting max GPU bytes of client 3093833 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2551719 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 2879618 to 2075999226
+Adjusting max GPU bytes of client 3093833 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2551719
+Sending max GPU bytes 2075999226 to client 2642430
+Sending max GPU bytes 2075999226 to client 2794371
+Sending max GPU bytes 2075999226 to client 2879618
+Sending max GPU bytes 2075999226 to client 3093833
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 3275943 not found in GPU compute processes
+Cut clients within their new limits after 0.3 s
+Sending max GPU bytes 2075999226 to client 3275943
+PID 3275943 not found in GPU compute processes
+GPU memory usage decreased below threshold: 5077204992 bytes
+Start training ...
+PID 3275943 not found in GPU compute processes
+PID 3275943 not found in GPU compute processes
+PID 3275943 not found in GPU compute processes
+PID 3275943 not found in GPU compute processes
+PID 3275943 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 7599882320 from client 3275943
+Recv ACTIVATION_MEMORY 2732304644 (floor + saved activations) from client 3275943
+Client 2551719 (127.0.0.1:47810) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2642430 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Adjusting max GPU bytes of client 2879618 to 2421999097
+Adjusting max GPU bytes of client 3093833 to 2421999097
+Adjusting max GPU bytes of client 3275943 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2642430
+Sending max GPU bytes 2421999097 to client 2794371
+Sending max GPU bytes 2421999097 to client 2879618
+Sending max GPU bytes 2421999097 to client 3093833
+Sending max GPU bytes 2421999097 to client 3275943
+Client 2551719 removed.
+PID 2551719 not found in GPU compute processes
+Connection established with 127.0.0.1:58998
+Registered client pid 3400776, model 'patchdropout_32', model size 0 bytes
+Adding client 3400776
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 2879618 to 2075999226
+Adjusting max GPU bytes of client 3093833 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3400776 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 2879618 to 2075999226
+Adjusting max GPU bytes of client 3093833 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3400776 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2642430
+Sending max GPU bytes 2075999226 to client 2794371
+Sending max GPU bytes 2075999226 to client 2879618
+Sending max GPU bytes 2075999226 to client 3093833
+Sending max GPU bytes 2075999226 to client 3275943
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 3400776 not found in GPU compute processes
+PID 3400776 not found in GPU compute processes
+PID 3400776 not found in GPU compute processes
+Cut clients within their new limits after 2.2 s
+Sending max GPU bytes 2075999226 to client 3400776
+PID 3400776 not found in GPU compute processes
+PID 3400776 not found in GPU compute processes
+GPU memory usage decreased below threshold: 4833935360 bytes
+Start training ...
+PID 3400776 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 4140729168 from client 3400776
+Recv ACTIVATION_MEMORY 2091191812 (floor + saved activations) from client 3400776
+Client 2879618 (127.0.0.1:56294) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2642430 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Adjusting max GPU bytes of client 3093833 to 2421999097
+Adjusting max GPU bytes of client 3275943 to 2421999097
+Adjusting max GPU bytes of client 3400776 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2642430
+Sending max GPU bytes 2421999097 to client 2794371
+Sending max GPU bytes 2421999097 to client 3093833
+Sending max GPU bytes 2421999097 to client 3275943
+Sending max GPU bytes 2421999097 to client 3400776
+Client 2879618 removed.
+Connection established with 127.0.0.1:47730
+Registered client pid 3446156, model 'googlenet_32', model size 0 bytes
+Adding client 3446156
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3093833 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3400776 to 2075999226
+Adjusting max GPU bytes of client 3446156 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3093833 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3400776 to 2075999226
+Adjusting max GPU bytes of client 3446156 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2642430
+Sending max GPU bytes 2075999226 to client 2794371
+Sending max GPU bytes 2075999226 to client 3093833
+Sending max GPU bytes 2075999226 to client 3275943
+Sending max GPU bytes 2075999226 to client 3400776
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 2075999226 to client 3446156
+PID 3446156 not found in GPU compute processes
+PID 3446156 not found in GPU compute processes
+GPU memory usage decreased below threshold: 5242880000 bytes
+Start training ...
+PID 3446156 not found in GPU compute processes
+PID 3446156 not found in GPU compute processes
+PID 3446156 not found in GPU compute processes
+PID 3446156 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 863204240 from client 3446156
+Recv ACTIVATION_MEMORY 545330436 (floor + saved activations) from client 3446156
+Client 3093833 (127.0.0.1:53182) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2642430 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Adjusting max GPU bytes of client 3275943 to 2421999097
+Adjusting max GPU bytes of client 3400776 to 2421999097
+Adjusting max GPU bytes of client 3446156 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2642430
+Sending max GPU bytes 2421999097 to client 2794371
+Sending max GPU bytes 2421999097 to client 3275943
+Sending max GPU bytes 2421999097 to client 3400776
+Sending max GPU bytes 2421999097 to client 3446156
+Client 3093833 removed.
+Connection established with 127.0.0.1:35566
+Registered client pid 3537352, model 'googlenet_64', model size 0 bytes
+Adding client 3537352
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3400776 to 2075999226
+Adjusting max GPU bytes of client 3446156 to 2075999226
+Adjusting max GPU bytes of client 3537352 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3400776 to 2075999226
+Adjusting max GPU bytes of client 3446156 to 2075999226
+Adjusting max GPU bytes of client 3537352 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2642430
+Sending max GPU bytes 2075999226 to client 2794371
+Sending max GPU bytes 2075999226 to client 3275943
+Sending max GPU bytes 2075999226 to client 3400776
+Sending max GPU bytes 2075999226 to client 3446156
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 2075999226 to client 3537352
+PID 3537352 not found in GPU compute processes
+PID 3537352 not found in GPU compute processes
+GPU memory usage decreased below threshold: 6897532928 bytes
+Start training ...
+PID 3537352 not found in GPU compute processes
+PID 3537352 not found in GPU compute processes
+PID 3537352 not found in GPU compute processes
+PID 3537352 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 1700419472 from client 3537352
+Recv ACTIVATION_MEMORY 986597380 (floor + saved activations) from client 3537352
+Client 3446156 (127.0.0.1:47730) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2642430 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Adjusting max GPU bytes of client 3275943 to 2421999097
+Adjusting max GPU bytes of client 3400776 to 2421999097
+Adjusting max GPU bytes of client 3537352 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2642430
+Sending max GPU bytes 2421999097 to client 2794371
+Sending max GPU bytes 2421999097 to client 3275943
+Sending max GPU bytes 2421999097 to client 3400776
+Sending max GPU bytes 2421999097 to client 3537352
+Client 3446156 removed.
+Connection established with 127.0.0.1:51656
+Registered client pid 3734662, model 'resnet152_64', model size 0 bytes
+Adding client 3734662
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3400776 to 2075999226
+Adjusting max GPU bytes of client 3537352 to 2075999226
+Adjusting max GPU bytes of client 3734662 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3400776 to 2075999226
+Adjusting max GPU bytes of client 3537352 to 2075999226
+Adjusting max GPU bytes of client 3734662 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2642430
+Sending max GPU bytes 2075999226 to client 2794371
+Sending max GPU bytes 2075999226 to client 3275943
+Sending max GPU bytes 2075999226 to client 3400776
+Sending max GPU bytes 2075999226 to client 3537352
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 2075999226 to client 3734662
+PID 3734662 not found in GPU compute processes
+PID 3734662 not found in GPU compute processes
+GPU memory usage decreased below threshold: 5437915136 bytes
+Start training ...
+PID 3734662 not found in GPU compute processes
+PID 3734662 not found in GPU compute processes
+PID 3734662 not found in GPU compute processes
+PID 3734662 not found in GPU compute processes
+PID 3734662 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 11745239696 from client 3734662
+Recv ACTIVATION_MEMORY 3579606532 (floor + saved activations) from client 3734662
+Client 3400776 (127.0.0.1:58998) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2642430 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Adjusting max GPU bytes of client 3275943 to 2421999097
+Adjusting max GPU bytes of client 3537352 to 2421999097
+Adjusting max GPU bytes of client 3734662 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2642430
+Sending max GPU bytes 2421999097 to client 2794371
+Sending max GPU bytes 2421999097 to client 3275943
+Sending max GPU bytes 2421999097 to client 3537352
+Sending max GPU bytes 2421999097 to client 3734662
+Client 3400776 removed.
+Connection established with 127.0.0.1:40844
+Registered client pid 3842868, model 'patchdropout_64', model size 0 bytes
+Adding client 3842868
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3537352 to 2075999226
+Adjusting max GPU bytes of client 3734662 to 2075999226
+Adjusting max GPU bytes of client 3842868 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2642430 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3537352 to 2075999226
+Adjusting max GPU bytes of client 3734662 to 2075999226
+Adjusting max GPU bytes of client 3842868 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2642430
+Sending max GPU bytes 2075999226 to client 2794371
+Sending max GPU bytes 2075999226 to client 3275943
+Sending max GPU bytes 2075999226 to client 3537352
+Sending max GPU bytes 2075999226 to client 3734662
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 3842868 not found in GPU compute processes
+PID 3842868 not found in GPU compute processes
+Cut clients within their new limits after 0.8 s
+Sending max GPU bytes 2075999226 to client 3842868
+PID 3842868 not found in GPU compute processes
+GPU memory usage decreased below threshold: 5473566720 bytes
+Start training ...
+PID 3842868 not found in GPU compute processes
+PID 3842868 not found in GPU compute processes
+PID 3842868 not found in GPU compute processes
+PID 3842868 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 7599882320 from client 3842868
+Recv ACTIVATION_MEMORY 2732304644 (floor + saved activations) from client 3842868
+Client 2642430 (127.0.0.1:58760) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Adjusting max GPU bytes of client 3275943 to 2421999097
+Adjusting max GPU bytes of client 3537352 to 2421999097
+Adjusting max GPU bytes of client 3734662 to 2421999097
+Adjusting max GPU bytes of client 3842868 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2794371
+Sending max GPU bytes 2421999097 to client 3275943
+Sending max GPU bytes 2421999097 to client 3537352
+Sending max GPU bytes 2421999097 to client 3734662
+Sending max GPU bytes 2421999097 to client 3842868
+Client 2642430 removed.
+Connection established with 127.0.0.1:37810
+Registered client pid 4062126, model 'googlenet_32', model size 0 bytes
+Adding client 4062126
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3537352 to 2075999226
+Adjusting max GPU bytes of client 3734662 to 2075999226
+Adjusting max GPU bytes of client 3842868 to 2075999226
+Adjusting max GPU bytes of client 4062126 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3537352 to 2075999226
+Adjusting max GPU bytes of client 3734662 to 2075999226
+Adjusting max GPU bytes of client 3842868 to 2075999226
+Adjusting max GPU bytes of client 4062126 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2794371
+Sending max GPU bytes 2075999226 to client 3275943
+Sending max GPU bytes 2075999226 to client 3537352
+Sending max GPU bytes 2075999226 to client 3734662
+Sending max GPU bytes 2075999226 to client 3842868
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+PID 4062126 not found in GPU compute processes
+PID 4062126 not found in GPU compute processes
+PID 4062126 not found in GPU compute processes
+PID 4062126 not found in GPU compute processes
+PID 4062126 not found in GPU compute processes
+Cut clients within their new limits after 3.6 s
+Sending max GPU bytes 2075999226 to client 4062126
+GPU memory usage decreased below threshold: 5583667200 bytes
+Start training ...
+Recv TOTAL_LAYER_SIZE 863204240 from client 4062126
+Recv ACTIVATION_MEMORY 545330436 (floor + saved activations) from client 4062126
+Client 3537352 (127.0.0.1:35566) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Adjusting max GPU bytes of client 3275943 to 2421999097
+Adjusting max GPU bytes of client 3734662 to 2421999097
+Adjusting max GPU bytes of client 3842868 to 2421999097
+Adjusting max GPU bytes of client 4062126 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2794371
+Sending max GPU bytes 2421999097 to client 3275943
+Sending max GPU bytes 2421999097 to client 3734662
+Sending max GPU bytes 2421999097 to client 3842868
+Sending max GPU bytes 2421999097 to client 4062126
+Client 3537352 removed.
+Connection established with 127.0.0.1:54316
+Registered client pid 4097822, model 'googlenet_64', model size 0 bytes
+Adding client 4097822
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3734662 to 2075999226
+Adjusting max GPU bytes of client 3842868 to 2075999226
+Adjusting max GPU bytes of client 4062126 to 2075999226
+Adjusting max GPU bytes of client 4097822 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3275943 to 2075999226
+Adjusting max GPU bytes of client 3734662 to 2075999226
+Adjusting max GPU bytes of client 3842868 to 2075999226
+Adjusting max GPU bytes of client 4062126 to 2075999226
+Adjusting max GPU bytes of client 4097822 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2794371
+Sending max GPU bytes 2075999226 to client 3275943
+Sending max GPU bytes 2075999226 to client 3734662
+Sending max GPU bytes 2075999226 to client 3842868
+Sending max GPU bytes 2075999226 to client 4062126
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.3 s
+Sending max GPU bytes 2075999226 to client 4097822
+PID 4097822 not found in GPU compute processes
+PID 4097822 not found in GPU compute processes
+GPU memory usage decreased below threshold: 5259657216 bytes
+Start training ...
+PID 4097822 not found in GPU compute processes
+PID 4097822 not found in GPU compute processes
+PID 4097822 not found in GPU compute processes
+PID 4097822 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 1700419472 from client 4097822
+Recv ACTIVATION_MEMORY 986597380 (floor + saved activations) from client 4097822
+Client 3275943 (127.0.0.1:45674) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 2794371 to 2421999097
+Adjusting max GPU bytes of client 3734662 to 2421999097
+Adjusting max GPU bytes of client 3842868 to 2421999097
+Adjusting max GPU bytes of client 4062126 to 2421999097
+Adjusting max GPU bytes of client 4097822 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 2794371
+Sending max GPU bytes 2421999097 to client 3734662
+Sending max GPU bytes 2421999097 to client 3842868
+Sending max GPU bytes 2421999097 to client 4062126
+Sending max GPU bytes 2421999097 to client 4097822
+Client 3275943 removed.
+Connection established with 127.0.0.1:38190
+Registered client pid 4115805, model 'resnet152_64', model size 0 bytes
+Adding client 4115805
+Client added. Total clients: 7
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3734662 to 2075999226
+Adjusting max GPU bytes of client 3842868 to 2075999226
+Adjusting max GPU bytes of client 4062126 to 2075999226
+Adjusting max GPU bytes of client 4097822 to 2075999226
+Adjusting max GPU bytes of client 4115805 to 2075999226
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2075999226
+Adjusting max GPU bytes of client 2794371 to 2075999226
+Adjusting max GPU bytes of client 3734662 to 2075999226
+Adjusting max GPU bytes of client 3842868 to 2075999226
+Adjusting max GPU bytes of client 4062126 to 2075999226
+Adjusting max GPU bytes of client 4097822 to 2075999226
+Adjusting max GPU bytes of client 4115805 to 2075999226
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2075999226 to client 2310919
+Sending max GPU bytes 2075999226 to client 2794371
+Sending max GPU bytes 2075999226 to client 3734662
+Sending max GPU bytes 2075999226 to client 3842868
+Sending max GPU bytes 2075999226 to client 4062126
+Sending max GPU bytes 2075999226 to client 4097822
+Cut 6 client(s); waiting for them to shrink before sending 1 other limit(s)
+Cut clients within their new limits after 0.2 s
+Sending max GPU bytes 2075999226 to client 4115805
+PID 4115805 not found in GPU compute processes
+PID 4115805 not found in GPU compute processes
+GPU memory usage decreased below threshold: 6736052224 bytes
+Start training ...
+PID 4115805 not found in GPU compute processes
+PID 4115805 not found in GPU compute processes
+PID 4115805 not found in GPU compute processes
+PID 4115805 not found in GPU compute processes
+Recv TOTAL_LAYER_SIZE 11745239696 from client 4115805
+Recv ACTIVATION_MEMORY 3577511428 (floor + saved activations) from client 4115805
+Client 2794371 (127.0.0.1:59258) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2421999097
+Adjusting max GPU bytes of client 3734662 to 2421999097
+Adjusting max GPU bytes of client 3842868 to 2421999097
+Adjusting max GPU bytes of client 4062126 to 2421999097
+Adjusting max GPU bytes of client 4097822 to 2421999097
+Adjusting max GPU bytes of client 4115805 to 2421999097
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2421999097 to client 2310919
+Sending max GPU bytes 2421999097 to client 3734662
+Sending max GPU bytes 2421999097 to client 3842868
+Sending max GPU bytes 2421999097 to client 4062126
+Sending max GPU bytes 2421999097 to client 4097822
+Sending max GPU bytes 2421999097 to client 4115805
+Client 2794371 removed.
+Client 4062126 (127.0.0.1:37810) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 2906398917
+Adjusting max GPU bytes of client 3734662 to 2906398917
+Adjusting max GPU bytes of client 3842868 to 2906398917
+Adjusting max GPU bytes of client 4097822 to 2906398917
+Adjusting max GPU bytes of client 4115805 to 2906398917
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 2906398917 to client 2310919
+Sending max GPU bytes 2906398917 to client 3734662
+Sending max GPU bytes 2906398917 to client 3842868
+Sending max GPU bytes 2906398917 to client 4097822
+Sending max GPU bytes 2906398917 to client 4115805
+Client 4062126 removed.
+Recv ACTIVATION_MEMORY 3921446404 (floor + saved activations) from client 3734662
+Recv ACTIVATION_MEMORY 3904662020 (floor + saved activations) from client 4115805
+Client 4097822 (127.0.0.1:54316) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 2310919 to 3632998646
+Adjusting max GPU bytes of client 3734662 to 3632998646
+Adjusting max GPU bytes of client 3842868 to 3632998646
+Adjusting max GPU bytes of client 4115805 to 3632998646
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 3632998646 to client 2310919
+Sending max GPU bytes 3632998646 to client 3734662
+Sending max GPU bytes 3632998646 to client 3842868
+Sending max GPU bytes 3632998646 to client 4115805
+Client 4097822 removed.
+Recv ACTIVATION_MEMORY 4137453060 (floor + saved activations) from client 4115805
+Recv ACTIVATION_MEMORY 4137453060 (floor + saved activations) from client 3734662
+Client 2310919 (127.0.0.1:44746) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 3734662 to 4843998194
+Adjusting max GPU bytes of client 3842868 to 4843998194
+Adjusting max GPU bytes of client 4115805 to 4843998194
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 4843998194 to client 3734662
+Sending max GPU bytes 4843998194 to client 3842868
+Sending max GPU bytes 4843998194 to client 4115805
+Client 2310919 removed.
+Client 3842868 (127.0.0.1:40844) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 3734662 to 7265997291
+Adjusting max GPU bytes of client 4115805 to 7265997291
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 7265997291 to client 3734662
+Sending max GPU bytes 7265997291 to client 4115805
+Client 3842868 removed.
+Client 3734662 (127.0.0.1:51656) disconnected
+Adjusting max GPU bytes...
+Use solver mode: 0
+Adjusting max GPU bytes of client 4115805 to 14531994583
+Signaling running clients to adjust memory usage...
+Sending max GPU bytes 14531994583 to client 4115805
+Client 3734662 removed.
+Client 4115805 (127.0.0.1:38190) disconnected
+Adjusting max GPU bytes...
+Signaling running clients to adjust memory usage...
+Client 4115805 removed.
