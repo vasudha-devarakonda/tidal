@@ -1,0 +1,51 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: 849
+CUDA_VISIBLE_DEVICES: 1
+Training GPU: NVIDIA A16
+============================================================
+static_hook: models.googlenet_hooked, offloading 1 of 14 units
+Model: googlenet
+Parameters: 6.4M
+Model parameters use 24.58 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 500
+Training started at: 2026-12-03 17:35:14
+Epoch [1/2], Iteration [50/500], Loss: 4.7209, LR: 0.0100
+Epoch [1/2], Iteration [100/500], Loss: 4.3259, LR: 0.0200
+Epoch [1/2], Iteration [150/500], Loss: 4.7645, LR: 0.0300
+Epoch [1/2], Iteration [200/500], Loss: 4.5295, LR: 0.0400
+Epoch [1/2], Iteration [250/500], Loss: 4.2756, LR: 0.0500
+Epoch [1/2], Iteration [300/500], Loss: 4.3624, LR: 0.0600
+Epoch [1/2], Iteration [350/500], Loss: 4.0780, LR: 0.0700
+Epoch [1/2], Iteration [400/500], Loss: 4.2464, LR: 0.0800
+Epoch [1/2], Iteration [450/500], Loss: 4.2850, LR: 0.0900
+Epoch [1/2], Iteration [500/500], Loss: 4.0085, LR: 0.1000
+Epoch 1 completed | Average loss: 4.4344 | Train acc: 3.79% | Time: 520.98s
+Epoch 1 memory | avg after fwd: 0.42 GB | avg after bwd: 0.09 GB | avg peak: 0.43 GB
+Epoch [2/2], Iteration [50/500], Loss: 4.2405, LR: 0.1000
+Epoch [2/2], Iteration [100/500], Loss: 3.7156, LR: 0.1000
+Epoch [2/2], Iteration [150/500], Loss: 3.9831, LR: 0.1000
+Epoch [2/2], Iteration [200/500], Loss: 3.9080, LR: 0.1000
+Epoch [2/2], Iteration [250/500], Loss: 4.3425, LR: 0.1000
+Epoch [2/2], Iteration [300/500], Loss: 3.9139, LR: 0.1000
+Epoch [2/2], Iteration [350/500], Loss: 4.1842, LR: 0.1000
+Epoch [2/2], Iteration [400/500], Loss: 3.8018, LR: 0.1000
+Epoch [2/2], Iteration [450/500], Loss: 3.8425, LR: 0.1000
+Epoch [2/2], Iteration [500/500], Loss: 3.9801, LR: 0.1000
+Epoch 2 completed | Average loss: 4.0816 | Train acc: 6.44% | Time: 520.37s
+Epoch 2 memory | avg after fwd: 0.42 GB | avg after bwd: 0.09 GB | avg peak: 0.43 GB
+============================================================
+TRAINING COMPLETED
+Model: googlenet
+Training started:  2026-12-03 17:35:14
+Training finished: 2026-12-03 17:52:36
+Total training time: 1041.35 seconds
+Peak GPU memory: 0.43 GB
+============================================================

@@ -1,0 +1,97 @@
+{
+  "run": "tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542",
+  "settings": {
+    "schedule": "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/schedules/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook",
+    "max_windows": 10,
+    "speedup": 1.0,
+    "poll": 60,
+    "mem": "8G",
+    "time": "24:00:00",
+    "python": "/home/tiendat.ng.cs/anaconda3/envs/pytorch_mm/bin/python",
+    "windows": 10,
+    "jobs": 86
+  },
+  "jobs": 86,
+  "states": {
+    "COMPLETED": 86
+  },
+  "makespan_min": 268.0,
+  "wait_s": {
+    "n": 86,
+    "mean": 3641.93,
+    "median": 3230.0,
+    "p95": 8057.0,
+    "max": 8547.0
+  },
+  "run_s": {
+    "n": 86,
+    "mean": 2752.01,
+    "median": 2047.5,
+    "p95": 7419.0,
+    "max": 8159.0
+  },
+  "slowdown": {
+    "n": 86,
+    "mean": 9.72,
+    "median": 11.94,
+    "p95": 14.99,
+    "max": 15.58
+  },
+  "slowdown_by_type": {
+    "googlenet_32": {
+      "n": 12,
+      "mean": 13.53,
+      "median": 13.02,
+      "p95": 15.2,
+      "max": 15.2
+    },
+    "googlenet_64": {
+      "n": 19,
+      "mean": 12.66,
+      "median": 13.35,
+      "p95": 15.58,
+      "max": 15.58
+    },
+    "patchdropout_32": {
+      "n": 16,
+      "mean": 4.55,
+      "median": 4.71,
+      "p95": 5.27,
+      "max": 5.27
+    },
+    "patchdropout_64": {
+      "n": 15,
+      "mean": 4.18,
+      "median": 4.31,
+      "p95": 5.25,
+      "max": 5.25
+    },
+    "resnet152_32": {
+      "n": 14,
+      "mean": 12.99,
+      "median": 13.74,
+      "p95": 14.62,
+      "max": 14.62
+    },
+    "resnet152_64": {
+      "n": 10,
+      "mean": 11.61,
+      "median": 12.85,
+      "p95": 14.22,
+      "max": 14.22
+    }
+  },
+  "jobs_per_gpu": {
+    "gpu0": 25,
+    "gpu1": 22,
+    "gpu2": 16,
+    "gpu3": 23
+  },
+  "max_pending": 59,
+  "peak_gpu_used_mb": {
+    "gpu0": 10399.0,
+    "gpu1": 11421.0,
+    "gpu2": 12664.0,
+    "gpu3": 12664.0
+  }
+}

@@ -1,0 +1,1 @@
+fifo_static_hook /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542

@@ -1,0 +1,16 @@
+Run:       tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542
+System:    FIFO (Slurm) with static_hook
+Workload:  tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook
+           updated, 3 models (googlenet, patchdropout, resnet152) x batch 32/64
+           windows 0-9 (10 x 5 min), 86 jobs, real-time arrivals (speedup 1)
+Hardware:  1 node, 4x NVIDIA A16 (15 GB each)
+Scheduler: Slurm FIFO (sched/builtin, no backfill); each job asks --gres=shard:N (~N GB, 15 shards per A16), 1 CPU, 8G RAM
+static_hook: every job trains its models/*_hooked.py copy (train.py -saved-tensor-hooks -offload-units N):
+           saved activations of its first N units go to pinned CPU memory in forward and back for backward
+           units offloaded: resnet152 9/52, googlenet 1/14, patchdropout 2/14 (the RTX 6000 copies' fractions)
+           shards (from the schedule): googlenet_32 2, googlenet_64 2, patchdropout 3, resnet152_32 3, resnet152_64 4
+PyTorch:   custom build (pytorch_mm env), no USE_MM; hooked models from tidal commit c2645fd (branch static-hook-experiments)
+Launched:  mother_script.sh, session mother_runs/20261203_152542 (step 1b only)
+Ran:       2026-12-03 15:25:42 -> 2026-12-03 19:53:41
+Result:    86/86 completed | makespan 268 min | avg arrival-to-finish 6,394 s
+Note:      FIFO baseline (same jobs, no hooks): fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_20261130_011453

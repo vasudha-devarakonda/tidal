@@ -1,0 +1,3 @@
+[2026-12-03 15:25:42] session /home/tiendat.ng.cs/tidal/mother_runs/20261203_152542 | SCHEDULE=/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/schedules/tasks_window300s_div10_day1-Sun_1days_seed0 WINDOWS=10 PLACEMENT=shards MM_MODES='' PY=/home/tiendat.ng.cs/anaconda3/envs/pytorch_mm/bin/python | pid 3504230
+[2026-12-03 15:25:42] step 1b: FIFO static_hook (Slurm), 10 windows, tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook
+[2026-12-03 19:54:11] step 1b exited 0 | run /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542

@@ -1,0 +1,13 @@
+
+=== /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542
+saved in /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542/analysis:
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final_static_hook_20261203_152542/analysis/gpu_jobs.png
+
+makespan: 268.0 min (16080 s)
+jobs 86 {'COMPLETED': 86} | makespan 268.0 min | wait median 3230.0s, p95 8057.0s, max 8547.0s | slowdown median 11.94x | jobs per GPU {'gpu0': 25, 'gpu1': 22, 'gpu2': 16, 'gpu3': 23}
