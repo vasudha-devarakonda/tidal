@@ -27,7 +27,22 @@ MILESTONES = [60, 120, 160]
 NETS = ["resnet152", "inceptionv4", "googlenet", "patchdropout", "stochasticdepth101"]
 
 
-def get_network(name, num_classes=100):
+HOOKED = {"resnet152": ("models.resnet_hooked", "resnet152"),
+          "googlenet": ("models.googlenet_hooked", "googlenet"),
+          "patchdropout": ("models.patchdropout_hooked", "patchdropout")}
+
+
+def get_network(name, num_classes=100, hooked=False, offload_units=None):
+    """hooked (static_hook): the copy in models/<net>_hooked.py, which offloads the
+    saved activations of its first `offload_units` units (default: the copy's
+    DEFAULT_OFFLOAD_BLOCKS) to CPU memory with saved_tensors_hooks. Same model,
+    parameters and math as the original."""
+    if hooked:
+        if name not in HOOKED:
+            raise SystemExit(f"-saved-tensor-hooks: no hooked copy of {name} (have {sorted(HOOKED)})")
+        import importlib
+        module, fn = HOOKED[name]
+        return getattr(importlib.import_module(module), fn)(num_classes, offload_blocks=offload_units)
     if name == 'resnet152':
         from models.resnet import resnet152
         return resnet152(num_classes)
@@ -169,6 +184,11 @@ if __name__ == '__main__':
     parser.add_argument('-data-dir', type=str, default=DATA_DIR, help='CIFAR-100 location')
     parser.add_argument('-filename', type=str, default=os.path.join(HERE, "results.csv"),
                         help='CSV file to append results to')
+    parser.add_argument('-saved-tensor-hooks', action='store_true', default=False,
+                        help='static_hook: use models/<net>_hooked.py, which offloads the saved activations '
+                             'of its first units to CPU memory (same model and math)')
+    parser.add_argument('-offload-units', type=int, default=None,
+                        help='with -saved-tensor-hooks: units to offload (default: the copy\'s default)')
     args = parser.parse_args()
 
     if not torch.cuda.is_available():
@@ -191,7 +211,10 @@ if __name__ == '__main__':
         CIFAR100_TRAIN_MEAN, CIFAR100_TRAIN_STD, batch_size=args.b,
         num_workers=args.workers, shuffle=False, data_dir=args.data_dir)
 
-    net = get_network(args.net, num_classes)
+    net = get_network(args.net, num_classes, hooked=args.saved_tensor_hooks, offload_units=args.offload_units)
+    if args.saved_tensor_hooks:
+        print(f"static_hook: {type(net).__module__}, offloading {net.offload_blocks} of "
+              f"{len(net.units())} units", flush=True)
     if net is None:
         print("model not found")
         sys.exit(1)
