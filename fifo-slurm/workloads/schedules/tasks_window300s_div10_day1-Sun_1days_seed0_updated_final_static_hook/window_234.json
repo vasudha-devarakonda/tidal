@@ -1,0 +1,41 @@
+{
+  "window_index": 234,
+  "window_size_s": 300,
+  "window_start_s": 70200,
+  "trace_window_start_s": 2115000.0,
+  "day": 1,
+  "trace_tasks": 18,
+  "num_jobs": 2,
+  "jobs": [
+    {
+      "job_id": 1131,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j1131",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.6309,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 330.2,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 9",
+      "saved_tensor_hooks": true,
+      "offload_units": 9
+    },
+    {
+      "job_id": 1132,
+      "job_type": "patchdropout_64",
+      "name": "patchdropout_64_j1132",
+      "model": "patchdropout",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.8354,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 613.4,
+      "command": "python train.py -net patchdropout -b 64 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 2",
+      "saved_tensor_hooks": true,
+      "offload_units": 2
+    }
+  ]
+}

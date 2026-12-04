@@ -1,0 +1,41 @@
+{
+  "window_index": 184,
+  "window_size_s": 300,
+  "window_start_s": 55200,
+  "trace_window_start_s": 2100000.0,
+  "day": 1,
+  "trace_tasks": 17,
+  "num_jobs": 2,
+  "jobs": [
+    {
+      "job_id": 897,
+      "job_type": "resnet152_64",
+      "name": "resnet152_64_j897",
+      "model": "resnet152",
+      "batch_size": 64,
+      "shards": 4,
+      "peak_mem_gb": 2.6857,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 573.8,
+      "command": "python train.py -net resnet152 -b 64 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 9",
+      "saved_tensor_hooks": true,
+      "offload_units": 9
+    },
+    {
+      "job_id": 898,
+      "job_type": "resnet152_64",
+      "name": "resnet152_64_j898",
+      "model": "resnet152",
+      "batch_size": 64,
+      "shards": 4,
+      "peak_mem_gb": 2.6857,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 573.8,
+      "command": "python train.py -net resnet152 -b 64 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 9",
+      "saved_tensor_hooks": true,
+      "offload_units": 9
+    }
+  ]
+}

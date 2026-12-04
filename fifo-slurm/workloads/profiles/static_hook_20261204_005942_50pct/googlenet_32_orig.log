@@ -1,0 +1,36 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: Not set
+CUDA_VISIBLE_DEVICES: 0
+Training GPU: NVIDIA A16
+============================================================
+Model: googlenet
+Parameters: 6.4M
+Model parameters use 24.58 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 150
+Training started at: 2026-12-04 00:59:47
+Epoch [1/2], Iteration [50/150], Loss: 4.6788, LR: 0.0333
+Epoch [1/2], Iteration [100/150], Loss: 4.7184, LR: 0.0667
+Epoch [1/2], Iteration [150/150], Loss: 4.7857, LR: 0.1000
+Epoch 1 completed | Average loss: 4.7002 | Train acc: 2.60% | Time: 28.29s
+Epoch 1 memory | avg after fwd: 0.48 GB | avg after bwd: 0.09 GB | avg peak: 0.48 GB
+Epoch [2/2], Iteration [50/150], Loss: 4.7574, LR: 0.1000
+Epoch [2/2], Iteration [100/150], Loss: 4.4642, LR: 0.1000
+Epoch [2/2], Iteration [150/150], Loss: 4.2970, LR: 0.1000
+Epoch 2 completed | Average loss: 4.4054 | Train acc: 3.48% | Time: 28.01s
+Epoch 2 memory | avg after fwd: 0.48 GB | avg after bwd: 0.09 GB | avg peak: 0.48 GB
+============================================================
+TRAINING COMPLETED
+Model: googlenet
+Training started:  2026-12-04 00:59:47
+Training finished: 2026-12-04 01:00:43
+Total training time: 56.30 seconds
+Peak GPU memory: 0.48 GB
+============================================================

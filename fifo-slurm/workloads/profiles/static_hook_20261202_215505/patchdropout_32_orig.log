@@ -1,0 +1,38 @@
+Pytorch imported
+USE_DYNAMIC_OFFLOAD is set to false
+MEMORY_LIMIT_HEADROOM_RATIO is set to 0.150000
+MEMORY_LIMIT_USAGE_RATIO is set to 0.850000
+============================================================
+Hostname: csce-nguyen-s6.engr.tamu.edu
+Slurm Job ID: Not set
+CUDA_VISIBLE_DEVICES: 0
+Training GPU: NVIDIA A16
+============================================================
+/home/tiendat.ng.cs/pytorch-2.3.0/torch/nn/modules/transformer.py:306: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+Model: patchdropout
+Parameters: 85.2M
+Model parameters use 325.09 MB of GPU memory
+Dataset: CIFAR-100 (50000 train images, 32x32)
+Batch size: 32
+Epochs: 2
+Iterations per epoch: 150
+Training started at: 2026-12-02 21:56:14
+Epoch [1/2], Iteration [50/150], Loss: 5.7557, LR: 0.0333
+Epoch [1/2], Iteration [100/150], Loss: 6.6276, LR: 0.0667
+Epoch [1/2], Iteration [150/150], Loss: 4.4969, LR: 0.1000
+Epoch 1 completed | Average loss: 5.9140 | Train acc: 2.02% | Time: 46.71s
+Epoch 1 memory | avg after fwd: 1.28 GB | avg after bwd: 0.98 GB | avg peak: 1.31 GB
+Epoch [2/2], Iteration [50/150], Loss: 4.4053, LR: 0.1000
+Epoch [2/2], Iteration [100/150], Loss: 4.5171, LR: 0.1000
+Epoch [2/2], Iteration [150/150], Loss: 4.2700, LR: 0.1000
+Epoch 2 completed | Average loss: 4.4601 | Train acc: 2.73% | Time: 46.81s
+Epoch 2 memory | avg after fwd: 1.28 GB | avg after bwd: 0.98 GB | avg peak: 1.31 GB
+============================================================
+TRAINING COMPLETED
+Model: patchdropout
+Training started:  2026-12-02 21:56:14
+Training finished: 2026-12-02 21:57:47
+Total training time: 93.52 seconds
+Peak GPU memory: 1.31 GB
+============================================================

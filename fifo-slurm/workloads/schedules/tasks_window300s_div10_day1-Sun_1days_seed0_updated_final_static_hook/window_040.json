@@ -1,0 +1,56 @@
+{
+  "window_index": 40,
+  "window_size_s": 300,
+  "window_start_s": 12000,
+  "trace_window_start_s": 2056800.0,
+  "day": 1,
+  "trace_tasks": 26,
+  "num_jobs": 3,
+  "jobs": [
+    {
+      "job_id": 208,
+      "job_type": "patchdropout_64",
+      "name": "patchdropout_64_j208",
+      "model": "patchdropout",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.8354,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 613.4,
+      "command": "python train.py -net patchdropout -b 64 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 2",
+      "saved_tensor_hooks": true,
+      "offload_units": 2
+    },
+    {
+      "job_id": 209,
+      "job_type": "resnet152_64",
+      "name": "resnet152_64_j209",
+      "model": "resnet152",
+      "batch_size": 64,
+      "shards": 4,
+      "peak_mem_gb": 2.6857,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 573.8,
+      "command": "python train.py -net resnet152 -b 64 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 9",
+      "saved_tensor_hooks": true,
+      "offload_units": 9
+    },
+    {
+      "job_id": 210,
+      "job_type": "googlenet_32",
+      "name": "googlenet_32_j210",
+      "model": "googlenet",
+      "batch_size": 32,
+      "shards": 2,
+      "peak_mem_gb": 0.5363,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 79.2,
+      "command": "python train.py -net googlenet -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 1",
+      "saved_tensor_hooks": true,
+      "offload_units": 1
+    }
+  ]
+}

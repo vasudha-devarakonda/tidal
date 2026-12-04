@@ -1,0 +1,71 @@
+{
+  "window_index": 235,
+  "window_size_s": 300,
+  "window_start_s": 70500,
+  "trace_window_start_s": 2115300.0,
+  "day": 1,
+  "trace_tasks": 43,
+  "num_jobs": 4,
+  "jobs": [
+    {
+      "job_id": 1133,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j1133",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 2,
+      "peak_mem_gb": 0.8968,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 146.4,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 1",
+      "saved_tensor_hooks": true,
+      "offload_units": 1
+    },
+    {
+      "job_id": 1134,
+      "job_type": "googlenet_64",
+      "name": "googlenet_64_j1134",
+      "model": "googlenet",
+      "batch_size": 64,
+      "shards": 2,
+      "peak_mem_gb": 0.8968,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 146.4,
+      "command": "python train.py -net googlenet -b 64 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 1",
+      "saved_tensor_hooks": true,
+      "offload_units": 1
+    },
+    {
+      "job_id": 1135,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j1135",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.6309,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 330.2,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 9",
+      "saved_tensor_hooks": true,
+      "offload_units": 9
+    },
+    {
+      "job_id": 1136,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j1136",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.6309,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 330.2,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 9",
+      "saved_tensor_hooks": true,
+      "offload_units": 9
+    }
+  ]
+}

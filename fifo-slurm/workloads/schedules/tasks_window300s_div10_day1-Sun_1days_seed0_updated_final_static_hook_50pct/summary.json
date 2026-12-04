@@ -1,0 +1,104 @@
+{
+  "settings": {
+    "window": 300,
+    "divide": 10,
+    "day": 1,
+    "days": 1,
+    "seed": 0,
+    "epochs": 2,
+    "iters": 500,
+    "out_dir": "/home/vasudha.devarakonda/tidal/fifo-slurm/workloads/schedules"
+  },
+  "job_types": [
+    "resnet152_32",
+    "resnet152_64",
+    "googlenet_32",
+    "googlenet_64",
+    "patchdropout_32",
+    "patchdropout_64"
+  ],
+  "num_windows": 288,
+  "total_trace_tasks": 13562,
+  "total_jobs": 1361,
+  "jobs_per_window": {
+    "min": 1,
+    "mean": 4.73,
+    "max": 29
+  },
+  "job_type_counts": {
+    "googlenet_32": 218,
+    "googlenet_64": 241,
+    "patchdropout_32": 232,
+    "patchdropout_64": 236,
+    "resnet152_32": 203,
+    "resnet152_64": 231
+  },
+  "total_expected_gpu_seconds": 484299.7,
+  "static_hook": {
+    "derived_from": "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/schedules/tasks_window300s_div10_day1-Sun_1days_seed0_updated_final",
+    "profile": "/home/tiendat.ng.cs/tidal/fifo-slurm/workloads/profiles/profile_static_hook_20261204_005942_50pct.csv",
+    "made": "2026-12-04T01:16:25",
+    "per_job_type": {
+      "googlenet_32": {
+        "offload_units": 7,
+        "units_total": 14,
+        "peak_mem_gb": 0.361,
+        "shards": 2,
+        "mem_ratio": 0.6017,
+        "runtime_ratio": 1.2285,
+        "schedule_peak_mem_gb": 0.6,
+        "schedule_shards": 2
+      },
+      "googlenet_64": {
+        "offload_units": 7,
+        "units_total": 14,
+        "peak_mem_gb": 0.5557,
+        "shards": 2,
+        "mem_ratio": 0.5448,
+        "runtime_ratio": 1.2293,
+        "schedule_peak_mem_gb": 1.02,
+        "schedule_shards": 3
+      },
+      "patchdropout_32": {
+        "offload_units": 7,
+        "units_total": 14,
+        "peak_mem_gb": 1.306,
+        "shards": 3,
+        "mem_ratio": 0.9969,
+        "runtime_ratio": 1.046,
+        "schedule_peak_mem_gb": 1.31,
+        "schedule_shards": 3
+      },
+      "patchdropout_64": {
+        "offload_units": 7,
+        "units_total": 14,
+        "peak_mem_gb": 1.32,
+        "shards": 3,
+        "mem_ratio": 0.6769,
+        "runtime_ratio": 1.0386,
+        "schedule_peak_mem_gb": 1.95,
+        "schedule_shards": 3
+      },
+      "resnet152_32": {
+        "offload_units": 26,
+        "units_total": 52,
+        "peak_mem_gb": 1.1112,
+        "shards": 3,
+        "mem_ratio": 0.4939,
+        "runtime_ratio": 1.0914,
+        "schedule_peak_mem_gb": 2.25,
+        "schedule_shards": 4
+      },
+      "resnet152_64": {
+        "offload_units": 26,
+        "units_total": 52,
+        "peak_mem_gb": 1.6628,
+        "shards": 3,
+        "mem_ratio": 0.4275,
+        "runtime_ratio": 1.1163,
+        "schedule_peak_mem_gb": 3.89,
+        "schedule_shards": 5
+      }
+    }
+  }
+}

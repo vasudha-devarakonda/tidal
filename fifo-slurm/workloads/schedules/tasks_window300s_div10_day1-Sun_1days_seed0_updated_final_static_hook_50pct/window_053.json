@@ -1,0 +1,41 @@
+{
+  "window_index": 53,
+  "window_size_s": 300,
+  "window_start_s": 15900,
+  "trace_window_start_s": 2060700.0,
+  "day": 1,
+  "trace_tasks": 15,
+  "num_jobs": 2,
+  "jobs": [
+    {
+      "job_id": 273,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j273",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.306,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 324.1,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 7",
+      "saved_tensor_hooks": true,
+      "offload_units": 7
+    },
+    {
+      "job_id": 274,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j274",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.306,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 324.1,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 7",
+      "saved_tensor_hooks": true,
+      "offload_units": 7
+    }
+  ]
+}

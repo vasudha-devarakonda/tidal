@@ -1,0 +1,56 @@
+{
+  "window_index": 39,
+  "window_size_s": 300,
+  "window_start_s": 11700,
+  "trace_window_start_s": 2056500.0,
+  "day": 1,
+  "trace_tasks": 33,
+  "num_jobs": 3,
+  "jobs": [
+    {
+      "job_id": 205,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j205",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.3058,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 322.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 2",
+      "saved_tensor_hooks": true,
+      "offload_units": 2
+    },
+    {
+      "job_id": 206,
+      "job_type": "resnet152_32",
+      "name": "resnet152_32_j206",
+      "model": "resnet152",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.6309,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 330.2,
+      "command": "python train.py -net resnet152 -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 9",
+      "saved_tensor_hooks": true,
+      "offload_units": 9
+    },
+    {
+      "job_id": 207,
+      "job_type": "patchdropout_64",
+      "name": "patchdropout_64_j207",
+      "model": "patchdropout",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.8354,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 613.4,
+      "command": "python train.py -net patchdropout -b 64 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 2",
+      "saved_tensor_hooks": true,
+      "offload_units": 2
+    }
+  ]
+}

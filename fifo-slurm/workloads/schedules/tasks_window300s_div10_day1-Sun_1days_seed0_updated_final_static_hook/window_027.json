@@ -1,0 +1,71 @@
+{
+  "window_index": 27,
+  "window_size_s": 300,
+  "window_start_s": 8100,
+  "trace_window_start_s": 2052900.0,
+  "day": 1,
+  "trace_tasks": 37,
+  "num_jobs": 4,
+  "jobs": [
+    {
+      "job_id": 171,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j171",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.3058,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 322.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 2",
+      "saved_tensor_hooks": true,
+      "offload_units": 2
+    },
+    {
+      "job_id": 172,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j172",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.3058,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 322.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 2",
+      "saved_tensor_hooks": true,
+      "offload_units": 2
+    },
+    {
+      "job_id": 173,
+      "job_type": "patchdropout_32",
+      "name": "patchdropout_32_j173",
+      "model": "patchdropout",
+      "batch_size": 32,
+      "shards": 3,
+      "peak_mem_gb": 1.3058,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 322.8,
+      "command": "python train.py -net patchdropout -b 32 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 2",
+      "saved_tensor_hooks": true,
+      "offload_units": 2
+    },
+    {
+      "job_id": 174,
+      "job_type": "patchdropout_64",
+      "name": "patchdropout_64_j174",
+      "model": "patchdropout",
+      "batch_size": 64,
+      "shards": 3,
+      "peak_mem_gb": 1.8354,
+      "epochs": 2,
+      "iters_per_epoch": 500,
+      "expected_runtime_s": 613.4,
+      "command": "python train.py -net patchdropout -b 64 -e 2 -iter-limit 500 -no-eval -saved-tensor-hooks -offload-units 2",
+      "saved_tensor_hooks": true,
+      "offload_units": 2
+    }
+  ]
+}

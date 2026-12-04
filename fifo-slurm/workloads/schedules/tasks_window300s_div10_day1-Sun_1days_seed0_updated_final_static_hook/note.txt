@@ -1,0 +1,11 @@
+static_hook version of tasks_window300s_div10_day1-Sun_1days_seed0_updated_final: same 1361 jobs and arrivals; each job runs
+its static_hook model copy (train.py -saved-tensor-hooks -offload-units N, models/*_hooked.py).
+Resources from profile_static_hook_20261202_215505.csv (A16, custom PyTorch build, one job per GPU).
+
+job_type          units offloaded  peak GB (orig -> hooked)  shards (orig -> hooked)  runtime x
+googlenet_32       1/14             0.60 ->  0.54            2 -> 2                   1.09
+googlenet_64       1/14             1.02 ->  0.90            3 -> 2                   1.08
+patchdropout_32    2/14             1.31 ->  1.31            3 -> 3                   1.04
+patchdropout_64    2/14             1.95 ->  1.84            3 -> 3                   1.04
+resnet152_32       9/52             2.25 ->  1.63            4 -> 3                   1.08
+resnet152_64       9/52             3.89 ->  2.69            5 -> 4                   1.08

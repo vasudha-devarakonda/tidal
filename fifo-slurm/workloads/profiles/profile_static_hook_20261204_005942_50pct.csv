@@ -1,0 +1,7 @@
+job_type,model,batch_size,offload_units,peak_mem_torch_gb_orig,peak_mem_torch_gb_hooked,shards_orig,shards_hooked,time_per_iter_s_orig,time_per_iter_s_hooked,runtime_ratio,status
+googlenet_32,googlenet,32,7/14,0.48,0.2888,2,2,0.1867,0.2294,1.2285,ok
+googlenet_64,googlenet,64,7/14,0.8919,0.4859,2,2,0.3687,0.4533,1.2293,ok
+patchdropout_32,patchdropout,32,7/14,1.3054,1.3014,3,3,0.3117,0.3261,1.046,ok
+patchdropout_64,patchdropout,64,7/14,1.9459,1.3172,3,3,0.5939,0.6168,1.0386,ok
+resnet152_32,resnet152,32,26/52,2.1453,1.0595,4,3,0.8789,0.9593,1.0914,ok
+resnet152_64,resnet152,64,26/52,3.7852,1.618,5,3,1.7069,1.9053,1.1163,ok
