@@ -1,0 +1,1 @@
+fifo /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441

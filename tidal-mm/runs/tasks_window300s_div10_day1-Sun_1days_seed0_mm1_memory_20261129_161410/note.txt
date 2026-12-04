@@ -1,0 +1,16 @@
+Run:       tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261129_161410
+System:    tidal-mm (mm, USE_MM=1)
+Workload:  tasks_window300s_div10_day1-Sun_1days_seed0
+           original, 5 models (googlenet, inceptionv4, patchdropout, resnet152, stochasticdepth101) x batch 32/64
+           windows 0-9 (10 x 5 min), 86 jobs, real-time arrivals (speedup 1)
+Hardware:  1 node, 4x NVIDIA A16 (15 GB each)
+mm mode:   -m 1 (proportional to floor + saved activations)
+Admission: memory (FIFO queue; job starts only if every job on the GPU keeps its floor;
+           floors.json, admit_frac 0.9, 150 MiB/job outside limits)
+Placement: shards (fewest shards in use, like Slurm)
+Headroom:  10% per job (+5% GPU overhead kept by the orchestrator)
+PyTorch:   custom build (pytorch_mm env), ~/pytorch-2.3.0 at 9dd5d08a96 (OOM fixes)
+Launched:  mother_script.sh, session mother_runs/20261129_094028
+Ran:       2026-11-29 16:14:13 -> 2026-11-29 23:11:41
+Result:    86/86 completed | makespan 417 min | avg arrival-to-finish 9,433 s
+Note:      FIFO baseline: fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441

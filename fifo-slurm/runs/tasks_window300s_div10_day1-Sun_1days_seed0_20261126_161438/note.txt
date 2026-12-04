@@ -1,0 +1,12 @@
+Run:       tasks_window300s_div10_day1-Sun_1days_seed0_20261126_161438
+System:    FIFO (Slurm)
+Workload:  tasks_window300s_div10_day1-Sun_1days_seed0
+           original, 5 models (googlenet, inceptionv4, patchdropout, resnet152, stochasticdepth101) x batch 32/64
+           windows 0-9 (10 x 5 min), 86 jobs, real-time arrivals (speedup 1)
+Hardware:  1 node, 4x NVIDIA A16 (15 GB each)
+Scheduler: Slurm FIFO (sched/builtin, no backfill); each job asks --gres=shard:N (~N GB, 15 shards per A16), 1 CPU, 8G RAM
+PyTorch:   stock PyTorch (rockamte env, another user's)
+Launched:  replay_workload.py -max-windows 10 (run by the original author)
+Ran:       2026-11-26 16:14:38 -> 2026-11-26 18:45:59
+Result:    86/86 completed | makespan 151 min | avg arrival-to-finish 2,654 s
+Note:      Reference only: different PyTorch build from the mm runs.

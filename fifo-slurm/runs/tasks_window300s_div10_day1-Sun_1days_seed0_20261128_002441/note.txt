@@ -1,0 +1,12 @@
+Run:       tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441
+System:    FIFO (Slurm)
+Workload:  tasks_window300s_div10_day1-Sun_1days_seed0
+           original, 5 models (googlenet, inceptionv4, patchdropout, resnet152, stochasticdepth101) x batch 32/64
+           windows 0-9 (10 x 5 min), 86 jobs, real-time arrivals (speedup 1)
+Hardware:  1 node, 4x NVIDIA A16 (15 GB each)
+Scheduler: Slurm FIFO (sched/builtin, no backfill); each job asks --gres=shard:N (~N GB, 15 shards per A16), 1 CPU, 8G RAM
+PyTorch:   custom PyTorch (pytorch_mm env), no USE_MM
+Launched:  mother_script.sh, session mother_runs/20261128_002441
+Ran:       2026-11-28 00:24:41 -> 2026-11-28 06:42:58
+Result:    86/86 completed | makespan 378 min | avg arrival-to-finish 8,372 s
+Note:      FIFO baseline for the mm runs of 2026-11-29 (same workload, same build).

@@ -1,0 +1,143 @@
+
+=== /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441
+saved in /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis:
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/gpu_jobs.png
+
+makespan: 378.3 min (22698 s)
+jobs 86 {'COMPLETED': 86} | makespan 378.3 min | wait median 5455.0s, p95 13546.0s, max 14447.0s | slowdown median 8.49x | jobs per GPU {'gpu0': 16, 'gpu1': 22, 'gpu2': 24, 'gpu3': 24}
+
+=== /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322
+saved in /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis:
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/gpu_jobs.png
+
+makespan: 393.9 min (23634 s)
+jobs 86 {'COMPLETED': 80, 'OOM': 6} | makespan 393.9 min | wait median 2177.5s, p95 8082.0s, max 8631.0s | slowdown median 18.98x | jobs per GPU {'gpu0': 24, 'gpu1': 25, 'gpu2': 19, 'gpu3': 18}
+
+=== /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723
+saved in /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis:
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/gpu_jobs.png
+
+makespan: 352.1 min (21126 s)
+jobs 86 {'COMPLETED': 51, 'OOM': 35} | makespan 352.1 min | wait median 48.0s, p95 3840.0s, max 4103.0s | slowdown median 14.67x | jobs per GPU {'gpu0': 16, 'gpu1': 15, 'gpu2': 39, 'gpu3': 16}
+
+=== /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441
+saved in /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis:
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/gpu_jobs.png
+
+makespan: 378.3 min (22698 s)
+jobs 86 {'COMPLETED': 86} | makespan 378.3 min | wait median 5455.0s, p95 13546.0s, max 14447.0s | slowdown median 8.49x | jobs per GPU {'gpu0': 16, 'gpu1': 22, 'gpu2': 24, 'gpu3': 24}
+
+=== /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322
+saved in /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis:
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/gpu_jobs.png
+
+makespan: 393.9 min (23634 s)
+jobs 86 {'COMPLETED': 80, 'OOM': 6} | makespan 393.9 min | wait median 2177.5s, p95 8082.0s, max 8631.0s | slowdown median 18.98x | jobs per GPU {'gpu0': 24, 'gpu1': 25, 'gpu2': 19, 'gpu3': 18}
+
+=== /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723
+saved in /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis:
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/gpu_jobs.png
+
+makespan: 352.1 min (21126 s)
+jobs 86 {'COMPLETED': 51, 'OOM': 35} | makespan 352.1 min | wait median 48.0s, p95 3840.0s, max 4103.0s | slowdown median 14.67x | jobs per GPU {'gpu0': 16, 'gpu1': 15, 'gpu2': 39, 'gpu3': 16}
+
+=== /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441
+saved in /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis:
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/gpu_jobs.png
+
+makespan: 378.3 min (22698 s)
+jobs 86 {'COMPLETED': 86} | makespan 378.3 min | wait median 5455.0s, p95 13546.0s, max 14447.0s | slowdown median 8.49x | jobs per GPU {'gpu0': 16, 'gpu1': 22, 'gpu2': 24, 'gpu3': 24}
+
+=== /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322
+saved in /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis:
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/gpu_jobs.png
+
+makespan: 393.9 min (23634 s)
+jobs 86 {'COMPLETED': 80, 'OOM': 6} | makespan 393.9 min | wait median 2177.5s, p95 8082.0s, max 8631.0s | slowdown median 18.98x | jobs per GPU {'gpu0': 24, 'gpu1': 25, 'gpu2': 19, 'gpu3': 18}
+
+=== /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441
+saved in /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis:
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/fifo-slurm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_20261128_002441/analysis/gpu_jobs.png
+
+makespan: 378.3 min (22698 s)
+jobs 86 {'COMPLETED': 86} | makespan 378.3 min | wait median 5455.0s, p95 13546.0s, max 14447.0s | slowdown median 8.49x | jobs per GPU {'gpu0': 16, 'gpu1': 22, 'gpu2': 24, 'gpu3': 24}
+
+=== /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322
+saved in /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis:
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm0_memory_20261128_064322/analysis/gpu_jobs.png
+
+makespan: 393.9 min (23634 s)
+jobs 86 {'COMPLETED': 80, 'OOM': 6} | makespan 393.9 min | wait median 2177.5s, p95 8082.0s, max 8631.0s | slowdown median 18.98x | jobs per GPU {'gpu0': 24, 'gpu1': 25, 'gpu2': 19, 'gpu3': 18}
+
+=== /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723
+saved in /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis:
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/jobs_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/summary.json
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/workload_summary.csv
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/submitted.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/queue.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/gpu_mem.png
+  /home/tiendat.ng.cs/tidal/tidal-mm/runs/tasks_window300s_div10_day1-Sun_1days_seed0_mm1_memory_20261128_131723/analysis/gpu_jobs.png
+
+makespan: 352.1 min (21126 s)
+jobs 86 {'COMPLETED': 51, 'OOM': 35} | makespan 352.1 min | wait median 48.0s, p95 3840.0s, max 4103.0s | slowdown median 14.67x | jobs per GPU {'gpu0': 16, 'gpu1': 15, 'gpu2': 39, 'gpu3': 16}
